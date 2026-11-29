@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-11-29",
     "dayLabel": "SUNDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "11:29 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-11-29T08:01:19.594758+09:00",
+    "lastUpdatedISO": "2026-11-29T11:29:33.260668+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -26,8 +26,8 @@
         "secondaryTheme": null,
         "signal": "CONTINUING",
         "activity": "MEDIUM",
-        "topArticleTitle": "두카티, 필요한 모든 것, 그 이상은 없다! ‘몬스터 다크’ 공개",
-        "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=176021455&bmode=view",
+        "topArticleTitle": null,
+        "topArticleUrl": null,
         "signalDetails": {
           "NEW_MODEL": "CONTINUING"
         }
@@ -79,13 +79,6 @@
     "competitor": [],
     "productTech": [
       {
-        "title": "두카티, 필요한 모든 것, 그 이상은 없다! ‘몬스터 다크’ 공개",
-        "description": "890cc V2 엔진 탑재·최고출력 111마력, 4가지 라이딩 모드와 첨단 전자제어 적용두카티가 10월 29일 네이키드 모터사이클 ‘몬스터 다크(Monster Dark)’를 공개했다.몬스터 다크는 ‘필요한 모든 것, 그 이상은 없다’라는 몬스터의 철학을 바탕으로 간결한 디자인과 스포티한 주행 성능을 구현한 모델이다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
         "title": "[나만의 투어링_핫 로드] 계절의 변화를 온몸으로 느끼자, 투어 코스 10선",
         "description": "라이딩의 계절, 10월을 지나 어느덧 11월 중순이 찾아왔다. 조금 더 시간이 지나면 매서운 추위가 찾아오고, 우리는 다시 모터사이클과 잠시 멀어질 수밖에 없다. 이 아름다운 황금의 계절, 우리는 열심히 달려야 한다. 깊어 가는 가을을 만끽하면서 달리기 좋은 전국의 라이딩 코스 10개를 꼽아봤다.",
         "relatedNewsCount": 1,
@@ -96,26 +89,6 @@
     "customerTrend": []
   },
   "news": [
-    {
-      "id": "ca3a1635ff1b866a",
-      "title": "두카티, 필요한 모든 것, 그 이상은 없다! ‘몬스터 다크’ 공개",
-      "url": "https://www.kmnews.net/NEWS/?idx=176021455&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "ducati",
-      "brandGroups": [
-        "ducati"
-      ],
-      "publishedAt": "2026-11-27T11:21:44+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "890cc V2 엔진 탑재·최고출력 111마력, 4가지 라이딩 모드와 첨단 전자제어 적용두카티가 10월 29일 네이키드 모터사이클 ‘몬스터 다크(Monster Dark)’를 공개했다.몬스터 다크는 ‘필요한 모든 것, 그 이상은 없다’라는 몬스터의 철학을 바탕으로 간결한 디자인과 스포티한 주행 성능을 구현한 모델이다.",
-      "importance": 2.0,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 1
-    },
     {
       "id": "a4f7ac6758495d52",
       "title": "[나만의 투어링_핫 로드] 계절의 변화를 온몸으로 느끼자, 투어 코스 10선",
@@ -132,7 +105,7 @@
       "bmwInsight": "Touring 편의성과 장거리 Experience 강화 요소가 Premium 고객 선택에 미치는 영향을 확인할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
+      "rank": 1
     }
   ],
   "marketIntelligenceV2": {
@@ -140,16 +113,6 @@
     "market": [],
     "competitor": [],
     "productTech": [
-      {
-        "title": "두카티, 필요한 모든 것, 그 이상은 없다! ‘몬스터 다크’ 공개",
-        "description": "890cc V2 엔진 탑재·최고출력 111마력, 4가지 라이딩 모드와 첨단 전자제어 적용두카티가 10월 29일 네이키드 모터사이클 ‘몬스터 다크(Monster Dark)’를 공개했다.몬스터 다크는 ‘필요한 모든 것, 그 이상은 없다’라는 몬스터의 철학을 바탕으로 간결한 디자인과 스포티한 주행 성능을 구현한 모델이다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "COMPETITOR",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
       {
         "title": "[나만의 투어링_핫 로드] 계절의 변화를 온몸으로 느끼자, 투어 코스 10선",
         "description": "라이딩의 계절, 10월을 지나 어느덧 11월 중순이 찾아왔다. 조금 더 시간이 지나면 매서운 추위가 찾아오고, 우리는 다시 모터사이클과 잠시 멀어질 수밖에 없다. 이 아름다운 황금의 계절, 우리는 열심히 달려야 한다. 깊어 가는 가을을 만끽하면서 달리기 좋은 전국의 라이딩 코스 10개를 꼽아봤다.",
