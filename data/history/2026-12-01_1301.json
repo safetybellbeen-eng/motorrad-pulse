@@ -1,0 +1,44 @@
+{
+  "savedAtISO": "2026-12-01T13:01:25.847675+09:00",
+  "articles": [
+    {
+      "id": "468b0c5e83ae3ebb",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "파이낸셜뉴스",
+      "domain": "www.fnnews.com",
+      "category": "CUSTOMER_TREND",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-01T12:04:01+09:00"
+    },
+    {
+      "id": "80f710cd3641fcc0",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "매일경제",
+      "domain": "www.mk.co.kr",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-01T11:06:32+09:00"
+    },
+    {
+      "id": "f079a7935a1aa4ec",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "카가이",
+      "domain": "www.carguy.kr",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-01T10:27:35+09:00"
+    }
+  ]
+}

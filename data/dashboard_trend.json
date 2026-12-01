@@ -1,28 +1,7 @@
 {
-  "generatedAtISO": "2026-11-29T11:29:33.281775+09:00",
+  "generatedAtISO": "2026-12-01T13:01:25.850185+09:00",
   "windowDays": 14,
   "daily": [
-    {
-      "date": "2026-11-16",
-      "newsCount": 1,
-      "byBrand": {
-        "honda": 1
-      },
-      "byCategory": {
-        "COMPETITOR": 1
-      }
-    },
-    {
-      "date": "2026-11-17",
-      "newsCount": 2,
-      "byBrand": {
-        "triumph": 1,
-        "honda": 1
-      },
-      "byCategory": {
-        "COMPETITOR": 2
-      }
-    },
     {
       "date": "2026-11-18",
       "newsCount": 2,
@@ -119,6 +98,23 @@
       "newsCount": 0,
       "byBrand": {},
       "byCategory": {}
+    },
+    {
+      "date": "2026-11-30",
+      "newsCount": 0,
+      "byBrand": {},
+      "byCategory": {}
+    },
+    {
+      "date": "2026-12-01",
+      "newsCount": 3,
+      "byBrand": {
+        "honda": 3
+      },
+      "byCategory": {
+        "CUSTOMER_TREND": 1,
+        "COMPETITOR": 2
+      }
     }
   ]
 }
