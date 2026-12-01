@@ -1,4 +1,83 @@
 {
-  "lastCollectedAt": "2026-12-01T08:01:03.286436+09:00",
-  "news": []
+  "lastCollectedAt": "2026-12-01T13:01:06.985100+09:00",
+  "news": [
+    {
+      "title": "혼다코리아, 연말 모터사이클 구매 혜택…투어지원금 최대 250만원",
+      "url": "https://www.fnnews.com/news/202612011202234236",
+      "source": "파이낸셜뉴스",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "publishedAt": "2026-12-01T12:04:01+09:00",
+      "sourceTier": "business_media",
+      "sourceQualityScore": 75,
+      "businessRelevanceScore": 8,
+      "brandGroups": [
+        "honda"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "혼다코리아, 연말 모터사이클 구매 혜택…투어지원금 최대 250만원&nbsp;&nbsp;파이낸셜뉴스",
+      "id": "468b0c5e83ae3ebb",
+      "collectedAt": "2026-12-01T13:01:06.985100+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    },
+    {
+      "title": "혼다코리아 “최대 250만원 지원”…12월 모터사이클 프로모션",
+      "url": "https://www.mk.co.kr/news/business/12222552",
+      "source": "매일경제",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "publishedAt": "2026-12-01T11:06:32+09:00",
+      "sourceTier": "business_media",
+      "sourceQualityScore": 75,
+      "businessRelevanceScore": 10,
+      "brandGroups": [
+        "honda"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "혼다코리아 “최대 250만원 지원”…12월 모터사이클 프로모션&nbsp;&nbsp;매일경제",
+      "id": "80f710cd3641fcc0",
+      "collectedAt": "2026-12-01T13:01:06.985100+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    },
+    {
+      "title": "혼다코리아, 12월 모터사이클 프로모션 ..CB1000 호넷 SP 250만원 지원금",
+      "url": "https://www.carguy.kr/news/articleView.html?idxno=62483",
+      "source": "카가이",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "publishedAt": "2026-12-01T10:27:35+09:00",
+      "sourceTier": "motorcycle_media",
+      "sourceQualityScore": 90,
+      "businessRelevanceScore": 10,
+      "brandGroups": [
+        "honda"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "혼다코리아, 12월 모터사이클 프로모션 ..CB1000 호넷 SP 250만원 지원금&nbsp;&nbsp;카가이",
+      "id": "f079a7935a1aa4ec",
+      "collectedAt": "2026-12-01T13:01:06.985100+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    }
+  ]
 }
