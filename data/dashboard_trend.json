@@ -1,15 +1,7 @@
 {
-  "generatedAtISO": "2026-12-01T19:06:05.502350+09:00",
+  "generatedAtISO": "2026-12-02T08:01:28.729431+09:00",
   "windowDays": 14,
   "daily": [
-    {
-      "date": "2026-11-18",
-      "newsCount": 2,
-      "byBrand": {},
-      "byCategory": {
-        "MARKET": 2
-      }
-    },
     {
       "date": "2026-11-19",
       "newsCount": 3,
@@ -115,6 +107,12 @@
         "CUSTOMER_TREND": 1,
         "COMPETITOR": 2
       }
+    },
+    {
+      "date": "2026-12-02",
+      "newsCount": 0,
+      "byBrand": {},
+      "byCategory": {}
     }
   ]
 }
