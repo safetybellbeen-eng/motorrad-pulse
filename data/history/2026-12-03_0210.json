@@ -1,0 +1,85 @@
+{
+  "savedAtISO": "2026-12-03T02:10:25.275016+09:00",
+  "articles": [
+    {
+      "id": "3852c71ce84daeb4",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "데일리카",
+      "domain": "www.dailycar.co.kr",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-02T11:22:20+09:00"
+    },
+    {
+      "id": "865363ca70dd9090",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-02T10:43:20+09:00"
+    },
+    {
+      "id": "468b0c5e83ae3ebb",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "파이낸셜뉴스",
+      "domain": "www.fnnews.com",
+      "category": "CUSTOMER_TREND",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-01T12:04:01+09:00"
+    },
+    {
+      "id": "80f710cd3641fcc0",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "매일경제",
+      "domain": "www.mk.co.kr",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-01T11:06:32+09:00"
+    },
+    {
+      "id": "f079a7935a1aa4ec",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "카가이",
+      "domain": "www.carguy.kr",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-01T10:27:35+09:00"
+    },
+    {
+      "id": "3fa143cc705cd773",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "bmw"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 3.0,
+      "publishedAt": "2026-12-02T12:00:37+09:00"
+    }
+  ]
+}
