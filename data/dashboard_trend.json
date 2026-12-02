@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-02T08:01:28.729431+09:00",
+  "generatedAtISO": "2026-12-02T13:01:29.072673+09:00",
   "windowDays": 14,
   "daily": [
     {
@@ -110,9 +110,13 @@
     },
     {
       "date": "2026-12-02",
-      "newsCount": 0,
-      "byBrand": {},
-      "byCategory": {}
+      "newsCount": 2,
+      "byBrand": {
+        "honda": 2
+      },
+      "byCategory": {
+        "COMPETITOR": 2
+      }
     }
   ]
 }
