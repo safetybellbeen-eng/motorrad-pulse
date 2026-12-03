@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-02T17:13:20.356377+00:00",
+    "lastUpdatedISO": "2026-12-03T21:18:58.670206+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_8uKR34SwQiA",
+      "videoId": "8uKR34SwQiA",
+      "title": "시대를 초월한 문화적 아이콘 / 야마하 XSR125 #야마하#XSR125 #가변밸브 #shorts",
+      "url": "https://www.youtube.com/shorts/8uKR34SwQiA",
+      "thumbnail": "https://i1.ytimg.com/vi/8uKR34SwQiA/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-03T05:55:50+00:00"
+    },
     {
       "id": "yt_E2cGoPKn_7A",
       "videoId": "E2cGoPKn_7A",
@@ -69,10 +79,10 @@
     {
       "id": "yt_epN_Gqk_fws",
       "videoId": "epN_Gqk_fws",
-      "title": "[OFFICIAL VIDEO] YAMAHA XSR900GP",
+      "title": "스포츠 헤르티지의 귀환 XSR900GP ㅣ 야마하 모터사이클 공식 영상 YAMAHA MOTORCYCLE OFFICIAL #오토바이 #이륜차 #모터사이클",
       "url": "https://www.youtube.com/watch?v=epN_Gqk_fws",
       "thumbnail": "https://i2.ytimg.com/vi/epN_Gqk_fws/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클( YAMAHA MOTOR KOREA)",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-11-19T00:33:01+00:00"
     },
@@ -82,7 +92,7 @@
       "title": "[OFFICIAL VIDEO] YAMAHA XSR125",
       "url": "https://www.youtube.com/watch?v=IgGaCUg-hRY",
       "thumbnail": "https://i2.ytimg.com/vi/IgGaCUg-hRY/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클( YAMAHA MOTOR KOREA)",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-11-17T06:08:58+00:00"
     },
@@ -92,7 +102,7 @@
       "title": "[OFFICIAL VIDEO] YAMAHA Tmax 560",
       "url": "https://www.youtube.com/watch?v=phyOoiQyD3U",
       "thumbnail": "https://i1.ytimg.com/vi/phyOoiQyD3U/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클( YAMAHA MOTOR KOREA)",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-11-17T05:29:43+00:00"
     },
@@ -102,19 +112,9 @@
       "title": "[OFFICIAL VIDEO] YAMAHA Xmax300",
       "url": "https://www.youtube.com/watch?v=yhEyFHI8jyY",
       "thumbnail": "https://i2.ytimg.com/vi/yhEyFHI8jyY/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클( YAMAHA MOTOR KOREA)",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-11-17T05:25:55+00:00"
-    },
-    {
-      "id": "yt_YTvQ0AXNFig",
-      "videoId": "YTvQ0AXNFig",
-      "title": "[OFFICIAL VIDEO] YAMAHA Nmax125",
-      "url": "https://www.youtube.com/watch?v=YTvQ0AXNFig",
-      "thumbnail": "https://i2.ytimg.com/vi/YTvQ0AXNFig/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클( YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-11-17T04:46:26+00:00"
     },
     {
       "id": "yt_GIQOyO1UAVc",
