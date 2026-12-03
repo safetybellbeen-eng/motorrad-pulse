@@ -1,0 +1,46 @@
+{
+  "savedAtISO": "2026-12-03T13:01:44.766209+09:00",
+  "articles": [
+    {
+      "id": "3852c71ce84daeb4",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "데일리카",
+      "domain": "www.dailycar.co.kr",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-02T11:22:20+09:00"
+    },
+    {
+      "id": "865363ca70dd9090",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-02T10:43:20+09:00"
+    },
+    {
+      "id": "3fa143cc705cd773",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "bmw"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 3.0,
+      "publishedAt": "2026-12-02T12:00:37+09:00"
+    }
+  ]
+}
