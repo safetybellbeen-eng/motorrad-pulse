@@ -1,25 +1,25 @@
 {
   "meta": {
-    "date": "2026-12-03",
-    "dayLabel": "THURSDAY",
-    "lastUpdated": "06:01 PM",
+    "date": "2026-12-04",
+    "dayLabel": "FRIDAY",
+    "lastUpdated": "06:08 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-03T18:01:46.995218+09:00",
+    "lastUpdatedISO": "2026-12-04T06:08:04.182945+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 1,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
-        "signal": "NEW",
+        "signal": "CONTINUING",
         "activity": "MEDIUM",
         "topArticleTitle": "샤드(SHAD), BMW R 1300 GS용 '크래시바 & 크래시바 백' 출시",
         "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=176152020&bmode=view",
         "signalDetails": {
-          "NEW_MODEL": "NEW"
+          "NEW_MODEL": "CONTINUING"
         }
       },
       "ducati": {
@@ -61,8 +61,8 @@
         "topArticleTitle": "HONDA, 안전교육용 ‘라이딩 시뮬레이터’ 시제품 첫 공개",
         "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=176654746&bmode=view",
         "signalDetails": {
-          "SAFETY": "NEW",
-          "NEW_MODEL": "NEW"
+          "NEW_MODEL": "NEW",
+          "SAFETY": "NEW"
         }
       },
       "yamaha": {
@@ -191,7 +191,7 @@
       "publishedAt": "2026-12-03T14:28:23+09:00",
       "category": "PRODUCT_TECH",
       "summary": "CB400 슈퍼 포 E-클러치 차체 적용, 실차에 가까운 조작감 구현...주행 화면과 교습 기능 개선, 2027년 겨울 출시 목표... 혼다가 11월 17일 일본에서 열린 ‘제59회 지정 자동차교습소 전국대회’에서 안전운전 교육용 ‘혼다 라이딩 시뮬레이터’ 신형 시제품을 처음 공개했다.",
-      "importance": 3.0,
+      "importance": 2.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
@@ -211,7 +211,7 @@
       "publishedAt": "2026-12-02T12:00:37+09:00",
       "category": "PRODUCT_TECH",
       "summary": "상·하단 보호바에 충격과 마모 고려한 스테인리스 스틸 적용, 최대 8ℓ 수납 가능한 테라 TR08 크래시바 백도 함께 출시 샤드(SHAD)의 공식 수입원 신원모터싸이클이 2024년 이후 생산된 BMW R 1300 GS용 블랙 색상의 어퍼·로워 크래시바와 테라(TERRA) TR08 크래시바 백을 선보였다.크래시바는 모터사이클 외부에 장착하는 보호 구조물이다.",
-      "importance": 3.0,
+      "importance": 2.5,
       "whyItMatters": "Motorcycle 제품 및 기술 변화와 관련된 기사입니다. 향후 Premium Motorcycle 고객의 제품 기대수준에 영향을 줄 수 있는 요소인지 확인할 필요가 있습니다.",
       "bmwInsight": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
       "isTopNews": true,

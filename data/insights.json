@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "lastAnalyzedAt": "2026-12-03T18:01:46.995294+09:00",
+  "date": "2026-12-04",
+  "lastAnalyzedAt": "2026-12-04T06:08:04.183007+09:00",
   "dailySignal": {
     "title": "신규 모델 관련 뉴스 증가",
     "summary": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
@@ -33,7 +33,7 @@
       "relatedNewsIds": [
         "2cf42d0fca287877"
       ],
-      "impact": 3.0,
+      "impact": 2.5,
       "bmwView": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
     },
     {
@@ -42,7 +42,7 @@
       "relatedNewsIds": [
         "3fa143cc705cd773"
       ],
-      "impact": 3.0,
+      "impact": 2.5,
       "bmwView": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다."
     },
     {
