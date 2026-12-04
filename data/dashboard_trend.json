@@ -1,13 +1,7 @@
 {
-  "generatedAtISO": "2026-12-04T19:45:44.736409+09:00",
+  "generatedAtISO": "2026-12-05T08:01:38.454263+09:00",
   "windowDays": 14,
   "daily": [
-    {
-      "date": "2026-11-21",
-      "newsCount": 0,
-      "byBrand": {},
-      "byCategory": {}
-    },
     {
       "date": "2026-11-22",
       "newsCount": 0,
@@ -109,6 +103,16 @@
     },
     {
       "date": "2026-12-04",
+      "newsCount": 1,
+      "byBrand": {
+        "honda": 1
+      },
+      "byCategory": {
+        "COMPETITOR": 1
+      }
+    },
+    {
+      "date": "2026-12-05",
       "newsCount": 0,
       "byBrand": {},
       "byCategory": {}

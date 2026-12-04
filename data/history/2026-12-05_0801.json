@@ -1,0 +1,47 @@
+{
+  "savedAtISO": "2026-12-05T08:01:38.452227+09:00",
+  "articles": [
+    {
+      "id": "eedc01671a9a6a56",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-04T07:58:52+09:00"
+    },
+    {
+      "id": "9c80e34bbc0b096a",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-03T14:52:54+09:00"
+    },
+    {
+      "id": "2cf42d0fca287877",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL",
+        "SAFETY"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-03T14:28:23+09:00"
+    }
+  ]
+}
