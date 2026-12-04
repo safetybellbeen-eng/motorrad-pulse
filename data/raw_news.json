@@ -1,5 +1,5 @@
 {
-  "lastCollectedAt": "2026-12-04T18:01:10.484533+09:00",
+  "lastCollectedAt": "2026-12-04T19:45:25.585027+09:00",
   "news": [
     {
       "title": "[뉴모델] 강력한 퍼포먼스에 정교한 제어를 더 하다 '아웃랜더 MAX XT-P 1000R' 국내 출시",
@@ -15,7 +15,7 @@
       "acquisitionMethod": "google_news",
       "description": "[뉴모델] 강력한 퍼포먼스에 정교한 제어를 더 하다 '아웃랜더 MAX XT-P 1000R' 국내 출시&nbsp;&nbsp;한국이륜차신문",
       "id": "9c80e34bbc0b096a",
-      "collectedAt": "2026-12-04T08:01:23.356429+09:00",
+      "collectedAt": "2026-12-04T19:45:25.585027+09:00",
       "category": null,
       "summary": null,
       "importance": null,
@@ -42,32 +42,6 @@
       "description": "HONDA, 안전교육용 ‘라이딩 시뮬레이터’ 시제품 첫 공개&nbsp;&nbsp;한국이륜차신문",
       "id": "2cf42d0fca287877",
       "collectedAt": "2026-12-03T18:01:23.366781+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    },
-    {
-      "title": "샤드(SHAD), BMW R 1300 GS용 '크래시바 & 크래시바 백' 출시",
-      "url": "https://www.kmnews.net/NEWS/?idx=176152020&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "publishedAt": "2026-12-02T12:00:37+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 12,
-      "brandGroups": [
-        "bmw"
-      ],
-      "acquisitionMethod": "google_news",
-      "description": "샤드(SHAD), BMW R 1300 GS용 '크래시바 & 크래시바 백' 출시&nbsp;&nbsp;한국이륜차신문",
-      "id": "3fa143cc705cd773",
-      "collectedAt": "2026-12-04T06:07:17.452453+09:00",
       "category": null,
       "summary": null,
       "importance": null,
