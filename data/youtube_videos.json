@@ -1,11 +1,31 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-03T21:18:58.670206+00:00",
+    "lastUpdatedISO": "2026-12-04T10:54:15.808220+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_cZBH6luvdzg",
+      "videoId": "cZBH6luvdzg",
+      "title": "편하고. 예쁘고. 빠르다. 그리고 무엇보다. 안전하다. 야마하 NMAX 엔맥스",
+      "url": "https://www.youtube.com/shorts/cZBH6luvdzg",
+      "thumbnail": "https://i4.ytimg.com/vi/cZBH6luvdzg/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-04T07:55:35+00:00"
+    },
+    {
+      "id": "yt_bNDH_ZD3r4U",
+      "videoId": "bNDH_ZD3r4U",
+      "title": "#EVENT 당신이 모터사이클을 타는 이유! [와보령] 라이더들의 이야기",
+      "url": "https://www.youtube.com/shorts/bNDH_ZD3r4U",
+      "thumbnail": "https://i3.ytimg.com/vi/bNDH_ZD3r4U/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-04T01:00:34+00:00"
+    },
     {
       "id": "yt_8uKR34SwQiA",
       "videoId": "8uKR34SwQiA",
@@ -79,7 +99,7 @@
     {
       "id": "yt_epN_Gqk_fws",
       "videoId": "epN_Gqk_fws",
-      "title": "스포츠 헤르티지의 귀환 XSR900GP ㅣ 야마하 모터사이클 공식 영상 YAMAHA MOTORCYCLE OFFICIAL #오토바이 #이륜차 #모터사이클",
+      "title": "전설의 레이싱 컬러의 귀환 2026 XSR900GP ㅣ 야마하 모터사이클 공식 영상 YAMAHA MOTORCYCLE OFFICIAL #오토바이 #이륜차 #모터사이클",
       "url": "https://www.youtube.com/watch?v=epN_Gqk_fws",
       "thumbnail": "https://i2.ytimg.com/vi/epN_Gqk_fws/hqdefault.jpg",
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
@@ -89,7 +109,7 @@
     {
       "id": "yt_IgGaCUg-hRY",
       "videoId": "IgGaCUg-hRY",
-      "title": "[OFFICIAL VIDEO] YAMAHA XSR125",
+      "title": "자유를 위한 첫번째질주 XSR125 ㅣㅣ 야마하 모터사이클 공식 영상 YAMAHA MOTORCYCLE OFFICIAL #클래식바이크 #오토바이 #이륜차 #125CC #엔트리바이크",
       "url": "https://www.youtube.com/watch?v=IgGaCUg-hRY",
       "thumbnail": "https://i2.ytimg.com/vi/IgGaCUg-hRY/hqdefault.jpg",
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
@@ -99,22 +119,12 @@
     {
       "id": "yt_phyOoiQyD3U",
       "videoId": "phyOoiQyD3U",
-      "title": "[OFFICIAL VIDEO] YAMAHA Tmax 560",
+      "title": "맥시 스쿠터의 끝판왕 TMAX560 테크맥스 ㅣ 야마하 모터사이클 공식 영상 #티맥스 #맥시스쿠터 #테크맥스 #TMAX",
       "url": "https://www.youtube.com/watch?v=phyOoiQyD3U",
       "thumbnail": "https://i1.ytimg.com/vi/phyOoiQyD3U/hqdefault.jpg",
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-11-17T05:29:43+00:00"
-    },
-    {
-      "id": "yt_yhEyFHI8jyY",
-      "videoId": "yhEyFHI8jyY",
-      "title": "[OFFICIAL VIDEO] YAMAHA Xmax300",
-      "url": "https://www.youtube.com/watch?v=yhEyFHI8jyY",
-      "thumbnail": "https://i2.ytimg.com/vi/yhEyFHI8jyY/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-11-17T05:25:55+00:00"
     },
     {
       "id": "yt_GIQOyO1UAVc",
@@ -155,16 +165,6 @@
       "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
       "brandGroup": "honda",
       "publishedAt": "2026-11-09T09:19:24+00:00"
-    },
-    {
-      "id": "yt_YyDhrvgLP30",
-      "videoId": "YyDhrvgLP30",
-      "title": "\"자동차 운전이랑 완전히 다르더라고요\" 타운라이더 수강생이 말하는 후기ㅣ혼다 에듀케이션센터 #HEC #굿라이더",
-      "url": "https://www.youtube.com/shorts/YyDhrvgLP30",
-      "thumbnail": "https://i2.ytimg.com/vi/YyDhrvgLP30/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-11-06T01:00:15+00:00"
     },
     {
       "id": "yt_Z9e_2ufsw5c",
