@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-04",
     "dayLabel": "FRIDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-04T08:01:46.335879+09:00",
+    "lastUpdatedISO": "2026-12-04T13:01:39.006952+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 1,
@@ -53,7 +53,7 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 6,
+        "newsCount": 3,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": "SAFETY",
         "signal": "NEW",
@@ -61,8 +61,8 @@
         "topArticleTitle": "HONDA, 안전교육용 ‘라이딩 시뮬레이터’ 시제품 첫 공개",
         "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=176654746&bmode=view",
         "signalDetails": {
-          "NEW_MODEL": "NEW",
-          "SAFETY": "NEW"
+          "SAFETY": "NEW",
+          "NEW_MODEL": "NEW"
         }
       },
       "yamaha": {
