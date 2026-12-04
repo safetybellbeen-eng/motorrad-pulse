@@ -1,58 +1,6 @@
 {
-  "lastCollectedAt": "2026-12-04T13:01:12.409517+09:00",
+  "lastCollectedAt": "2026-12-04T18:01:10.484533+09:00",
   "news": [
-    {
-      "title": "혼다 모터사이클, 4기통 미들급 ‘CB500’·‘CBR500R FOUR’ 사전예약 실시..가격은?",
-      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63353",
-      "source": "데일리카",
-      "sourceType": "media",
-      "sourceGroup": "honda",
-      "publishedAt": "2026-12-02T11:22:20+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 12,
-      "brandGroups": [
-        "honda"
-      ],
-      "acquisitionMethod": "google_news",
-      "description": "혼다 모터사이클, 4기통 미들급 ‘CB500’·‘CBR500R FOUR’ 사전예약 실시..가격은?&nbsp;&nbsp;데일리카",
-      "id": "3852c71ce84daeb4",
-      "collectedAt": "2026-12-02T13:01:10.116447+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    },
-    {
-      "title": "혼다코리아, 12월 모터사이클 구매 프로모션 실시",
-      "url": "https://www.kmnews.net/NEWS/?idx=176148392&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "honda",
-      "publishedAt": "2026-12-02T10:43:20+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 10,
-      "brandGroups": [
-        "honda"
-      ],
-      "acquisitionMethod": "google_news",
-      "description": "혼다코리아, 12월 모터사이클 구매 프로모션 실시&nbsp;&nbsp;한국이륜차신문",
-      "id": "865363ca70dd9090",
-      "collectedAt": "2026-12-03T13:01:19.691316+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    },
     {
       "title": "[뉴모델] 강력한 퍼포먼스에 정교한 제어를 더 하다 '아웃랜더 MAX XT-P 1000R' 국내 출시",
       "url": "https://www.kmnews.net/REVIEW/?idx=176663690&bmode=view",
