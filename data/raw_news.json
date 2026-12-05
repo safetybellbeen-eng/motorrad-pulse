@@ -1,31 +1,4 @@
 {
-  "lastCollectedAt": "2026-12-05T18:01:09.709383+09:00",
-  "news": [
-    {
-      "title": "혼다코리아, 12월 모터사이클 구매 프로모션 실시",
-      "url": "https://www.kmnews.net/NEWS/?bmode=view&idx=176148392",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "honda",
-      "publishedAt": "2026-12-04T07:58:52+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 10,
-      "brandGroups": [
-        "honda"
-      ],
-      "acquisitionMethod": "google_news",
-      "description": "혼다코리아, 12월 모터사이클 구매 프로모션 실시&nbsp;&nbsp;한국이륜차신문",
-      "id": "eedc01671a9a6a56",
-      "collectedAt": "2026-12-05T18:01:09.709383+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    }
-  ]
+  "lastCollectedAt": "2026-12-06T08:01:10.089571+09:00",
+  "news": []
 }
