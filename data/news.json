@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-05",
     "dayLabel": "SATURDAY",
-    "lastUpdated": "01:01 PM",
+    "lastUpdated": "06:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-05T13:01:29.458567+09:00",
+    "lastUpdatedISO": "2026-12-05T18:01:23.582752+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 1,
@@ -53,13 +53,13 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 4,
+        "newsCount": 2,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": "SAFETY",
         "signal": "CONTINUING",
-        "activity": "HIGH",
-        "topArticleTitle": "HONDA, 안전교육용 ‘라이딩 시뮬레이터’ 시제품 첫 공개",
-        "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=176654746&bmode=view",
+        "activity": "MEDIUM",
+        "topArticleTitle": null,
+        "topArticleUrl": null,
         "signalDetails": {
           "NEW_MODEL": "CONTINUING",
           "SAFETY": "CONTINUING"
@@ -88,22 +88,7 @@
         "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
       }
     ],
-    "productTech": [
-      {
-        "title": "HONDA, 안전교육용 ‘라이딩 시뮬레이터’ 시제품 첫 공개",
-        "description": "CB400 슈퍼 포 E-클러치 차체 적용, 실차에 가까운 조작감 구현...주행 화면과 교습 기능 개선, 2027년 겨울 출시 목표... 혼다가 11월 17일 일본에서 열린 ‘제59회 지정 자동차교습소 전국대회’에서 안전운전 교육용 ‘혼다 라이딩 시뮬레이터’ 신형 시제품을 처음 공개했다.",
-        "relatedNewsCount": 1,
-        "impact": "Medium",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "[뉴모델] 강력한 퍼포먼스에 정교한 제어를 더 하다 '아웃랜더 MAX XT-P 1000R' 국내 출시",
-        "description": "999cc 로탁스 V트윈 엔진, 최고출력 101마력·최대토크 약 93.5Nm 발휘...FOX QS3 일반형과 KYB 세미 액티브 스마트 샥 버전으로 선택지 확대...스마트 샥 모델에 10.25인치 터치스크린 적용, 세 단계로 조절하는 FOX 서스펜션... ATV의 매력은 거친 임도와 굴곡진 산길, 넓게 펼쳐진 오프로드 등 다양한 환경을 달리는 데 있다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      }
-    ],
+    "productTech": [],
     "customerTrend": []
   },
   "news": [
@@ -125,45 +110,7 @@
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
-    },
-    {
-      "id": "9c80e34bbc0b096a",
-      "title": "[뉴모델] 강력한 퍼포먼스에 정교한 제어를 더 하다 '아웃랜더 MAX XT-P 1000R' 국내 출시",
-      "url": "https://www.kmnews.net/REVIEW/?idx=176663690&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-03T14:52:54+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "999cc 로탁스 V트윈 엔진, 최고출력 101마력·최대토크 약 93.5Nm 발휘...FOX QS3 일반형과 KYB 세미 액티브 스마트 샥 버전으로 선택지 확대...스마트 샥 모델에 10.25인치 터치스크린 적용, 세 단계로 조절하는 FOX 서스펜션... ATV의 매력은 거친 임도와 굴곡진 산길, 넓게 펼쳐진 오프로드 등 다양한 환경을 달리는 데 있다.",
-      "importance": 1.5,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
       "rank": 1
-    },
-    {
-      "id": "2cf42d0fca287877",
-      "title": "HONDA, 안전교육용 ‘라이딩 시뮬레이터’ 시제품 첫 공개",
-      "url": "https://www.kmnews.net/NEWS/?idx=176654746&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [
-        "honda"
-      ],
-      "publishedAt": "2026-12-03T14:28:23+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "CB400 슈퍼 포 E-클러치 차체 적용, 실차에 가까운 조작감 구현...주행 화면과 교습 기능 개선, 2027년 겨울 출시 목표... 혼다가 11월 17일 일본에서 열린 ‘제59회 지정 자동차교습소 전국대회’에서 안전운전 교육용 ‘혼다 라이딩 시뮬레이터’ 신형 시제품을 처음 공개했다.",
-      "importance": 2.5,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 3
     }
   ],
   "marketIntelligenceV2": {
@@ -181,28 +128,7 @@
         "insightType": "SINGLE_SIGNAL"
       }
     ],
-    "productTech": [
-      {
-        "title": "HONDA, 안전교육용 ‘라이딩 시뮬레이터’ 시제품 첫 공개",
-        "description": "CB400 슈퍼 포 E-클러치 차체 적용, 실차에 가까운 조작감 구현...주행 화면과 교습 기능 개선, 2027년 겨울 출시 목표... 혼다가 11월 17일 일본에서 열린 ‘제59회 지정 자동차교습소 전국대회’에서 안전운전 교육용 ‘혼다 라이딩 시뮬레이터’ 신형 시제품을 처음 공개했다.",
-        "relatedNewsCount": 1,
-        "impact": "Medium",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "COMPETITOR",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "[뉴모델] 강력한 퍼포먼스에 정교한 제어를 더 하다 '아웃랜더 MAX XT-P 1000R' 국내 출시",
-        "description": "999cc 로탁스 V트윈 엔진, 최고출력 101마력·최대토크 약 93.5Nm 발휘...FOX QS3 일반형과 KYB 세미 액티브 스마트 샥 버전으로 선택지 확대...스마트 샥 모델에 10.25인치 터치스크린 적용, 세 단계로 조절하는 FOX 서스펜션... ATV의 매력은 거친 임도와 굴곡진 산길, 넓게 펼쳐진 오프로드 등 다양한 환경을 달리는 데 있다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      }
-    ],
+    "productTech": [],
     "customerTrend": []
   }
 }
