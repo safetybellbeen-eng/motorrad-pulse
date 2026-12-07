@@ -1,26 +1,24 @@
 {
   "meta": {
-    "date": "2026-12-05",
-    "dayLabel": "SATURDAY",
-    "lastUpdated": "06:01 PM",
+    "date": "2026-12-07",
+    "dayLabel": "MONDAY",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
-      "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "headline": "신규 모델 및 리콜/품질 이슈 관련 뉴스 증가",
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건, 리콜/품질 이슈 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-05T18:01:23.582752+09:00",
+    "lastUpdatedISO": "2026-12-07T13:01:31.854946+09:00",
     "brandSummary": {
       "bmw": {
-        "newsCount": 1,
-        "primaryTheme": "NEW_MODEL",
+        "newsCount": 0,
+        "primaryTheme": null,
         "secondaryTheme": null,
-        "signal": "CONTINUING",
-        "activity": "MEDIUM",
+        "signal": "NO_SIGNIFICANT_UPDATE",
+        "activity": "LOW",
         "topArticleTitle": null,
         "topArticleUrl": null,
-        "signalDetails": {
-          "NEW_MODEL": "CONTINUING"
-        }
+        "signalDetails": {}
       },
       "ducati": {
         "newsCount": 0,
@@ -33,14 +31,16 @@
         "signalDetails": {}
       },
       "triumph": {
-        "newsCount": 0,
-        "primaryTheme": null,
+        "newsCount": 1,
+        "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
-        "signal": "NO_SIGNIFICANT_UPDATE",
-        "activity": "LOW",
-        "topArticleTitle": null,
-        "topArticleUrl": null,
-        "signalDetails": {}
+        "signal": "NEW",
+        "activity": "MEDIUM",
+        "topArticleTitle": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
+        "topArticleUrl": "https://www.kmnews.net/REVIEW/?idx=176819113&bmode=view",
+        "signalDetails": {
+          "NEW_MODEL": "NEW"
+        }
       },
       "harley": {
         "newsCount": 0,
@@ -53,17 +53,14 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 2,
-        "primaryTheme": "NEW_MODEL",
-        "secondaryTheme": "SAFETY",
-        "signal": "CONTINUING",
-        "activity": "MEDIUM",
+        "newsCount": 0,
+        "primaryTheme": null,
+        "secondaryTheme": null,
+        "signal": "NO_SIGNIFICANT_UPDATE",
+        "activity": "LOW",
         "topArticleTitle": null,
         "topArticleUrl": null,
-        "signalDetails": {
-          "NEW_MODEL": "CONTINUING",
-          "SAFETY": "CONTINUING"
-        }
+        "signalDetails": {}
       },
       "yamaha": {
         "newsCount": 0,
@@ -81,54 +78,126 @@
     "market": [],
     "competitor": [
       {
-        "title": "혼다코리아, 12월 모터사이클 구매 프로모션 실시",
-        "description": "CBR600RR·CB1000 호넷 SP 구매 시 투어지원금 250만 원 제공CL500 금융·할인 혜택에 투어 지원금 추가… 슈퍼커브·CT125 용품 지원혼다코리아가 12월 한 달간 모터사이클 구매 프로모션을 진행한다고 12월 1일 밝혔다.",
+        "title": "한국교통안전공단(TS), 이륜차 ‘찾아가는 리콜 서비스’ 실시",
+        "description": "제작사 협력으로 서비스 접근성 개선, 이륜차 리콜 시정률 높여...한국교통안전공단(TS) 자동차안전연구원이 국토교통부, 혼다코리아와 함께 11월 14일부터 15일까지 이틀간 광주·전남 지역에서 ‘찾아가는 리콜 서비스’를 실시했다.이번 서비스는 이륜차 서비스센터가 부족한 지역의 소유자가 편리하게 리콜과 무상 수리·점검을 받을 수 있도록 마련됐다.",
         "relatedNewsCount": 1,
         "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
+        "bmwNote": "안전·Recall 이슈가 브랜드 신뢰도와 고객 커뮤니케이션에 미치는 영향을 확인할 필요가 있습니다."
       }
     ],
-    "productTech": [],
+    "productTech": [
+      {
+        "title": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
+        "description": "스트리트 트리플 798 RS, 차세대 Moto2 레이싱 기술을 도로 위에 구현트라이엄프 코리아는 트라이엄프 모터사이클이 차세대 Moto2 레이싱 기술을 바탕으로 개발한 신형 스트리트 트리플 798 RS를 공개했다고 밝혔다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
+      },
+      {
+        "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
+        "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
+      }
+    ],
     "customerTrend": []
   },
   "news": [
     {
-      "id": "eedc01671a9a6a56",
-      "title": "혼다코리아, 12월 모터사이클 구매 프로모션 실시",
-      "url": "https://www.kmnews.net/NEWS/?bmode=view&idx=176148392",
+      "id": "a43712dc04b38fe9",
+      "title": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
+      "url": "https://www.kmnews.net/REVIEW/?idx=176819113&bmode=view",
       "source": "한국이륜차신문",
       "sourceType": "media",
-      "sourceGroup": "honda",
+      "sourceGroup": "triumph",
       "brandGroups": [
-        "honda"
+        "triumph"
       ],
-      "publishedAt": "2026-12-04T07:58:52+09:00",
+      "publishedAt": "2026-12-07T12:30:42+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "스트리트 트리플 798 RS, 차세대 Moto2 레이싱 기술을 도로 위에 구현트라이엄프 코리아는 트라이엄프 모터사이클이 차세대 Moto2 레이싱 기술을 바탕으로 개발한 신형 스트리트 트리플 798 RS를 공개했다고 밝혔다.",
+      "importance": 3.0,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 2
+    },
+    {
+      "id": "f42b73162f775c46",
+      "title": "한국교통안전공단(TS), 이륜차 ‘찾아가는 리콜 서비스’ 실시",
+      "url": "https://www.kmnews.net/NEWS/?idx=176819163&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "publishedAt": "2026-12-07T12:35:34+09:00",
       "category": "COMPETITOR",
-      "summary": "CBR600RR·CB1000 호넷 SP 구매 시 투어지원금 250만 원 제공CL500 금융·할인 혜택에 투어 지원금 추가… 슈퍼커브·CT125 용품 지원혼다코리아가 12월 한 달간 모터사이클 구매 프로모션을 진행한다고 12월 1일 밝혔다.",
-      "importance": 1.5,
-      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+      "summary": "제작사 협력으로 서비스 접근성 개선, 이륜차 리콜 시정률 높여...한국교통안전공단(TS) 자동차안전연구원이 국토교통부, 혼다코리아와 함께 11월 14일부터 15일까지 이틀간 광주·전남 지역에서 ‘찾아가는 리콜 서비스’를 실시했다.이번 서비스는 이륜차 서비스센터가 부족한 지역의 소유자가 편리하게 리콜과 무상 수리·점검을 받을 수 있도록 마련됐다.",
+      "importance": 2.0,
+      "whyItMatters": "안전 또는 품질 관리 이슈와 관련된 기사입니다. 브랜드 신뢰도에 미치는 영향을 확인할 필요가 있습니다.",
+      "bmwInsight": "안전·Recall 이슈가 브랜드 신뢰도와 고객 커뮤니케이션에 미치는 영향을 확인할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
       "rank": 1
+    },
+    {
+      "id": "ac19770d21297c5e",
+      "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
+      "url": "https://www.kmnews.net/SPECIAL/?idx=176819042&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "publishedAt": "2026-12-07T12:22:49+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
+      "importance": 2.0,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 3
     }
   ],
   "marketIntelligenceV2": {
     "ownWatch": [],
-    "market": [],
-    "competitor": [
+    "market": [
       {
-        "title": "혼다코리아, 12월 모터사이클 구매 프로모션 실시",
-        "description": "CBR600RR·CB1000 호넷 SP 구매 시 투어지원금 250만 원 제공CL500 금융·할인 혜택에 투어 지원금 추가… 슈퍼커브·CT125 용품 지원혼다코리아가 12월 한 달간 모터사이클 구매 프로모션을 진행한다고 12월 1일 밝혔다.",
+        "title": "한국교통안전공단(TS), 이륜차 ‘찾아가는 리콜 서비스’ 실시",
+        "description": "제작사 협력으로 서비스 접근성 개선, 이륜차 리콜 시정률 높여...한국교통안전공단(TS) 자동차안전연구원이 국토교통부, 혼다코리아와 함께 11월 14일부터 15일까지 이틀간 광주·전남 지역에서 ‘찾아가는 리콜 서비스’를 실시했다.이번 서비스는 이륜차 서비스센터가 부족한 지역의 소유자가 편리하게 리콜과 무상 수리·점검을 받을 수 있도록 마련됐다.",
         "relatedNewsCount": 1,
         "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-        "brandRole": "COMPETITOR",
+        "bmwNote": "안전·Recall 이슈가 브랜드 신뢰도와 고객 커뮤니케이션에 미치는 영향을 확인할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
         "intelligenceTopic": "COMPETITOR",
         "insightType": "SINGLE_SIGNAL"
       }
     ],
-    "productTech": [],
+    "competitor": [],
+    "productTech": [
+      {
+        "title": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
+        "description": "스트리트 트리플 798 RS, 차세대 Moto2 레이싱 기술을 도로 위에 구현트라이엄프 코리아는 트라이엄프 모터사이클이 차세대 Moto2 레이싱 기술을 바탕으로 개발한 신형 스트리트 트리플 798 RS를 공개했다고 밝혔다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "COMPETITOR",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      },
+      {
+        "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
+        "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      }
+    ],
     "customerTrend": []
   }
 }

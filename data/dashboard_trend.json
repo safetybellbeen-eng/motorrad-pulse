@@ -1,19 +1,7 @@
 {
-  "generatedAtISO": "2026-12-05T18:01:23.585265+09:00",
+  "generatedAtISO": "2026-12-07T13:01:31.869206+09:00",
   "windowDays": 14,
   "daily": [
-    {
-      "date": "2026-11-22",
-      "newsCount": 0,
-      "byBrand": {},
-      "byCategory": {}
-    },
-    {
-      "date": "2026-11-23",
-      "newsCount": 0,
-      "byBrand": {},
-      "byCategory": {}
-    },
     {
       "date": "2026-11-24",
       "newsCount": 6,
@@ -116,6 +104,23 @@
       "newsCount": 0,
       "byBrand": {},
       "byCategory": {}
+    },
+    {
+      "date": "2026-12-06",
+      "newsCount": 0,
+      "byBrand": {},
+      "byCategory": {}
+    },
+    {
+      "date": "2026-12-07",
+      "newsCount": 3,
+      "byBrand": {
+        "triumph": 1
+      },
+      "byCategory": {
+        "PRODUCT_TECH": 2,
+        "COMPETITOR": 1
+      }
     }
   ]
 }
