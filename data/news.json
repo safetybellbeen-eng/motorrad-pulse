@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-07",
-    "dayLabel": "MONDAY",
-    "lastUpdated": "06:01 PM",
+    "date": "2026-12-08",
+    "dayLabel": "TUESDAY",
+    "lastUpdated": "08:01 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 및 리콜/품질 이슈 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건, 리콜/품질 이슈 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-07T18:01:28.969847+09:00",
+    "lastUpdatedISO": "2026-12-08T08:01:30.475478+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
