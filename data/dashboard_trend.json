@@ -1,17 +1,7 @@
 {
-  "generatedAtISO": "2026-12-08T18:01:28.364059+09:00",
+  "generatedAtISO": "2026-12-09T08:01:36.667197+09:00",
   "windowDays": 14,
   "daily": [
-    {
-      "date": "2026-11-25",
-      "newsCount": 3,
-      "byBrand": {
-        "ducati": 1
-      },
-      "byCategory": {
-        "PRODUCT_TECH": 3
-      }
-    },
     {
       "date": "2026-11-26",
       "newsCount": 0,
@@ -103,12 +93,12 @@
     },
     {
       "date": "2026-12-07",
-      "newsCount": 3,
+      "newsCount": 2,
       "byBrand": {
         "triumph": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 2,
+        "PRODUCT_TECH": 1,
         "COMPETITOR": 1
       }
     },
@@ -118,6 +108,14 @@
       "byBrand": {},
       "byCategory": {
         "COMPETITOR": 1
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "newsCount": 1,
+      "byBrand": {},
+      "byCategory": {
+        "PRODUCT_TECH": 1
       }
     }
   ]
