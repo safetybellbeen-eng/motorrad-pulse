@@ -1,11 +1,41 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-07T02:58:45.669755+00:00",
+    "lastUpdatedISO": "2026-12-08T07:23:52.050677+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_3czNd2qZaWc",
+      "videoId": "3czNd2qZaWc",
+      "title": "Asia Harley Days™ 2026 | 할리데이비슨 | Harley-Davidson | Harleydavidson",
+      "url": "https://www.youtube.com/watch?v=3czNd2qZaWc",
+      "thumbnail": "https://i4.ytimg.com/vi/3czNd2qZaWc/hqdefault.jpg",
+      "channelTitle": "할리데이비슨 코리아 (Harley-Davidson of Korea)",
+      "brandGroup": "harley",
+      "publishedAt": "2026-12-08T06:38:46+00:00"
+    },
+    {
+      "id": "yt_8qICxmGtfNM",
+      "videoId": "8qICxmGtfNM",
+      "title": "디자인 GOAT I 야마하 YZF-R3",
+      "url": "https://www.youtube.com/shorts/8qICxmGtfNM",
+      "thumbnail": "https://i1.ytimg.com/vi/8qICxmGtfNM/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-07T06:11:47+00:00"
+    },
+    {
+      "id": "yt_Erp0P3Pd-i8",
+      "videoId": "Erp0P3Pd-i8",
+      "title": "더 가볍고 안정적인 도심이동을 위한 선택! 트리시티125 특장점 #트리시티 #야마하",
+      "url": "https://www.youtube.com/watch?v=Erp0P3Pd-i8",
+      "thumbnail": "https://i2.ytimg.com/vi/Erp0P3Pd-i8/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-07T05:38:35+00:00"
+    },
     {
       "id": "yt_cZBH6luvdzg",
       "videoId": "cZBH6luvdzg",
@@ -77,16 +107,6 @@
       "publishedAt": "2026-11-27T07:39:08+00:00"
     },
     {
-      "id": "yt_Y0r6mNDnx8o",
-      "videoId": "Y0r6mNDnx8o",
-      "title": "2027 할리데이비슨 어드벤처 투어링 라인업 | 2027 Adventure Touring Family | 할리데이비슨 | Harley-Davidson | Harleydavidson",
-      "url": "https://www.youtube.com/watch?v=Y0r6mNDnx8o",
-      "thumbnail": "https://i2.ytimg.com/vi/Y0r6mNDnx8o/hqdefault.jpg",
-      "channelTitle": "할리데이비슨 코리아 (Harley-Davidson of Korea)",
-      "brandGroup": "harley",
-      "publishedAt": "2026-11-27T07:32:17+00:00"
-    },
-    {
       "id": "yt_0nXk-LPUZVY",
       "videoId": "0nXk-LPUZVY",
       "title": "\"다시 HEC를 찾은 이유\" 타운라이더 수강생이 말하는 후기ㅣ혼다 에듀케이션센터 #HEC #굿라이더",
@@ -105,26 +125,6 @@
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-11-19T00:33:01+00:00"
-    },
-    {
-      "id": "yt_IgGaCUg-hRY",
-      "videoId": "IgGaCUg-hRY",
-      "title": "자유를 위한 첫번째질주 XSR125 ㅣㅣ 야마하 모터사이클 공식 영상 YAMAHA MOTORCYCLE OFFICIAL #클래식바이크 #오토바이 #이륜차 #125CC #엔트리바이크",
-      "url": "https://www.youtube.com/watch?v=IgGaCUg-hRY",
-      "thumbnail": "https://i2.ytimg.com/vi/IgGaCUg-hRY/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-11-17T06:08:58+00:00"
-    },
-    {
-      "id": "yt_phyOoiQyD3U",
-      "videoId": "phyOoiQyD3U",
-      "title": "맥시 스쿠터의 끝판왕 TMAX560 테크맥스 ㅣ 야마하 모터사이클 공식 영상 #티맥스 #맥시스쿠터 #테크맥스 #TMAX",
-      "url": "https://www.youtube.com/watch?v=phyOoiQyD3U",
-      "thumbnail": "https://i1.ytimg.com/vi/phyOoiQyD3U/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-11-17T05:29:43+00:00"
     },
     {
       "id": "yt_GIQOyO1UAVc",
