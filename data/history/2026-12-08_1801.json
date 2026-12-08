@@ -1,0 +1,57 @@
+{
+  "savedAtISO": "2026-12-08T18:01:28.360217+09:00",
+  "articles": [
+    {
+      "id": "a43712dc04b38fe9",
+      "sourceGroup": "triumph",
+      "brandGroups": [
+        "triumph"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 3.0,
+      "publishedAt": "2026-12-07T12:30:42+09:00"
+    },
+    {
+      "id": "15e3c4fcbd19f6e7",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-08T11:32:01+09:00"
+    },
+    {
+      "id": "f42b73162f775c46",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [
+        "SAFETY"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-07T12:35:34+09:00"
+    },
+    {
+      "id": "ac19770d21297c5e",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-07T12:22:49+09:00"
+    }
+  ]
+}
