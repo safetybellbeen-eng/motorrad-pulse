@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-08",
     "dayLabel": "TUESDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 및 리콜/품질 이슈 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건, 리콜/품질 이슈 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-08T08:01:30.475478+09:00",
+    "lastUpdatedISO": "2026-12-08T13:01:33.129948+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -34,12 +34,12 @@
         "newsCount": 1,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
-        "signal": "NEW",
+        "signal": "CONTINUING",
         "activity": "MEDIUM",
         "topArticleTitle": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
         "topArticleUrl": "https://www.kmnews.net/REVIEW/?idx=176819113&bmode=view",
         "signalDetails": {
-          "NEW_MODEL": "NEW"
+          "NEW_MODEL": "CONTINUING"
         }
       },
       "harley": {
@@ -78,6 +78,13 @@
     "market": [],
     "competitor": [
       {
+        "title": "SUZUKI, 이륜차·ATV 세계 누적 생산 1억 대 돌파",
+        "description": "1952년 36cc ‘파워프리’로 출발, 74년 만에 1억 대 돌파 스즈키가 이륜차와 전지형차(ATV)의 세계 누적 생산량이 2026년 7월 1억 대를 넘어섰다고 11월 4일 밝혔다. 2004년 누적 5,000만 대를 달성한 지 22년 만이다. 차종별 누적 생산량은 이륜차 9,740만 대, ATV 277만 대다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
+      },
+      {
         "title": "한국교통안전공단(TS), 이륜차 ‘찾아가는 리콜 서비스’ 실시",
         "description": "제작사 협력으로 서비스 접근성 개선, 이륜차 리콜 시정률 높여...한국교통안전공단(TS) 자동차안전연구원이 국토교통부, 혼다코리아와 함께 11월 14일부터 15일까지 이틀간 광주·전남 지역에서 ‘찾아가는 리콜 서비스’를 실시했다.이번 서비스는 이륜차 서비스센터가 부족한 지역의 소유자가 편리하게 리콜과 무상 수리·점검을 받을 수 있도록 마련됐다.",
         "relatedNewsCount": 1,
@@ -95,7 +102,7 @@
       },
       {
         "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
-        "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
@@ -125,6 +132,24 @@
       "rank": 2
     },
     {
+      "id": "15e3c4fcbd19f6e7",
+      "title": "SUZUKI, 이륜차·ATV 세계 누적 생산 1억 대 돌파",
+      "url": "https://www.kmnews.net/NEWS/?idx=176888836&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "publishedAt": "2026-12-08T11:32:01+09:00",
+      "category": "COMPETITOR",
+      "summary": "1952년 36cc ‘파워프리’로 출발, 74년 만에 1억 대 돌파 스즈키가 이륜차와 전지형차(ATV)의 세계 누적 생산량이 2026년 7월 1억 대를 넘어섰다고 11월 4일 밝혔다. 2004년 누적 5,000만 대를 달성한 지 22년 만이다. 차종별 누적 생산량은 이륜차 9,740만 대, ATV 277만 대다.",
+      "importance": 1.5,
+      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 4
+    },
+    {
       "id": "f42b73162f775c46",
       "title": "한국교통안전공단(TS), 이륜차 ‘찾아가는 리콜 서비스’ 실시",
       "url": "https://www.kmnews.net/NEWS/?idx=176819163&bmode=view",
@@ -135,7 +160,7 @@
       "publishedAt": "2026-12-07T12:35:34+09:00",
       "category": "COMPETITOR",
       "summary": "제작사 협력으로 서비스 접근성 개선, 이륜차 리콜 시정률 높여...한국교통안전공단(TS) 자동차안전연구원이 국토교통부, 혼다코리아와 함께 11월 14일부터 15일까지 이틀간 광주·전남 지역에서 ‘찾아가는 리콜 서비스’를 실시했다.이번 서비스는 이륜차 서비스센터가 부족한 지역의 소유자가 편리하게 리콜과 무상 수리·점검을 받을 수 있도록 마련됐다.",
-      "importance": 2.0,
+      "importance": 1.5,
       "whyItMatters": "안전 또는 품질 관리 이슈와 관련된 기사입니다. 브랜드 신뢰도에 미치는 영향을 확인할 필요가 있습니다.",
       "bmwInsight": "안전·Recall 이슈가 브랜드 신뢰도와 고객 커뮤니케이션에 미치는 영향을 확인할 필요가 있습니다.",
       "isTopNews": true,
@@ -152,8 +177,8 @@
       "brandGroups": [],
       "publishedAt": "2026-12-07T12:22:49+09:00",
       "category": "PRODUCT_TECH",
-      "summary": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
-      "importance": 2.0,
+      "summary": null,
+      "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
@@ -164,6 +189,16 @@
   "marketIntelligenceV2": {
     "ownWatch": [],
     "market": [
+      {
+        "title": "SUZUKI, 이륜차·ATV 세계 누적 생산 1억 대 돌파",
+        "description": "1952년 36cc ‘파워프리’로 출발, 74년 만에 1억 대 돌파 스즈키가 이륜차와 전지형차(ATV)의 세계 누적 생산량이 2026년 7월 1억 대를 넘어섰다고 11월 4일 밝혔다. 2004년 누적 5,000만 대를 달성한 지 22년 만이다. 차종별 누적 생산량은 이륜차 9,740만 대, ATV 277만 대다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
+        "intelligenceTopic": "COMPETITOR",
+        "insightType": "SINGLE_SIGNAL"
+      },
       {
         "title": "한국교통안전공단(TS), 이륜차 ‘찾아가는 리콜 서비스’ 실시",
         "description": "제작사 협력으로 서비스 접근성 개선, 이륜차 리콜 시정률 높여...한국교통안전공단(TS) 자동차안전연구원이 국토교통부, 혼다코리아와 함께 11월 14일부터 15일까지 이틀간 광주·전남 지역에서 ‘찾아가는 리콜 서비스’를 실시했다.이번 서비스는 이륜차 서비스센터가 부족한 지역의 소유자가 편리하게 리콜과 무상 수리·점검을 받을 수 있도록 마련됐다.",
@@ -189,7 +224,7 @@
       },
       {
         "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
-        "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",

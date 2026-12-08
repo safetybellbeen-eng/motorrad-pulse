@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-08T08:01:30.478806+09:00",
+  "generatedAtISO": "2026-12-08T13:01:33.132594+09:00",
   "windowDays": 14,
   "daily": [
     {
@@ -114,9 +114,11 @@
     },
     {
       "date": "2026-12-08",
-      "newsCount": 0,
+      "newsCount": 1,
       "byBrand": {},
-      "byCategory": {}
+      "byCategory": {
+        "COMPETITOR": 1
+      }
     }
   ]
 }
