@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-09T15:01:04.001931+09:00",
+  "generatedAtISO": "2026-12-09T18:01:44.754978+09:00",
   "windowDays": 14,
   "daily": [
     {
@@ -112,10 +112,12 @@
     },
     {
       "date": "2026-12-09",
-      "newsCount": 2,
-      "byBrand": {},
+      "newsCount": 4,
+      "byBrand": {
+        "triumph": 1
+      },
       "byCategory": {
-        "PRODUCT_TECH": 2
+        "PRODUCT_TECH": 4
       }
     }
   ]
