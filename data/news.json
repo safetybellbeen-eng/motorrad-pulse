@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-09",
     "dayLabel": "WEDNESDAY",
-    "lastUpdated": "01:01 PM",
+    "lastUpdated": "03:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-09T13:01:34.489498+09:00",
+    "lastUpdatedISO": "2026-12-09T15:01:03.996815+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -36,8 +36,8 @@
         "secondaryTheme": null,
         "signal": "CONTINUING",
         "activity": "MEDIUM",
-        "topArticleTitle": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
-        "topArticleUrl": "https://www.kmnews.net/REVIEW/?idx=176819113&bmode=view",
+        "topArticleTitle": null,
+        "topArticleUrl": null,
         "signalDetails": {
           "NEW_MODEL": "CONTINUING"
         }
@@ -87,13 +87,6 @@
     ],
     "productTech": [
       {
-        "title": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
-        "description": "스트리트 트리플 798 RS, 차세대 Moto2 레이싱 기술을 도로 위에 구현트라이엄프 코리아는 트라이엄프 모터사이클이 차세대 Moto2 레이싱 기술을 바탕으로 개발한 신형 스트리트 트리플 798 RS를 공개했다고 밝혔다.",
-        "relatedNewsCount": 1,
-        "impact": "Medium",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
         "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
         "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
         "relatedNewsCount": 1,
@@ -112,26 +105,6 @@
   },
   "news": [
     {
-      "id": "a43712dc04b38fe9",
-      "title": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
-      "url": "https://www.kmnews.net/REVIEW/?idx=176819113&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "triumph",
-      "brandGroups": [
-        "triumph"
-      ],
-      "publishedAt": "2026-12-07T12:30:42+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "스트리트 트리플 798 RS, 차세대 Moto2 레이싱 기술을 도로 위에 구현트라이엄프 코리아는 트라이엄프 모터사이클이 차세대 Moto2 레이싱 기술을 바탕으로 개발한 신형 스트리트 트리플 798 RS를 공개했다고 밝혔다.",
-      "importance": 2.5,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 2
-    },
-    {
       "id": "ac19770d21297c5e",
       "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
       "url": "https://www.kmnews.net/SPECIAL/?idx=176819042&bmode=view",
@@ -139,7 +112,7 @@
       "sourceType": "media",
       "sourceGroup": "kmnews",
       "brandGroups": [],
-      "publishedAt": "2026-12-09T11:19:02+09:00",
+      "publishedAt": "2026-12-09T14:24:12+09:00",
       "category": "PRODUCT_TECH",
       "summary": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
       "importance": 2.0,
@@ -165,7 +138,7 @@
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 3
+      "rank": 2
     },
     {
       "id": "15e3c4fcbd19f6e7",
@@ -183,7 +156,7 @@
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 4
+      "rank": 3
     }
   ],
   "marketIntelligenceV2": {
@@ -202,16 +175,6 @@
     ],
     "competitor": [],
     "productTech": [
-      {
-        "title": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
-        "description": "스트리트 트리플 798 RS, 차세대 Moto2 레이싱 기술을 도로 위에 구현트라이엄프 코리아는 트라이엄프 모터사이클이 차세대 Moto2 레이싱 기술을 바탕으로 개발한 신형 스트리트 트리플 798 RS를 공개했다고 밝혔다.",
-        "relatedNewsCount": 1,
-        "impact": "Medium",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "COMPETITOR",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
       {
         "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
         "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
