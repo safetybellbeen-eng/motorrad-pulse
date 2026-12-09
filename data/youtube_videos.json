@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-08T07:23:52.050677+00:00",
+    "lastUpdatedISO": "2026-12-09T06:22:41.232986+00:00",
     "channelCount": 6,
-    "successCount": 6,
-    "failCount": 0
+    "successCount": 1,
+    "failCount": 5
   },
   "videos": [
+    {
+      "id": "yt_8IzgbmoSQSU",
+      "videoId": "8IzgbmoSQSU",
+      "title": "합류시 나를 보이게 하는 기술ㅣ#혼다에듀케이션센터 #혼다모터사이클코리아 #라이딩팁",
+      "url": "https://www.youtube.com/shorts/8IzgbmoSQSU",
+      "thumbnail": "https://i1.ytimg.com/vi/8IzgbmoSQSU/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-09T01:00:28+00:00"
+    },
     {
       "id": "yt_3czNd2qZaWc",
       "videoId": "3czNd2qZaWc",
@@ -155,16 +165,6 @@
       "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
       "brandGroup": "honda",
       "publishedAt": "2026-11-10T01:59:39+00:00"
-    },
-    {
-      "id": "yt_gcM-teYKpJw",
-      "videoId": "gcM-teYKpJw",
-      "title": "[Honda Motorcycle Homecoming Kumamoto 2026] 오직 혼다 오너만 누릴 수 있는 뜨겁고도 다정한 가을날ㅣ#풀버전 #구마모토투어 #혼다오토바이 #홈커밍",
-      "url": "https://www.youtube.com/watch?v=gcM-teYKpJw",
-      "thumbnail": "https://i4.ytimg.com/vi/gcM-teYKpJw/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-11-09T09:19:24+00:00"
     },
     {
       "id": "yt_Z9e_2ufsw5c",
