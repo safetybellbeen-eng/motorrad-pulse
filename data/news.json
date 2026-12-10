@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-10",
     "dayLabel": "THURSDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 4건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 6건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-10T08:01:44.032273+09:00",
+    "lastUpdatedISO": "2026-12-10T13:01:37.458559+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -31,15 +31,15 @@
         "signalDetails": {}
       },
       "triumph": {
-        "newsCount": 2,
+        "newsCount": 1,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
-        "signal": "RISING",
-        "activity": "HIGH",
+        "signal": "CONTINUING",
+        "activity": "MEDIUM",
         "topArticleTitle": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
         "topArticleUrl": "https://www.kmnews.net/REVIEW/?bmode=view&idx=176819113",
         "signalDetails": {
-          "NEW_MODEL": "RISING"
+          "NEW_MODEL": "CONTINUING"
         }
       },
       "harley": {
@@ -76,15 +76,7 @@
   },
   "marketIntelligence": {
     "market": [],
-    "competitor": [
-      {
-        "title": "SUZUKI, 이륜차·ATV 세계 누적 생산 1억 대 돌파",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
-      }
-    ],
+    "competitor": [],
     "productTech": [
       {
         "title": "[뉴모델] 트라이엄프, 신형 스트리트 트리플 798 RS 공개",
@@ -94,22 +86,22 @@
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       },
       {
+        "title": "[뉴아이템] 샤드, 가와사키 KLE500용 ‘샤드 4P 피팅 키트’ 출시",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
+      },
+      {
+        "title": "[뉴아이템] 옵티메이트, 모터사이클 전용 듀얼 USB 충전기 'O-105·O-115' 출시",
+        "description": "요시무라코리아가 모터사이클 배터리 관리 전문 브랜드 옵티메이트(OptiMate)의 모터사이클 전용 듀얼 USB 충전기 ‘O-105’와 ‘O-115’를 선보였다. 별도의 배선 작업 없이 사용할 수 있는 제품이다. 두 제품은 BMW와 트라이엄프 등 일부 모터사이클에 적용된 지름 12mm DIN 규격 전원 소켓에 직접 연결하는 방식이다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "Motorcycle 전동화 기술의 적용 속도와 경쟁 브랜드의 출시 전략, 실제 시장 반응을 지속적으로 확인할 필요가 있습니다."
+      },
+      {
         "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
         "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "[뉴아이템] MSR, SYM 조이시티300 전용 윈드스크린 출시",
-        "description": "모터사이클 파츠 전문업체 MSR(동보모터스)이 SYM 조이시티300 전용 윈드스크린을 선보였다.이번 제품은 중형과 롱 타입 2종으로 구성되며, 넓은 바람막이 면적을 확보해 주행 중 라이더에게 직접 전달되는 바람을 효과적으로 줄이도록 설계됐다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "로얄엔필드, 요코하마서 ‘불릿 650 커스텀' 세계 최초 공개",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
@@ -139,6 +131,41 @@
       "rank": 1
     },
     {
+      "id": "1ca57f48b6bb552a",
+      "title": "[뉴아이템] 샤드, 가와사키 KLE500용 ‘샤드 4P 피팅 키트’ 출시",
+      "url": "https://www.kmnews.net/NEWS/?idx=176928772&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "publishedAt": "2026-12-10T12:28:54+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": null,
+      "importance": 2.5,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": false,
+      "topNewsGroup": null
+    },
+    {
+      "id": "ed66dbe7b409f5b1",
+      "title": "[뉴아이템] 옵티메이트, 모터사이클 전용 듀얼 USB 충전기 'O-105·O-115' 출시",
+      "url": "https://www.kmnews.net/NEWS/?idx=176928761&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "publishedAt": "2026-12-10T12:26:25+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "요시무라코리아가 모터사이클 배터리 관리 전문 브랜드 옵티메이트(OptiMate)의 모터사이클 전용 듀얼 USB 충전기 ‘O-105’와 ‘O-115’를 선보였다. 별도의 배선 작업 없이 사용할 수 있는 제품이다. 두 제품은 BMW와 트라이엄프 등 일부 모터사이클에 적용된 지름 12mm DIN 규격 전원 소켓에 직접 연결하는 방식이다.",
+      "importance": 2.0,
+      "whyItMatters": "Motorcycle 전동화 및 관련 기술 변화와 관련된 기사입니다. 향후 제품 전략과 고객 기대수준 변화 여부를 확인할 필요가 있습니다.",
+      "bmwInsight": "Motorcycle 전동화 기술의 적용 속도와 경쟁 브랜드의 출시 전략, 실제 시장 반응을 지속적으로 확인할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 3
+    },
+    {
       "id": "ac19770d21297c5e",
       "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
       "url": "https://www.kmnews.net/SPECIAL/?idx=176819042&bmode=view",
@@ -146,7 +173,7 @@
       "sourceType": "media",
       "sourceGroup": "kmnews",
       "brandGroups": [],
-      "publishedAt": "2026-12-09T17:27:04+09:00",
+      "publishedAt": "2026-12-09T20:32:02+09:00",
       "category": "PRODUCT_TECH",
       "summary": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
       "importance": 2.0,
@@ -166,13 +193,13 @@
       "brandGroups": [],
       "publishedAt": "2026-12-09T10:59:29+09:00",
       "category": "PRODUCT_TECH",
-      "summary": "모터사이클 파츠 전문업체 MSR(동보모터스)이 SYM 조이시티300 전용 윈드스크린을 선보였다.이번 제품은 중형과 롱 타입 2종으로 구성되며, 넓은 바람막이 면적을 확보해 주행 중 라이더에게 직접 전달되는 바람을 효과적으로 줄이도록 설계됐다.",
-      "importance": 2.0,
+      "summary": null,
+      "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "e7e2ec5afeb93418",
@@ -185,45 +212,16 @@
       "publishedAt": "2026-12-09T10:57:26+09:00",
       "category": "PRODUCT_TECH",
       "summary": null,
-      "importance": 2.0,
+      "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": false,
       "topNewsGroup": null
-    },
-    {
-      "id": "15e3c4fcbd19f6e7",
-      "title": "SUZUKI, 이륜차·ATV 세계 누적 생산 1억 대 돌파",
-      "url": "https://www.kmnews.net/NEWS/?idx=176888836&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-08T11:32:01+09:00",
-      "category": "COMPETITOR",
-      "summary": null,
-      "importance": 1.5,
-      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 4
     }
   ],
   "marketIntelligenceV2": {
     "ownWatch": [],
-    "market": [
-      {
-        "title": "SUZUKI, 이륜차·ATV 세계 누적 생산 1억 대 돌파",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "COMPETITOR",
-        "insightType": "SINGLE_SIGNAL"
-      }
-    ],
+    "market": [],
     "competitor": [],
     "productTech": [
       {
@@ -237,28 +235,28 @@
         "insightType": "SINGLE_SIGNAL"
       },
       {
+        "title": "[뉴아이템] 샤드, 가와사키 KLE500용 ‘샤드 4P 피팅 키트’ 출시",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      },
+      {
+        "title": "[뉴아이템] 옵티메이트, 모터사이클 전용 듀얼 USB 충전기 'O-105·O-115' 출시",
+        "description": "요시무라코리아가 모터사이클 배터리 관리 전문 브랜드 옵티메이트(OptiMate)의 모터사이클 전용 듀얼 USB 충전기 ‘O-105’와 ‘O-115’를 선보였다. 별도의 배선 작업 없이 사용할 수 있는 제품이다. 두 제품은 BMW와 트라이엄프 등 일부 모터사이클에 적용된 지름 12mm DIN 규격 전원 소켓에 직접 연결하는 방식이다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "Motorcycle 전동화 기술의 적용 속도와 경쟁 브랜드의 출시 전략, 실제 시장 반응을 지속적으로 확인할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      },
+      {
         "title": "[EICMA 2026] BENDA, 692cc V2로 장르 확장 '카프라 700·빈스터 700·빈스터 X 700' 공개",
         "description": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "[뉴아이템] MSR, SYM 조이시티300 전용 윈드스크린 출시",
-        "description": "모터사이클 파츠 전문업체 MSR(동보모터스)이 SYM 조이시티300 전용 윈드스크린을 선보였다.이번 제품은 중형과 롱 타입 2종으로 구성되며, 넓은 바람막이 면적을 확보해 주행 중 라이더에게 직접 전달되는 바람을 효과적으로 줄이도록 설계됐다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "로얄엔필드, 요코하마서 ‘불릿 650 커스텀' 세계 최초 공개",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
