@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-09T06:22:41.232986+00:00",
+    "lastUpdatedISO": "2026-12-10T10:08:27.205401+00:00",
     "channelCount": 6,
-    "successCount": 1,
-    "failCount": 5
+    "successCount": 6,
+    "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_--5DIat7Y-Q",
+      "videoId": "--5DIat7Y-Q",
+      "title": "디자인 좋고! 스펙 좋고! 감성 좋고!야마하 I 야마하 XSR125",
+      "url": "https://www.youtube.com/shorts/--5DIat7Y-Q",
+      "thumbnail": "https://i2.ytimg.com/vi/--5DIat7Y-Q/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-09T07:58:17+00:00"
+    },
     {
       "id": "yt_8IzgbmoSQSU",
       "videoId": "8IzgbmoSQSU",
@@ -15,6 +25,16 @@
       "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
       "brandGroup": "honda",
       "publishedAt": "2026-12-09T01:00:28+00:00"
+    },
+    {
+      "id": "yt_VDZH6ePVXW0",
+      "videoId": "VDZH6ePVXW0",
+      "title": "오토바이도 자동 변속 시대? 클러치 없는 y-amt 설명 #야마하",
+      "url": "https://www.youtube.com/shorts/VDZH6ePVXW0",
+      "thumbnail": "https://i3.ytimg.com/vi/VDZH6ePVXW0/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-08T20:45:13+00:00"
     },
     {
       "id": "yt_3czNd2qZaWc",
@@ -67,16 +87,6 @@
       "publishedAt": "2026-12-04T01:00:34+00:00"
     },
     {
-      "id": "yt_8uKR34SwQiA",
-      "videoId": "8uKR34SwQiA",
-      "title": "시대를 초월한 문화적 아이콘 / 야마하 XSR125 #야마하#XSR125 #가변밸브 #shorts",
-      "url": "https://www.youtube.com/shorts/8uKR34SwQiA",
-      "thumbnail": "https://i1.ytimg.com/vi/8uKR34SwQiA/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-12-03T05:55:50+00:00"
-    },
-    {
       "id": "yt_E2cGoPKn_7A",
       "videoId": "E2cGoPKn_7A",
       "title": "2027 할리데이비슨 로드 글라이드 & 스트리트 글라이드 | 할리데이비슨 | Harley-Davidson | Harleydavidson",
@@ -125,16 +135,6 @@
       "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
       "brandGroup": "honda",
       "publishedAt": "2026-11-20T01:00:14+00:00"
-    },
-    {
-      "id": "yt_epN_Gqk_fws",
-      "videoId": "epN_Gqk_fws",
-      "title": "전설의 레이싱 컬러의 귀환 2026 XSR900GP ㅣ 야마하 모터사이클 공식 영상 YAMAHA MOTORCYCLE OFFICIAL #오토바이 #이륜차 #모터사이클",
-      "url": "https://www.youtube.com/watch?v=epN_Gqk_fws",
-      "thumbnail": "https://i2.ytimg.com/vi/epN_Gqk_fws/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-11-19T00:33:01+00:00"
     },
     {
       "id": "yt_GIQOyO1UAVc",
