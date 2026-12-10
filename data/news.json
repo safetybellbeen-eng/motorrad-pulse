@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-10",
-    "dayLabel": "THURSDAY",
-    "lastUpdated": "06:53 PM",
+    "date": "2026-12-11",
+    "dayLabel": "FRIDAY",
+    "lastUpdated": "08:01 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 6건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-10T18:53:58.681400+09:00",
+    "lastUpdatedISO": "2026-12-11T08:01:33.425651+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -123,7 +123,7 @@
       "publishedAt": "2026-12-09T14:37:42+09:00",
       "category": "PRODUCT_TECH",
       "summary": "스트리트 트리플 798 RS, 차세대 Moto2 레이싱 기술을 도로 위에 구현트라이엄프 코리아는 트라이엄프 모터사이클이 차세대 Moto2 레이싱 기술을 바탕으로 개발한 신형 스트리트 트리플 798 RS를 공개했다고 밝혔다.",
-      "importance": 3.0,
+      "importance": 2.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
@@ -176,7 +176,7 @@
       "publishedAt": "2026-12-09T20:32:02+09:00",
       "category": "PRODUCT_TECH",
       "summary": "벤다코리아, 국내시장 안착위해 본사와 협력 대폭 강화유럽 디자인·중국 개발 역량 결합, ATV·UTV·스쿠터로 제품군 확대...벤다코리아, 판매 개시 약 3개월 만에 200대, 추가 모델 인증 준비... 벤다(BENDA)가 EICMA 2026에서 692cc V2 엔진을 중심으로 크루저와 어드벤처, 로드스터를 아우르는 제품군을 선보였다.",
-      "importance": 2.0,
+      "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
