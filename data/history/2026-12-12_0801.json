@@ -1,0 +1,45 @@
+{
+  "savedAtISO": "2026-12-12T08:01:45.840444+09:00",
+  "articles": [
+    {
+      "id": "c3b5e5c8fccfea67",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "ELECTRIFICATION"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-11T11:25:52+09:00"
+    },
+    {
+      "id": "1ca57f48b6bb552a",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-10T12:28:54+09:00"
+    },
+    {
+      "id": "ed66dbe7b409f5b1",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL",
+        "ELECTRIFICATION"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-10T12:26:25+09:00"
+    }
+  ]
+}
