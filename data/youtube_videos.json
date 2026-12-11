@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-10T10:08:27.205401+00:00",
+    "lastUpdatedISO": "2026-12-11T11:22:08.191730+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_aFMWNiVz4ZE",
+      "videoId": "aFMWNiVz4ZE",
+      "title": "솔직히 쿼터급 스쿠터 디자인 1등 I 야마하 모터사이클 XMAX 300",
+      "url": "https://www.youtube.com/shorts/aFMWNiVz4ZE",
+      "thumbnail": "https://i2.ytimg.com/vi/aFMWNiVz4ZE/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-11T08:49:14+00:00"
+    },
     {
       "id": "yt_--5DIat7Y-Q",
       "videoId": "--5DIat7Y-Q",
@@ -65,16 +75,6 @@
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-12-07T05:38:35+00:00"
-    },
-    {
-      "id": "yt_cZBH6luvdzg",
-      "videoId": "cZBH6luvdzg",
-      "title": "편하고. 예쁘고. 빠르다. 그리고 무엇보다. 안전하다. 야마하 NMAX 엔맥스",
-      "url": "https://www.youtube.com/shorts/cZBH6luvdzg",
-      "thumbnail": "https://i4.ytimg.com/vi/cZBH6luvdzg/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-12-04T07:55:35+00:00"
     },
     {
       "id": "yt_bNDH_ZD3r4U",
