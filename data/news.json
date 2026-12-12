@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-12",
     "dayLabel": "SATURDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-12T08:01:45.839650+09:00",
+    "lastUpdatedISO": "2026-12-12T13:01:26.181615+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -79,16 +79,9 @@
     "competitor": [],
     "productTech": [
       {
-        "title": "[뉴아이템] 샤드, 가와사키 KLE500용 ‘샤드 4P 피팅 키트’ 출시",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "title": "한국이륜자동차제작자협회, 포항 배터리 엑스포 참가",
+        "description": "KS 교환형 배터리 7종·공유스테이션 전시, 전기이륜차 표준화 방향 제시...시민 참여 폐이차전지 회수 행사 진행, 전국 공동 AS망 활용한 자원순환 체계 추진...",
         "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "전동화 기술 적용 확대",
-        "description": "오늘 수집된 주요 뉴스에서 관련 보도가 2건 확인되었습니다.",
-        "relatedNewsCount": 2,
         "impact": "Low",
         "bmwNote": "Motorcycle 전동화 기술의 적용 속도와 경쟁 브랜드의 출시 전략, 실제 시장 반응을 지속적으로 확인할 필요가 있습니다."
       }
@@ -112,41 +105,6 @@
       "bmwInsight": "Motorcycle 전동화 기술의 적용 속도와 경쟁 브랜드의 출시 전략, 실제 시장 반응을 지속적으로 확인할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
-    },
-    {
-      "id": "1ca57f48b6bb552a",
-      "title": "[뉴아이템] 샤드, 가와사키 KLE500용 ‘샤드 4P 피팅 키트’ 출시",
-      "url": "https://www.kmnews.net/NEWS/?idx=176928772&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-10T12:28:54+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": null,
-      "importance": 2.0,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": false,
-      "topNewsGroup": null
-    },
-    {
-      "id": "ed66dbe7b409f5b1",
-      "title": "[뉴아이템] 옵티메이트, 모터사이클 전용 듀얼 USB 충전기 'O-105·O-115' 출시",
-      "url": "https://www.kmnews.net/NEWS/?idx=176928761&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-10T12:26:25+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "요시무라코리아가 모터사이클 배터리 관리 전문 브랜드 옵티메이트(OptiMate)의 모터사이클 전용 듀얼 USB 충전기 ‘O-105’와 ‘O-115’를 선보였다. 별도의 배선 작업 없이 사용할 수 있는 제품이다. 두 제품은 BMW와 트라이엄프 등 일부 모터사이클에 적용된 지름 12mm DIN 규격 전원 소켓에 직접 연결하는 방식이다.",
-      "importance": 1.5,
-      "whyItMatters": "Motorcycle 전동화 및 관련 기술 변화와 관련된 기사입니다. 향후 제품 전략과 고객 기대수준 변화 여부를 확인할 필요가 있습니다.",
-      "bmwInsight": "Motorcycle 전동화 기술의 적용 속도와 경쟁 브랜드의 출시 전략, 실제 시장 반응을 지속적으로 확인할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
       "rank": 1
     }
   ],
@@ -156,24 +114,14 @@
     "competitor": [],
     "productTech": [
       {
-        "title": "[뉴아이템] 샤드, 가와사키 KLE500용 ‘샤드 4P 피팅 키트’ 출시",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "title": "한국이륜자동차제작자협회, 포항 배터리 엑스포 참가",
+        "description": "KS 교환형 배터리 7종·공유스테이션 전시, 전기이륜차 표준화 방향 제시...시민 참여 폐이차전지 회수 행사 진행, 전국 공동 AS망 활용한 자원순환 체계 추진...",
         "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "전동화 기술 적용 확대",
-        "description": "오늘 수집된 주요 뉴스에서 관련 보도가 2건 확인되었습니다.",
-        "relatedNewsCount": 2,
         "impact": "Low",
         "bmwNote": "Motorcycle 전동화 기술의 적용 속도와 경쟁 브랜드의 출시 전략, 실제 시장 반응을 지속적으로 확인할 필요가 있습니다.",
         "brandRole": "INDUSTRY",
         "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "GROUPED"
+        "insightType": "SINGLE_SIGNAL"
       }
     ],
     "customerTrend": []
