@@ -1,29 +1,4 @@
 {
-  "lastCollectedAt": "2026-12-13T08:01:17.427887+09:00",
-  "news": [
-    {
-      "title": "한국이륜자동차제작자협회, 포항 배터리 엑스포 참가",
-      "url": "https://www.kmnews.net/E-BIKE/?idx=176951319&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "publishedAt": "2026-12-11T11:25:52+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 8,
-      "brandGroups": [],
-      "acquisitionMethod": "google_news",
-      "description": "한국이륜자동차제작자협회, 포항 배터리 엑스포 참가&nbsp;&nbsp;한국이륜차신문",
-      "id": "c3b5e5c8fccfea67",
-      "collectedAt": "2026-12-12T13:01:09.842532+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    }
-  ]
+  "lastCollectedAt": "2026-12-13T13:01:13.695309+09:00",
+  "news": []
 }
