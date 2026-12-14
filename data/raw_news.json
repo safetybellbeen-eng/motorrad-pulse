@@ -1,4 +1,29 @@
 {
-  "lastCollectedAt": "2026-12-14T08:01:15.934085+09:00",
-  "news": []
+  "lastCollectedAt": "2026-12-14T13:01:09.014770+09:00",
+  "news": [
+    {
+      "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
+      "url": "https://www.kmnews.net/SPECIAL/?idx=176990798&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "publishedAt": "2026-12-14T11:05:19+09:00",
+      "sourceTier": "motorcycle_media",
+      "sourceQualityScore": 90,
+      "businessRelevanceScore": 22,
+      "brandGroups": [],
+      "acquisitionMethod": "google_news",
+      "description": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지&nbsp;&nbsp;한국이륜차신문",
+      "id": "0fa64a492b758b38",
+      "collectedAt": "2026-12-14T13:01:09.014770+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    }
+  ]
 }
