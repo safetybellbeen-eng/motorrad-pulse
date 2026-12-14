@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-13T09:25:11.379145+00:00",
+    "lastUpdatedISO": "2026-12-14T09:49:22.683479+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_xfUQp3Psu2g",
+      "videoId": "xfUQp3Psu2g",
+      "title": "이번에는 랠리 머신? 끝없는 XSR125의 변신 I 야마하 XSR 125",
+      "url": "https://www.youtube.com/shorts/xfUQp3Psu2g",
+      "thumbnail": "https://i1.ytimg.com/vi/xfUQp3Psu2g/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-14T08:42:03+00:00"
+    },
     {
       "id": "yt_aFMWNiVz4ZE",
       "videoId": "aFMWNiVz4ZE",
@@ -65,16 +75,6 @@
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-12-07T06:11:47+00:00"
-    },
-    {
-      "id": "yt_Erp0P3Pd-i8",
-      "videoId": "Erp0P3Pd-i8",
-      "title": "더 가볍고 안정적인 도심이동을 위한 선택! 트리시티125 특장점 #트리시티 #야마하",
-      "url": "https://www.youtube.com/watch?v=Erp0P3Pd-i8",
-      "thumbnail": "https://i2.ytimg.com/vi/Erp0P3Pd-i8/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-12-07T05:38:35+00:00"
     },
     {
       "id": "yt_bNDH_ZD3r4U",
