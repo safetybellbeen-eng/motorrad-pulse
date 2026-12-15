@@ -1,11 +1,31 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-14T09:49:22.683479+00:00",
+    "lastUpdatedISO": "2026-12-15T15:54:39.702328+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_YEcdpnJKbb8",
+      "videoId": "YEcdpnJKbb8",
+      "title": "혼다 CB500 \"FOUR for Everyday\" l CB500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣNaked",
+      "url": "https://www.youtube.com/shorts/YEcdpnJKbb8",
+      "thumbnail": "https://i2.ytimg.com/vi/YEcdpnJKbb8/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-15T03:00:25+00:00"
+    },
+    {
+      "id": "yt_DX3DiBu0CcM",
+      "videoId": "DX3DiBu0CcM",
+      "title": "혼다 CB500 \"FOUR for Everyday\" l CB500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣNaked",
+      "url": "https://www.youtube.com/watch?v=DX3DiBu0CcM",
+      "thumbnail": "https://i1.ytimg.com/vi/DX3DiBu0CcM/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-15T03:00:09+00:00"
+    },
     {
       "id": "yt_xfUQp3Psu2g",
       "videoId": "xfUQp3Psu2g",
@@ -137,16 +157,6 @@
       "publishedAt": "2026-11-20T01:00:14+00:00"
     },
     {
-      "id": "yt_GIQOyO1UAVc",
-      "videoId": "GIQOyO1UAVc",
-      "title": "[바이크 팁] 가을철, 이 때는 한 번 더 주의! | Honda Class #shorts",
-      "url": "https://www.youtube.com/shorts/GIQOyO1UAVc",
-      "thumbnail": "https://i4.ytimg.com/vi/GIQOyO1UAVc/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-11-13T05:00:11+00:00"
-    },
-    {
       "id": "yt_agOBHWSpPXs",
       "videoId": "agOBHWSpPXs",
       "title": "BMW MOTORRAD DAYS 2026",
@@ -155,16 +165,6 @@
       "channelTitle": "BMWMotorradKorea",
       "brandGroup": "bmw",
       "publishedAt": "2026-11-10T02:02:12+00:00"
-    },
-    {
-      "id": "yt_enRCoEGpJ_U",
-      "videoId": "enRCoEGpJ_U",
-      "title": "[Honda Motorcycle Homecoming Kumamoto 2026 하이라이트] 오직 혼다 오너만 누릴 수 있는 뜨겁고도 다정한 가을날ㅣ#하이라이트 #혼다모터사이클",
-      "url": "https://www.youtube.com/shorts/enRCoEGpJ_U",
-      "thumbnail": "https://i2.ytimg.com/vi/enRCoEGpJ_U/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-11-10T01:59:39+00:00"
     },
     {
       "id": "yt_Z9e_2ufsw5c",
