@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-15",
     "dayLabel": "TUESDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "Adventure 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 Adventure 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-15T08:01:29.605171+09:00",
+    "lastUpdatedISO": "2026-12-15T13:01:30.610397+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -80,7 +80,7 @@
         "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
         "description": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
         "relatedNewsCount": 1,
-        "impact": "Medium",
+        "impact": "Low",
         "bmwNote": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다."
       }
     ],
@@ -98,7 +98,7 @@
       "publishedAt": "2026-12-14T11:05:19+09:00",
       "category": "PRODUCT_TECH",
       "summary": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
-      "importance": 2.5,
+      "importance": 2.0,
       "whyItMatters": "Motorcycle 제품 및 기술 변화와 관련된 기사입니다. 향후 Premium Motorcycle 고객의 제품 기대수준에 영향을 줄 수 있는 요소인지 확인할 필요가 있습니다.",
       "bmwInsight": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
       "isTopNews": true,
@@ -115,7 +115,7 @@
         "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
         "description": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
         "relatedNewsCount": 1,
-        "impact": "Medium",
+        "impact": "Low",
         "bmwNote": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
         "brandRole": "INDUSTRY",
         "intelligenceTopic": "PRODUCT_TECH",
