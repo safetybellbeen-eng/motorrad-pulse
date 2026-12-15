@@ -1,0 +1,20 @@
+{
+  "savedAtISO": "2026-12-15T18:01:31.359441+09:00",
+  "articles": [
+    {
+      "id": "0fa64a492b758b38",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "ADVENTURE",
+        "TOURING",
+        "SCOOTER"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-14T11:05:19+09:00"
+    }
+  ]
+}
