@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-15",
-    "dayLabel": "TUESDAY",
-    "lastUpdated": "06:01 PM",
+    "date": "2026-12-16",
+    "dayLabel": "WEDNESDAY",
+    "lastUpdated": "12:35 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "Adventure 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 Adventure 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-15T18:01:31.358894+09:00",
+    "lastUpdatedISO": "2026-12-16T00:35:51.582650+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
