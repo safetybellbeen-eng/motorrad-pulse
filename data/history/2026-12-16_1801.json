@@ -1,0 +1,31 @@
+{
+  "savedAtISO": "2026-12-16T18:01:51.737437+09:00",
+  "articles": [
+    {
+      "id": "c418c45eb571a860",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "동아일보",
+      "domain": "www.donga.com",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-15T19:24:45+09:00"
+    },
+    {
+      "id": "128e75420bc67cd9",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-16T12:01:32+09:00"
+    }
+  ]
+}

@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-16",
     "dayLabel": "WEDNESDAY",
-    "lastUpdated": "01:01 PM",
+    "lastUpdated": "06:01 PM",
     "isSampleData": false,
     "todaySignal": {
-      "headline": "신규 모델 및 Adventure 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 1건, Adventure 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "headline": "신규 모델 관련 뉴스 증가",
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-16T13:01:45.691608+09:00",
+    "lastUpdatedISO": "2026-12-16T18:01:51.736702+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -76,7 +76,15 @@
   },
   "marketIntelligence": {
     "market": [],
-    "competitor": [],
+    "competitor": [
+      {
+        "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
+        "description": "Z900·Ninja ZX-4RR 추가 할인, 주요 모델 구매 혜택 확대...롯데카드 최대 60개월 저금리 장기할부 동시 적용... 가와사키 모터사이클 공식 수입원 대전기계공업이 ‘겨울 프로모션’을 실시한다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
+      }
+    ],
     "productTech": [
       {
         "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
@@ -84,13 +92,6 @@
         "relatedNewsCount": 1,
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
-        "description": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다."
       }
     ],
     "customerTrend": []
@@ -117,19 +118,19 @@
       "rank": 1
     },
     {
-      "id": "0fa64a492b758b38",
-      "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
-      "url": "https://www.kmnews.net/SPECIAL/?idx=176990798&bmode=view",
+      "id": "128e75420bc67cd9",
+      "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
+      "url": "https://www.kmnews.net/NEWS/?idx=177045390&bmode=view",
       "source": "한국이륜차신문",
       "sourceType": "media",
       "sourceGroup": "kmnews",
       "brandGroups": [],
-      "publishedAt": "2026-12-14T11:05:19+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
+      "publishedAt": "2026-12-16T12:01:32+09:00",
+      "category": "COMPETITOR",
+      "summary": "Z900·Ninja ZX-4RR 추가 할인, 주요 모델 구매 혜택 확대...롯데카드 최대 60개월 저금리 장기할부 동시 적용... 가와사키 모터사이클 공식 수입원 대전기계공업이 ‘겨울 프로모션’을 실시한다.",
       "importance": 2.0,
-      "whyItMatters": "Motorcycle 제품 및 기술 변화와 관련된 기사입니다. 향후 Premium Motorcycle 고객의 제품 기대수준에 영향을 줄 수 있는 요소인지 확인할 필요가 있습니다.",
-      "bmwInsight": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
+      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
       "rank": 2
@@ -137,7 +138,18 @@
   ],
   "marketIntelligenceV2": {
     "ownWatch": [],
-    "market": [],
+    "market": [
+      {
+        "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
+        "description": "Z900·Ninja ZX-4RR 추가 할인, 주요 모델 구매 혜택 확대...롯데카드 최대 60개월 저금리 장기할부 동시 적용... 가와사키 모터사이클 공식 수입원 대전기계공업이 ‘겨울 프로모션’을 실시한다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
+        "intelligenceTopic": "COMPETITOR",
+        "insightType": "SINGLE_SIGNAL"
+      }
+    ],
     "competitor": [],
     "productTech": [
       {
@@ -147,16 +159,6 @@
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
         "brandRole": "COMPETITOR",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
-        "description": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
         "intelligenceTopic": "PRODUCT_TECH",
         "insightType": "SINGLE_SIGNAL"
       }
