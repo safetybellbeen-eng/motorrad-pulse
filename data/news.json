@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-16",
-    "dayLabel": "WEDNESDAY",
-    "lastUpdated": "06:35 PM",
+    "date": "2026-12-17",
+    "dayLabel": "THURSDAY",
+    "lastUpdated": "08:01 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-16T18:35:24.176676+09:00",
+    "lastUpdatedISO": "2026-12-17T08:01:41.738210+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -51,13 +51,13 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 2,
+        "newsCount": 3,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
         "signal": "NEW",
         "activity": "HIGH",
-        "topArticleTitle": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
-        "topArticleUrl": "https://www.donga.com/news//article/all/20261215/135206999/2",
+        "topArticleTitle": "[현장영상] 혼다코리아, 500㏄급 4기통 모터사이클 2종 출시",
+        "topArticleUrl": "https://www.fnnews.com/news/202612161405244046",
         "signalDetails": {
           "NEW_MODEL": "NEW"
         }
@@ -95,8 +95,8 @@
     "productTech": [
       {
         "title": "신제품·기술 관련 뉴스 확대",
-        "description": "Honda 등 주요 브랜드에서 관련 뉴스 2건이 확인되었습니다.",
-        "relatedNewsCount": 2,
+        "description": "Honda 등 주요 브랜드에서 관련 뉴스 3건이 확인되었습니다.",
+        "relatedNewsCount": 3,
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       }
@@ -122,7 +122,26 @@
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "id": "602d67172c89b548",
+      "title": "[현장영상] 혼다코리아, 500㏄급 4기통 모터사이클 2종 출시",
+      "url": "https://www.fnnews.com/news/202612161405244046",
+      "source": "파이낸셜뉴스",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "publishedAt": "2026-12-16T14:17:10+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "혼다코리아가 클러치 레버 조작 없이 변속할 수 있는 500㏄급 모터사이클 2종을 국내 시장에 출시했다. 혼다코리아는 지난 15일 2세대 전자제어 클러치 시스템을 탑재한 'CB500 SUPER FOUR E-클러치'와 'CBR500R FOUR E-클러치'를 공식 출시했다고 밝혔다.",
+      "importance": 2.5,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": false,
+      "topNewsGroup": null
     },
     {
       "id": "c418c45eb571a860",
@@ -136,13 +155,13 @@
       ],
       "publishedAt": "2026-12-15T19:24:45+09:00",
       "category": "PRODUCT_TECH",
-      "summary": "혼다코리아가 500cc급 직렬 4기통 엔진과 2세대 전자식 클러치 시스템을 적용한 미들급 모터사이클 2종을 국내에 출시한다.혼다코리아는 ‘CB500 슈퍼 포 E-클러치’와 ‘CBR500R 포 E-클러치’를 공식 출시한다고 15일 밝혔다. 두 모델은 30년 넘게 이어진…",
-      "importance": 2.5,
+      "summary": null,
+      "importance": 2.0,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
+      "rank": 1
     },
     {
       "id": "6a78d686b3445e17",
@@ -175,7 +194,7 @@
       "publishedAt": "2026-12-16T12:01:32+09:00",
       "category": "COMPETITOR",
       "summary": "Z900·Ninja ZX-4RR 추가 할인, 주요 모델 구매 혜택 확대...롯데카드 최대 60개월 저금리 장기할부 동시 적용... 가와사키 모터사이클 공식 수입원 대전기계공업이 ‘겨울 프로모션’을 실시한다.",
-      "importance": 2.0,
+      "importance": 1.5,
       "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
@@ -212,8 +231,8 @@
     "productTech": [
       {
         "title": "신제품·기술 관련 뉴스 확대",
-        "description": "Honda 등 주요 브랜드에서 관련 뉴스 2건이 확인되었습니다.",
-        "relatedNewsCount": 2,
+        "description": "Honda 등 주요 브랜드에서 관련 뉴스 3건이 확인되었습니다.",
+        "relatedNewsCount": 3,
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
         "brandRole": "COMPETITOR",
