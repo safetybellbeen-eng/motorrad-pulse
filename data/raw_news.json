@@ -1,6 +1,32 @@
 {
-  "lastCollectedAt": "2026-12-16T08:01:18.717829+09:00",
+  "lastCollectedAt": "2026-12-16T13:01:26.731176+09:00",
   "news": [
+    {
+      "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
+      "url": "https://www.donga.com/news//article/all/20261215/135206999/2",
+      "source": "동아일보",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "publishedAt": "2026-12-15T19:24:45+09:00",
+      "sourceTier": "business_media",
+      "sourceQualityScore": 75,
+      "businessRelevanceScore": 27,
+      "brandGroups": [
+        "honda"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시&nbsp;&nbsp;동아일보클러치 조작 없이 변속…혼다, 500㏄급 모터사이클 2종 출시&nbsp;&nbsp;파이낸셜뉴스혼다, 500㏄급 4기통 모터사이클 2종 출시…1068만원부터&nbsp;&nbsp;뉴스1“칼바람도 두렵지 않다”…혼다와 ‘혼연일체’ 라이딩, 탈때마다 도파민 폭발&nbsp;&nbsp;매일경제“500cc급 직렬 4기통 매력”…혼다, ‘CB500·CBR500R’ 국내 출시&nbsp;&nbsp;주간한국혼다, CB500·CBR500R 출시..4기통 E-클러치&nbsp;",
+      "id": "c418c45eb571a860",
+      "collectedAt": "2026-12-16T13:01:26.731176+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    },
     {
       "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
       "url": "https://www.kmnews.net/SPECIAL/?idx=176990798&bmode=view",
