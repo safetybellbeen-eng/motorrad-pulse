@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-16",
     "dayLabel": "WEDNESDAY",
-    "lastUpdated": "06:01 PM",
+    "lastUpdated": "06:35 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-16T18:01:51.736702+09:00",
+    "lastUpdatedISO": "2026-12-16T18:35:24.176676+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -31,13 +31,13 @@
         "signalDetails": {}
       },
       "triumph": {
-        "newsCount": 0,
+        "newsCount": 1,
         "primaryTheme": null,
         "secondaryTheme": null,
-        "signal": "NO_SIGNIFICANT_UPDATE",
+        "signal": "NORMAL",
         "activity": "LOW",
-        "topArticleTitle": null,
-        "topArticleUrl": null,
+        "topArticleTitle": "트라이엄프, 12월 크리스마스 특별 할인 프로모션",
+        "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177045288&bmode=view",
         "signalDetails": {}
       },
       "harley": {
@@ -51,11 +51,11 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 1,
+        "newsCount": 2,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
         "signal": "NEW",
-        "activity": "MEDIUM",
+        "activity": "HIGH",
         "topArticleTitle": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
         "topArticleUrl": "https://www.donga.com/news//article/all/20261215/135206999/2",
         "signalDetails": {
@@ -78,6 +78,13 @@
     "market": [],
     "competitor": [
       {
+        "title": "트라이엄프, 12월 크리스마스 특별 할인 프로모션",
+        "description": "모던 클래식 및 400 시리즈 주요 모델 최대 15% 할인...일부 모델 24개월 무이자 할부 혜택 제공... 트라이엄프 코리아가 크리스마스 시즌을 맞아 12월 한 달간 모터사이클 특별 할인 프로모션을 진행한다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
+      },
+      {
         "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
         "description": "Z900·Ninja ZX-4RR 추가 할인, 주요 모델 구매 혜택 확대...롯데카드 최대 60개월 저금리 장기할부 동시 적용... 가와사키 모터사이클 공식 수입원 대전기계공업이 ‘겨울 프로모션’을 실시한다.",
         "relatedNewsCount": 1,
@@ -87,9 +94,9 @@
     ],
     "productTech": [
       {
-        "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
-        "description": "혼다코리아가 500cc급 직렬 4기통 엔진과 2세대 전자식 클러치 시스템을 적용한 미들급 모터사이클 2종을 국내에 출시한다.혼다코리아는 ‘CB500 슈퍼 포 E-클러치’와 ‘CBR500R 포 E-클러치’를 공식 출시한다고 15일 밝혔다. 두 모델은 30년 넘게 이어진…",
-        "relatedNewsCount": 1,
+        "title": "신제품·기술 관련 뉴스 확대",
+        "description": "Honda 등 주요 브랜드에서 관련 뉴스 2건이 확인되었습니다.",
+        "relatedNewsCount": 2,
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       }
@@ -97,6 +104,26 @@
     "customerTrend": []
   },
   "news": [
+    {
+      "id": "7e79ac3508ea0ce9",
+      "title": "트라이엄프, 12월 크리스마스 특별 할인 프로모션",
+      "url": "https://www.kmnews.net/NEWS/?idx=177045288&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "triumph",
+      "brandGroups": [
+        "triumph"
+      ],
+      "publishedAt": "2026-12-16T11:57:34+09:00",
+      "category": "COMPETITOR",
+      "summary": "모던 클래식 및 400 시리즈 주요 모델 최대 15% 할인...일부 모델 24개월 무이자 할부 혜택 제공... 트라이엄프 코리아가 크리스마스 시즌을 맞아 12월 한 달간 모터사이클 특별 할인 프로모션을 진행한다.",
+      "importance": 2.0,
+      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 1
+    },
     {
       "id": "c418c45eb571a860",
       "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
@@ -115,7 +142,27 @@
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "id": "6a78d686b3445e17",
+      "title": "클러치 조작 없이 변속…혼다, 500㏄급 모터사이클 2종 출시",
+      "url": "https://www.fnnews.com/news/202612151334213610",
+      "source": "파이낸셜뉴스",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "publishedAt": "2026-12-15T13:35:25+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "혼다코리아가 클러치 레버를 조작하지 않고도 변속할 수 있는 500㏄급 모터사이클 2종을 국내 시장에 선보인다.CBR500R FOUR는 실버와 맷 블랙, 레드 등 3가지 색상으로 가격은 1148만원이다.",
+      "importance": 2.0,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 3
     },
     {
       "id": "128e75420bc67cd9",
@@ -133,7 +180,7 @@
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
+      "rank": 4
     }
   ],
   "marketIntelligenceV2": {
@@ -150,17 +197,28 @@
         "insightType": "SINGLE_SIGNAL"
       }
     ],
-    "competitor": [],
+    "competitor": [
+      {
+        "title": "트라이엄프, 12월 크리스마스 특별 할인 프로모션",
+        "description": "모던 클래식 및 400 시리즈 주요 모델 최대 15% 할인...일부 모델 24개월 무이자 할부 혜택 제공... 트라이엄프 코리아가 크리스마스 시즌을 맞아 12월 한 달간 모터사이클 특별 할인 프로모션을 진행한다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+        "brandRole": "COMPETITOR",
+        "intelligenceTopic": "COMPETITOR",
+        "insightType": "SINGLE_SIGNAL"
+      }
+    ],
     "productTech": [
       {
-        "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
-        "description": "혼다코리아가 500cc급 직렬 4기통 엔진과 2세대 전자식 클러치 시스템을 적용한 미들급 모터사이클 2종을 국내에 출시한다.혼다코리아는 ‘CB500 슈퍼 포 E-클러치’와 ‘CBR500R 포 E-클러치’를 공식 출시한다고 15일 밝혔다. 두 모델은 30년 넘게 이어진…",
-        "relatedNewsCount": 1,
+        "title": "신제품·기술 관련 뉴스 확대",
+        "description": "Honda 등 주요 브랜드에서 관련 뉴스 2건이 확인되었습니다.",
+        "relatedNewsCount": 2,
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
         "brandRole": "COMPETITOR",
         "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
+        "insightType": "GROUPED"
       }
     ],
     "customerTrend": []
