@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-15T15:54:39.702328+00:00",
+    "lastUpdatedISO": "2026-12-16T09:41:49.353193+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_vn_PPDtnrHQ",
+      "videoId": "vn_PPDtnrHQ",
+      "title": "저속 밸런스도 필요한 스킬이라는 점! HEC 타운라이더 수강생이 말하는 후기ㅣ혼다 에듀케이션센터",
+      "url": "https://www.youtube.com/shorts/vn_PPDtnrHQ",
+      "thumbnail": "https://i3.ytimg.com/vi/vn_PPDtnrHQ/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-16T05:30:02+00:00"
+    },
     {
       "id": "yt_YEcdpnJKbb8",
       "videoId": "YEcdpnJKbb8",
@@ -145,16 +155,6 @@
       "channelTitle": "할리데이비슨 코리아 (Harley-Davidson of Korea)",
       "brandGroup": "harley",
       "publishedAt": "2026-11-27T07:39:08+00:00"
-    },
-    {
-      "id": "yt_0nXk-LPUZVY",
-      "videoId": "0nXk-LPUZVY",
-      "title": "\"다시 HEC를 찾은 이유\" 타운라이더 수강생이 말하는 후기ㅣ혼다 에듀케이션센터 #HEC #굿라이더",
-      "url": "https://www.youtube.com/shorts/0nXk-LPUZVY",
-      "thumbnail": "https://i1.ytimg.com/vi/0nXk-LPUZVY/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-11-20T01:00:14+00:00"
     },
     {
       "id": "yt_agOBHWSpPXs",
