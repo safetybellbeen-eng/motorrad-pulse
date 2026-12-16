@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-16",
     "dayLabel": "WEDNESDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
-      "headline": "Adventure 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 Adventure 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "headline": "신규 모델 및 Adventure 관련 뉴스 증가",
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 1건, Adventure 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-16T08:01:37.107267+09:00",
+    "lastUpdatedISO": "2026-12-16T13:01:45.691608+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -51,14 +51,16 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 0,
-        "primaryTheme": null,
+        "newsCount": 1,
+        "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
-        "signal": "NO_SIGNIFICANT_UPDATE",
-        "activity": "LOW",
-        "topArticleTitle": null,
-        "topArticleUrl": null,
-        "signalDetails": {}
+        "signal": "NEW",
+        "activity": "MEDIUM",
+        "topArticleTitle": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
+        "topArticleUrl": "https://www.donga.com/news//article/all/20261215/135206999/2",
+        "signalDetails": {
+          "NEW_MODEL": "NEW"
+        }
       },
       "yamaha": {
         "newsCount": 0,
@@ -77,6 +79,13 @@
     "competitor": [],
     "productTech": [
       {
+        "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
+        "description": "혼다코리아가 500cc급 직렬 4기통 엔진과 2세대 전자식 클러치 시스템을 적용한 미들급 모터사이클 2종을 국내에 출시한다.혼다코리아는 ‘CB500 슈퍼 포 E-클러치’와 ‘CBR500R 포 E-클러치’를 공식 출시한다고 15일 밝혔다. 두 모델은 30년 넘게 이어진…",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
+      },
+      {
         "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
         "description": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
         "relatedNewsCount": 1,
@@ -87,6 +96,26 @@
     "customerTrend": []
   },
   "news": [
+    {
+      "id": "c418c45eb571a860",
+      "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
+      "url": "https://www.donga.com/news//article/all/20261215/135206999/2",
+      "source": "동아일보",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "publishedAt": "2026-12-15T19:24:45+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "혼다코리아가 500cc급 직렬 4기통 엔진과 2세대 전자식 클러치 시스템을 적용한 미들급 모터사이클 2종을 국내에 출시한다.혼다코리아는 ‘CB500 슈퍼 포 E-클러치’와 ‘CBR500R 포 E-클러치’를 공식 출시한다고 15일 밝혔다. 두 모델은 30년 넘게 이어진…",
+      "importance": 2.5,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 1
+    },
     {
       "id": "0fa64a492b758b38",
       "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
@@ -103,7 +132,7 @@
       "bmwInsight": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 1
+      "rank": 2
     }
   ],
   "marketIntelligenceV2": {
@@ -111,6 +140,16 @@
     "market": [],
     "competitor": [],
     "productTech": [
+      {
+        "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
+        "description": "혼다코리아가 500cc급 직렬 4기통 엔진과 2세대 전자식 클러치 시스템을 적용한 미들급 모터사이클 2종을 국내에 출시한다.혼다코리아는 ‘CB500 슈퍼 포 E-클러치’와 ‘CBR500R 포 E-클러치’를 공식 출시한다고 15일 밝혔다. 두 모델은 30년 넘게 이어진…",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "COMPETITOR",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      },
       {
         "title": "[미리보는 2027] 어드벤처 스쿠터, 125cc 출퇴근형부터 700cc급 투어링까지",
         "description": "EICMA 2026_장르별 핫이슈 '어드벤처 스쿠터' 자동변속과 수납의 편의성에 큰 앞바퀴와 긴 서스펜션을 더해 주행 범위 확대 125cc 출퇴근형부터 689cc 2기통 투어링 모델까지 어드벤처 스쿠터의 선택지가 넓어졌다. EICMA 2026에서 혼다는 신형 ADV125를, 야마하는 새로운 RW 시리즈를 선보였다.",
