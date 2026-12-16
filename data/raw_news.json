@@ -1,6 +1,32 @@
 {
-  "lastCollectedAt": "2026-12-16T18:01:19.756817+09:00",
+  "lastCollectedAt": "2026-12-16T18:35:02.243401+09:00",
   "news": [
+    {
+      "title": "트라이엄프, 12월 크리스마스 특별 할인 프로모션",
+      "url": "https://www.kmnews.net/NEWS/?idx=177045288&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "triumph",
+      "publishedAt": "2026-12-16T11:57:34+09:00",
+      "sourceTier": "motorcycle_media",
+      "sourceQualityScore": 90,
+      "businessRelevanceScore": 10,
+      "brandGroups": [
+        "triumph"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "트라이엄프, 12월 크리스마스 특별 할인 프로모션&nbsp;&nbsp;한국이륜차신문",
+      "id": "7e79ac3508ea0ce9",
+      "collectedAt": "2026-12-16T18:35:02.243401+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    },
     {
       "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
       "url": "https://www.donga.com/news//article/all/20261215/135206999/2",
@@ -28,6 +54,32 @@
       "relatedCoverageCount": 1
     },
     {
+      "title": "클러치 조작 없이 변속…혼다, 500㏄급 모터사이클 2종 출시",
+      "url": "https://www.fnnews.com/news/202612151334213610",
+      "source": "파이낸셜뉴스",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "publishedAt": "2026-12-15T13:35:25+09:00",
+      "sourceTier": "business_media",
+      "sourceQualityScore": 75,
+      "businessRelevanceScore": 12,
+      "brandGroups": [
+        "honda"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "클러치 조작 없이 변속…혼다, 500㏄급 모터사이클 2종 출시&nbsp;&nbsp;파이낸셜뉴스",
+      "id": "6a78d686b3445e17",
+      "collectedAt": "2026-12-16T18:35:02.243401+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    },
+    {
       "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
       "url": "https://www.kmnews.net/NEWS/?idx=177045390&bmode=view",
       "source": "한국이륜차신문",
@@ -41,7 +93,7 @@
       "acquisitionMethod": "google_news",
       "description": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시&nbsp;&nbsp;한국이륜차신문",
       "id": "128e75420bc67cd9",
-      "collectedAt": "2026-12-16T18:01:19.756817+09:00",
+      "collectedAt": "2026-12-16T18:35:02.243401+09:00",
       "category": null,
       "summary": null,
       "importance": null,
