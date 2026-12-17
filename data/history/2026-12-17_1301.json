@@ -1,0 +1,74 @@
+{
+  "savedAtISO": "2026-12-17T13:01:58.347604+09:00",
+  "articles": [
+    {
+      "id": "7e79ac3508ea0ce9",
+      "sourceGroup": "triumph",
+      "brandGroups": [
+        "triumph"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-16T11:57:34+09:00"
+    },
+    {
+      "id": "602d67172c89b548",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "파이낸셜뉴스",
+      "domain": "www.fnnews.com",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-16T14:17:10+09:00"
+    },
+    {
+      "id": "c418c45eb571a860",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "동아일보",
+      "domain": "www.donga.com",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-15T19:24:45+09:00"
+    },
+    {
+      "id": "6a78d686b3445e17",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "파이낸셜뉴스",
+      "domain": "www.fnnews.com",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-15T13:35:25+09:00"
+    },
+    {
+      "id": "128e75420bc67cd9",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-16T12:01:32+09:00"
+    }
+  ]
+}
