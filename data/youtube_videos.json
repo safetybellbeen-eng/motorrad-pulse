@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-17T02:01:11.805583+00:00",
+    "lastUpdatedISO": "2026-12-18T01:11:22.110710+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_3mp8m8t5Naw",
+      "videoId": "3mp8m8t5Naw",
+      "title": "혼다 CBR500 SUPER FOUR \"Your First FOUR\" l CBR500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣSports",
+      "url": "https://www.youtube.com/watch?v=3mp8m8t5Naw",
+      "thumbnail": "https://i4.ytimg.com/vi/3mp8m8t5Naw/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-17T09:00:11+00:00"
+    },
     {
       "id": "yt_vn_PPDtnrHQ",
       "videoId": "vn_PPDtnrHQ",
@@ -29,7 +39,7 @@
     {
       "id": "yt_DX3DiBu0CcM",
       "videoId": "DX3DiBu0CcM",
-      "title": "혼다 CB500 \"FOUR for Everyday\" l CB500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣNaked",
+      "title": "혼다 CB500 SUPER FOUR \"FOUR for Everyday\" l CB500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣNaked",
       "url": "https://www.youtube.com/watch?v=DX3DiBu0CcM",
       "thumbnail": "https://i1.ytimg.com/vi/DX3DiBu0CcM/hqdefault.jpg",
       "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
@@ -105,16 +115,6 @@
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-12-07T06:11:47+00:00"
-    },
-    {
-      "id": "yt_bNDH_ZD3r4U",
-      "videoId": "bNDH_ZD3r4U",
-      "title": "#EVENT 당신이 모터사이클을 타는 이유! [와보령] 라이더들의 이야기",
-      "url": "https://www.youtube.com/shorts/bNDH_ZD3r4U",
-      "thumbnail": "https://i3.ytimg.com/vi/bNDH_ZD3r4U/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-12-04T01:00:34+00:00"
     },
     {
       "id": "yt_E2cGoPKn_7A",
