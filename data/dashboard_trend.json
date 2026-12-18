@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-18T08:01:51.232543+09:00",
+  "generatedAtISO": "2026-12-18T09:55:37.548512+09:00",
   "windowDays": 14,
   "daily": [
     {
@@ -16,12 +16,12 @@
     },
     {
       "date": "2026-12-07",
-      "newsCount": 2,
+      "newsCount": 3,
       "byBrand": {
         "triumph": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 1,
+        "PRODUCT_TECH": 2,
         "COMPETITOR": 1
       }
     },
@@ -35,12 +35,12 @@
     },
     {
       "date": "2026-12-09",
-      "newsCount": 4,
+      "newsCount": 3,
       "byBrand": {
         "triumph": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 4
+        "PRODUCT_TECH": 3
       }
     },
     {
@@ -111,9 +111,13 @@
     },
     {
       "date": "2026-12-18",
-      "newsCount": 0,
-      "byBrand": {},
-      "byCategory": {}
+      "newsCount": 1,
+      "byBrand": {
+        "honda": 1
+      },
+      "byCategory": {
+        "MARKET": 1
+      }
     }
   ]
 }

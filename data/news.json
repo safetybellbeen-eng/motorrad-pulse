@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-18",
     "dayLabel": "FRIDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "09:55 AM",
     "isSampleData": false,
     "todaySignal": {
-      "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 5건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-18T08:01:51.228745+09:00",
+    "lastUpdatedISO": "2026-12-18T09:55:37.545523+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -51,14 +51,15 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 3,
+        "newsCount": 4,
         "primaryTheme": "NEW_MODEL",
-        "secondaryTheme": null,
-        "signal": "CONTINUING",
-        "activity": "MEDIUM",
-        "topArticleTitle": "[현장영상] 혼다코리아, 500㏄급 4기통 모터사이클 2종 출시",
-        "topArticleUrl": "https://www.fnnews.com/news/202612161405244046",
+        "secondaryTheme": "MARKET",
+        "signal": "NEW",
+        "activity": "HIGH",
+        "topArticleTitle": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
+        "topArticleUrl": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63491",
         "signalDetails": {
+          "MARKET": "NEW",
           "NEW_MODEL": "CONTINUING"
         }
       },
@@ -75,7 +76,15 @@
     }
   },
   "marketIntelligence": {
-    "market": [],
+    "market": [
+      {
+        "title": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
+        "description": "혼다코리아가 전국 주요 거점에서 소형 모터사이클 판매·정비 네트워크 확대에 나선다. 17일 업계에 따르면 혼다코리아는 서울·경기·인천·전북·경북·경남·제주 등 전국 11개 지역에서 혼다 모터사이클 신규 판매점을 모집한다. 모집 대상 지역은 서울 성북구, 경기 하남시, 경기 시흥시, 인천 연수구, 전북 군산시, 경북 구미시, 경북 경산시, 경북 경주시,...",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다."
+      }
+    ],
     "competitor": [
       {
         "title": "트라이엄프, 12월 크리스마스 특별 할인 프로모션",
@@ -94,9 +103,9 @@
     ],
     "productTech": [
       {
-        "title": "신제품·기술 관련 뉴스 확대",
-        "description": "Honda 등 주요 브랜드에서 관련 뉴스 3건이 확인되었습니다.",
-        "relatedNewsCount": 3,
+        "title": "[현장영상] 혼다코리아, 500㏄급 4기통 모터사이클 2종 출시",
+        "description": "혼다코리아가 클러치 레버 조작 없이 변속할 수 있는 500㏄급 모터사이클 2종을 국내 시장에 출시했다. 혼다코리아는 지난 15일 2세대 전자제어 클러치 시스템을 탑재한 'CB500 SUPER FOUR E-클러치'와 'CBR500R FOUR E-클러치'를 공식 출시했다고 밝혔다.",
+        "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       },
@@ -139,6 +148,25 @@
       "rank": 3
     },
     {
+      "id": "c9a5d26c91e06348",
+      "title": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
+      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63491",
+      "source": "데일리카",
+      "sourceType": "media",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "publishedAt": "2026-12-18T07:29:52+09:00",
+      "category": "MARKET",
+      "summary": "혼다코리아가 전국 주요 거점에서 소형 모터사이클 판매·정비 네트워크 확대에 나선다. 17일 업계에 따르면 혼다코리아는 서울·경기·인천·전북·경북·경남·제주 등 전국 11개 지역에서 혼다 모터사이클 신규 판매점을 모집한다. 모집 대상 지역은 서울 성북구, 경기 하남시, 경기 시흥시, 인천 연수구, 전북 군산시, 경북 구미시, 경북 경산시, 경북 경주시,...",
+      "importance": 2.5,
+      "whyItMatters": "Motorcycle 시장의 판매 및 수요 흐름과 관련된 기사입니다. 주요 시장과 Premium Segment의 변화 여부를 확인할 필요가 있습니다.",
+      "bmwInsight": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다.",
+      "isTopNews": false,
+      "topNewsGroup": null
+    },
+    {
       "id": "602d67172c89b548",
       "title": "[현장영상] 혼다코리아, 500㏄급 4기통 모터사이클 2종 출시",
       "url": "https://www.fnnews.com/news/202612161405244046",
@@ -154,48 +182,9 @@
       "importance": 2.0,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": false,
-      "topNewsGroup": null
-    },
-    {
-      "id": "c418c45eb571a860",
-      "title": "혼다코리아, 500cc급 4기통 모터사이클 2종 출시",
-      "url": "https://www.donga.com/news//article/all/20261215/135206999/2",
-      "source": "동아일보",
-      "sourceType": "media",
-      "sourceGroup": "honda",
-      "brandGroups": [
-        "honda"
-      ],
-      "publishedAt": "2026-12-15T19:24:45+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": null,
-      "importance": 2.0,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
       "rank": 2
-    },
-    {
-      "id": "6a78d686b3445e17",
-      "title": "클러치 조작 없이 변속…혼다, 500㏄급 모터사이클 2종 출시",
-      "url": "https://www.fnnews.com/news/202612151334213610",
-      "source": "파이낸셜뉴스",
-      "sourceType": "media",
-      "sourceGroup": "honda",
-      "brandGroups": [
-        "honda"
-      ],
-      "publishedAt": "2026-12-15T13:35:25+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "혼다코리아가 클러치 레버를 조작하지 않고도 변속할 수 있는 500㏄급 모터사이클 2종을 국내 시장에 선보인다.CBR500R FOUR는 실버와 맷 블랙, 레드 등 3가지 색상으로 가격은 1148만원이다.",
-      "importance": 2.0,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 5
     },
     {
       "id": "8c0c1668a224ff32",
@@ -247,13 +236,24 @@
       "importance": 1.5,
       "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-      "isTopNews": false,
-      "topNewsGroup": null
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 5
     }
   ],
   "marketIntelligenceV2": {
     "ownWatch": [],
     "market": [
+      {
+        "title": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
+        "description": "혼다코리아가 전국 주요 거점에서 소형 모터사이클 판매·정비 네트워크 확대에 나선다. 17일 업계에 따르면 혼다코리아는 서울·경기·인천·전북·경북·경남·제주 등 전국 11개 지역에서 혼다 모터사이클 신규 판매점을 모집한다. 모집 대상 지역은 서울 성북구, 경기 하남시, 경기 시흥시, 인천 연수구, 전북 군산시, 경북 구미시, 경북 경산시, 경북 경주시,...",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다.",
+        "brandRole": "COMPETITOR",
+        "intelligenceTopic": "MARKET",
+        "insightType": "NEEDS_CONFIRMATION"
+      },
       {
         "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
         "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
@@ -279,14 +279,14 @@
     ],
     "productTech": [
       {
-        "title": "신제품·기술 관련 뉴스 확대",
-        "description": "Honda 등 주요 브랜드에서 관련 뉴스 3건이 확인되었습니다.",
-        "relatedNewsCount": 3,
+        "title": "[현장영상] 혼다코리아, 500㏄급 4기통 모터사이클 2종 출시",
+        "description": "혼다코리아가 클러치 레버 조작 없이 변속할 수 있는 500㏄급 모터사이클 2종을 국내 시장에 출시했다. 혼다코리아는 지난 15일 2세대 전자제어 클러치 시스템을 탑재한 'CB500 SUPER FOUR E-클러치'와 'CBR500R FOUR E-클러치'를 공식 출시했다고 밝혔다.",
+        "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
         "brandRole": "COMPETITOR",
         "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "GROUPED"
+        "insightType": "SINGLE_SIGNAL"
       },
       {
         "title": "Royal Enfield, 뷸렛 650 커스텀 ‘플라이 리프’ 세계 최초 공개",

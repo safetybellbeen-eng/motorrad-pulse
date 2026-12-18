@@ -1,0 +1,85 @@
+{
+  "savedAtISO": "2026-12-18T09:55:37.546506+09:00",
+  "articles": [
+    {
+      "id": "7e79ac3508ea0ce9",
+      "sourceGroup": "triumph",
+      "brandGroups": [
+        "triumph"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-16T11:57:34+09:00"
+    },
+    {
+      "id": "c9a5d26c91e06348",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "데일리카",
+      "domain": "www.dailycar.co.kr",
+      "category": "MARKET",
+      "signalThemes": [
+        "MARKET"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-18T07:29:52+09:00"
+    },
+    {
+      "id": "602d67172c89b548",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "파이낸셜뉴스",
+      "domain": "www.fnnews.com",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-16T14:17:10+09:00"
+    },
+    {
+      "id": "8c0c1668a224ff32",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-17T11:15:33+09:00"
+    },
+    {
+      "id": "bbb68a8191cca7f7",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-17T11:08:02+09:00"
+    },
+    {
+      "id": "128e75420bc67cd9",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-16T12:01:32+09:00"
+    }
+  ]
+}
