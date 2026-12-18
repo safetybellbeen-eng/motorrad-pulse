@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-18",
     "dayLabel": "FRIDAY",
-    "lastUpdated": "01:02 PM",
+    "lastUpdated": "06:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-18T13:02:01.023209+09:00",
+    "lastUpdatedISO": "2026-12-18T18:01:36.597703+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -51,7 +51,7 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 4,
+        "newsCount": 5,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": "MARKET",
         "signal": "NEW",
@@ -87,10 +87,10 @@
     ],
     "competitor": [
       {
-        "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
+        "description": "마나우스 공장에 33억 헤알 추가 투자, 신규 일자리 2,000개 창출...1976년 생산 시작 이후 누적 3,300만 대, 브라질 시장 점유율 약 70%... 혼다가 브라질 이륜차 생산 50주년을 맞아 마나우스 공장 증설 계획을 발표했다.",
         "relatedNewsCount": 1,
-        "impact": "Low",
+        "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
       }
     ],
@@ -104,7 +104,7 @@
       },
       {
         "title": "Royal Enfield, 뷸렛 650 커스텀 ‘플라이 리프’ 세계 최초 공개",
-        "description": "사토마리 모터사이클 제작, 요코하마 핫 로드 커스텀 쇼 출품...한 조의 리프 스프링으로 앞뒤 서스펜션 작동, 독창적인 차체 구조 구현... 로얄엔필드가 12월 6일 일본 파시피코 요코하마에서 열린 ‘제34회 요코하마 핫 로드 커스텀 쇼 2026’에서 뷸렛 650 기반의 커스텀 모터사이클 ‘플라이 리프(Fly Leaf)’를 세계 최초로 공개했다.",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
@@ -136,9 +136,8 @@
       "importance": 2.5,
       "whyItMatters": "Motorcycle 시장의 판매 및 수요 흐름과 관련된 기사입니다. 주요 시장과 Premium Segment의 변화 여부를 확인할 필요가 있습니다.",
       "bmwInsight": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 5
+      "isTopNews": false,
+      "topNewsGroup": null
     },
     {
       "id": "602d67172c89b548",
@@ -158,6 +157,26 @@
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
+      "rank": 4
+    },
+    {
+      "id": "b420855053e927fd",
+      "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
+      "url": "https://www.kmnews.net/NEWS/?idx=177084226&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "honda"
+      ],
+      "publishedAt": "2026-12-18T10:54:51+09:00",
+      "category": "COMPETITOR",
+      "summary": "마나우스 공장에 33억 헤알 추가 투자, 신규 일자리 2,000개 창출...1976년 생산 시작 이후 누적 3,300만 대, 브라질 시장 점유율 약 70%... 혼다가 브라질 이륜차 생산 50주년을 맞아 마나우스 공장 증설 계획을 발표했다.",
+      "importance": 2.5,
+      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
       "rank": 2
     },
     {
@@ -170,7 +189,7 @@
       "brandGroups": [],
       "publishedAt": "2026-12-17T11:15:33+09:00",
       "category": "PRODUCT_TECH",
-      "summary": "사토마리 모터사이클 제작, 요코하마 핫 로드 커스텀 쇼 출품...한 조의 리프 스프링으로 앞뒤 서스펜션 작동, 독창적인 차체 구조 구현... 로얄엔필드가 12월 6일 일본 파시피코 요코하마에서 열린 ‘제34회 요코하마 핫 로드 커스텀 쇼 2026’에서 뷸렛 650 기반의 커스텀 모터사이클 ‘플라이 리프(Fly Leaf)’를 세계 최초로 공개했다.",
+      "summary": null,
       "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
@@ -195,24 +214,6 @@
       "isTopNews": true,
       "topNewsGroup": "others",
       "rank": 1
-    },
-    {
-      "id": "128e75420bc67cd9",
-      "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
-      "url": "https://www.kmnews.net/NEWS/?idx=177045390&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-16T12:01:32+09:00",
-      "category": "COMPETITOR",
-      "summary": null,
-      "importance": 1.5,
-      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 4
     }
   ],
   "marketIntelligenceV2": {
@@ -227,19 +228,20 @@
         "brandRole": "COMPETITOR",
         "intelligenceTopic": "MARKET",
         "insightType": "NEEDS_CONFIRMATION"
-      },
+      }
+    ],
+    "competitor": [
       {
-        "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
+        "description": "마나우스 공장에 33억 헤알 추가 투자, 신규 일자리 2,000개 창출...1976년 생산 시작 이후 누적 3,300만 대, 브라질 시장 점유율 약 70%... 혼다가 브라질 이륜차 생산 50주년을 맞아 마나우스 공장 증설 계획을 발표했다.",
         "relatedNewsCount": 1,
-        "impact": "Low",
+        "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
+        "brandRole": "COMPETITOR",
         "intelligenceTopic": "COMPETITOR",
         "insightType": "SINGLE_SIGNAL"
       }
     ],
-    "competitor": [],
     "productTech": [
       {
         "title": "[현장영상] 혼다코리아, 500㏄급 4기통 모터사이클 2종 출시",
@@ -253,7 +255,7 @@
       },
       {
         "title": "Royal Enfield, 뷸렛 650 커스텀 ‘플라이 리프’ 세계 최초 공개",
-        "description": "사토마리 모터사이클 제작, 요코하마 핫 로드 커스텀 쇼 출품...한 조의 리프 스프링으로 앞뒤 서스펜션 작동, 독창적인 차체 구조 구현... 로얄엔필드가 12월 6일 일본 파시피코 요코하마에서 열린 ‘제34회 요코하마 핫 로드 커스텀 쇼 2026’에서 뷸렛 650 기반의 커스텀 모터사이클 ‘플라이 리프(Fly Leaf)’를 세계 최초로 공개했다.",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
