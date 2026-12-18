@@ -1,5 +1,5 @@
 {
-  "lastCollectedAt": "2026-12-18T13:01:40.276101+09:00",
+  "lastCollectedAt": "2026-12-18T18:01:18.152637+09:00",
   "news": [
     {
       "title": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
@@ -54,6 +54,32 @@
       "relatedCoverageCount": 1
     },
     {
+      "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
+      "url": "https://www.kmnews.net/NEWS/?idx=177084226&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "publishedAt": "2026-12-18T10:54:51+09:00",
+      "sourceTier": "motorcycle_media",
+      "sourceQualityScore": 90,
+      "businessRelevanceScore": 8,
+      "brandGroups": [
+        "honda"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로&nbsp;&nbsp;한국이륜차신문",
+      "id": "b420855053e927fd",
+      "collectedAt": "2026-12-18T18:01:18.152637+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    },
+    {
       "title": "Royal Enfield, 뷸렛 650 커스텀 ‘플라이 리프’ 세계 최초 공개",
       "url": "https://www.kmnews.net/NEWS/?idx=177064680&bmode=view",
       "source": "한국이륜차신문",
@@ -91,31 +117,7 @@
       "acquisitionMethod": "google_news",
       "description": "[뉴아이템] HJC, ‘RPHA 12 카본 콰타라로 르망 4’ 국내 출시&nbsp;&nbsp;한국이륜차신문",
       "id": "bbb68a8191cca7f7",
-      "collectedAt": "2026-12-18T09:54:47.093706+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    },
-    {
-      "title": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시",
-      "url": "https://www.kmnews.net/NEWS/?idx=177045390&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "publishedAt": "2026-12-16T12:01:32+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 10,
-      "brandGroups": [],
-      "acquisitionMethod": "google_news",
-      "description": "가와사키, 최대 154만 원 할인 ‘겨울 프로모션’ 실시&nbsp;&nbsp;한국이륜차신문",
-      "id": "128e75420bc67cd9",
-      "collectedAt": "2026-12-18T09:54:47.093706+09:00",
+      "collectedAt": "2026-12-18T18:01:18.152637+09:00",
       "category": null,
       "summary": null,
       "importance": null,
