@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-19T09:50:43.146358+09:00",
+  "generatedAtISO": "2026-12-19T13:02:15.587445+09:00",
   "windowDays": 14,
   "daily": [
     {
@@ -10,12 +10,12 @@
     },
     {
       "date": "2026-12-07",
-      "newsCount": 3,
+      "newsCount": 2,
       "byBrand": {
         "triumph": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 2,
+        "PRODUCT_TECH": 1,
         "COMPETITOR": 1
       }
     },
@@ -29,12 +29,12 @@
     },
     {
       "date": "2026-12-09",
-      "newsCount": 3,
+      "newsCount": 4,
       "byBrand": {
         "triumph": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 3
+        "PRODUCT_TECH": 4
       }
     },
     {

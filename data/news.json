@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-19",
     "dayLabel": "SATURDAY",
-    "lastUpdated": "09:50 AM",
+    "lastUpdated": "01:02 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-19T09:50:43.143521+09:00",
+    "lastUpdatedISO": "2026-12-19T13:02:15.583869+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -31,10 +31,10 @@
         "signalDetails": {}
       },
       "triumph": {
-        "newsCount": 1,
+        "newsCount": 0,
         "primaryTheme": null,
         "secondaryTheme": null,
-        "signal": "NORMAL",
+        "signal": "NO_SIGNIFICANT_UPDATE",
         "activity": "LOW",
         "topArticleTitle": null,
         "topArticleUrl": null,
@@ -54,13 +54,13 @@
         "newsCount": 3,
         "primaryTheme": "MARKET",
         "secondaryTheme": "NEW_MODEL",
-        "signal": "NEW",
+        "signal": "CONTINUING",
         "activity": "HIGH",
         "topArticleTitle": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
         "topArticleUrl": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63491",
         "signalDetails": {
           "NEW_MODEL": "CONTINUING",
-          "MARKET": "NEW"
+          "MARKET": "CONTINUING"
         }
       },
       "yamaha": {
