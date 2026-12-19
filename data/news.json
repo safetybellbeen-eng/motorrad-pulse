@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-19",
     "dayLabel": "SATURDAY",
-    "lastUpdated": "01:02 PM",
+    "lastUpdated": "06:01 PM",
     "isSampleData": false,
     "todaySignal": {
-      "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "headline": "시장/판매 관련 뉴스 증가",
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-19T13:02:15.583869+09:00",
+    "lastUpdatedISO": "2026-12-19T18:01:44.907594+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -94,22 +94,7 @@
         "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
       }
     ],
-    "productTech": [
-      {
-        "title": "Royal Enfield, 뷸렛 650 커스텀 ‘플라이 리프’ 세계 최초 공개",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "[뉴아이템] HJC, ‘RPHA 12 카본 콰타라로 르망 4’ 국내 출시",
-        "description": "글로벌 프리미엄 헬멧 브랜드 HJC가 MotoGP 라이더 파비오 콰타라로의 홈 그랑프리인 2026 프랑스 르망 그랑프리를 기념한 스페셜 에디션 ‘RPHA 12 CARBON QUARTARARO LE MANS 4’를 국내 공식 출시한다.이번 신제품은 HJC의 스포츠 헬멧 RPHA 12 CARBON에 콰타라로의 르망 스페셜 그래픽을 적용한 모델이다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      }
-    ],
+    "productTech": [],
     "customerTrend": []
   },
   "news": [
@@ -131,7 +116,7 @@
       "bmwInsight": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 4
+      "rank": 2
     },
     {
       "id": "b420855053e927fd",
@@ -149,42 +134,6 @@
       "importance": 2.0,
       "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 2
-    },
-    {
-      "id": "8c0c1668a224ff32",
-      "title": "Royal Enfield, 뷸렛 650 커스텀 ‘플라이 리프’ 세계 최초 공개",
-      "url": "https://www.kmnews.net/NEWS/?idx=177064680&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-17T11:15:33+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": null,
-      "importance": 1.5,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 3
-    },
-    {
-      "id": "bbb68a8191cca7f7",
-      "title": "[뉴아이템] HJC, ‘RPHA 12 카본 콰타라로 르망 4’ 국내 출시",
-      "url": "https://www.kmnews.net/NEWS/?idx=177064534&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-17T11:08:02+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "글로벌 프리미엄 헬멧 브랜드 HJC가 MotoGP 라이더 파비오 콰타라로의 홈 그랑프리인 2026 프랑스 르망 그랑프리를 기념한 스페셜 에디션 ‘RPHA 12 CARBON QUARTARARO LE MANS 4’를 국내 공식 출시한다.이번 신제품은 HJC의 스포츠 헬멧 RPHA 12 CARBON에 콰타라로의 르망 스페셜 그래픽을 적용한 모델이다.",
-      "importance": 1.5,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
       "rank": 1
@@ -216,28 +165,7 @@
         "insightType": "SINGLE_SIGNAL"
       }
     ],
-    "productTech": [
-      {
-        "title": "Royal Enfield, 뷸렛 650 커스텀 ‘플라이 리프’ 세계 최초 공개",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "[뉴아이템] HJC, ‘RPHA 12 카본 콰타라로 르망 4’ 국내 출시",
-        "description": "글로벌 프리미엄 헬멧 브랜드 HJC가 MotoGP 라이더 파비오 콰타라로의 홈 그랑프리인 2026 프랑스 르망 그랑프리를 기념한 스페셜 에디션 ‘RPHA 12 CARBON QUARTARARO LE MANS 4’를 국내 공식 출시한다.이번 신제품은 HJC의 스포츠 헬멧 RPHA 12 CARBON에 콰타라로의 르망 스페셜 그래픽을 적용한 모델이다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      }
-    ],
+    "productTech": [],
     "customerTrend": []
   }
 }
