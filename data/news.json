@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-20",
     "dayLabel": "SUNDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "08:58 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "시장/판매 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-20T08:01:54.475352+09:00",
+    "lastUpdatedISO": "2026-12-20T08:58:04.932850+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -76,15 +76,7 @@
     }
   },
   "marketIntelligence": {
-    "market": [
-      {
-        "title": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
-        "description": "혼다코리아가 전국 주요 거점에서 소형 모터사이클 판매·정비 네트워크 확대에 나선다. 17일 업계에 따르면 혼다코리아는 서울·경기·인천·전북·경북·경남·제주 등 전국 11개 지역에서 혼다 모터사이클 신규 판매점을 모집한다. 모집 대상 지역은 서울 성북구, 경기 하남시, 경기 시흥시, 인천 연수구, 전북 군산시, 경북 구미시, 경북 경산시, 경북 경주시,...",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다."
-      }
-    ],
+    "market": [],
     "competitor": [
       {
         "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
@@ -98,26 +90,6 @@
     "customerTrend": []
   },
   "news": [
-    {
-      "id": "c9a5d26c91e06348",
-      "title": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
-      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63491",
-      "source": "데일리카",
-      "sourceType": "media",
-      "sourceGroup": "honda",
-      "brandGroups": [
-        "honda"
-      ],
-      "publishedAt": "2026-12-18T07:29:52+09:00",
-      "category": "MARKET",
-      "summary": "혼다코리아가 전국 주요 거점에서 소형 모터사이클 판매·정비 네트워크 확대에 나선다. 17일 업계에 따르면 혼다코리아는 서울·경기·인천·전북·경북·경남·제주 등 전국 11개 지역에서 혼다 모터사이클 신규 판매점을 모집한다. 모집 대상 지역은 서울 성북구, 경기 하남시, 경기 시흥시, 인천 연수구, 전북 군산시, 경북 구미시, 경북 경산시, 경북 경주시,...",
-      "importance": 1.5,
-      "whyItMatters": "Motorcycle 시장의 판매 및 수요 흐름과 관련된 기사입니다. 주요 시장과 Premium Segment의 변화 여부를 확인할 필요가 있습니다.",
-      "bmwInsight": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 2
-    },
     {
       "id": "b420855053e927fd",
       "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
@@ -141,18 +113,7 @@
   ],
   "marketIntelligenceV2": {
     "ownWatch": [],
-    "market": [
-      {
-        "title": "“서울 성북·제주 서귀포 등 11개 지역”..혼다, 모터사이클 신규 판매점 모집",
-        "description": "혼다코리아가 전국 주요 거점에서 소형 모터사이클 판매·정비 네트워크 확대에 나선다. 17일 업계에 따르면 혼다코리아는 서울·경기·인천·전북·경북·경남·제주 등 전국 11개 지역에서 혼다 모터사이클 신규 판매점을 모집한다. 모집 대상 지역은 서울 성북구, 경기 하남시, 경기 시흥시, 인천 연수구, 전북 군산시, 경북 구미시, 경북 경산시, 경북 경주시,...",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "주요 Motorcycle 시장의 판매·등록 흐름과 Premium Segment 수요 변화를 함께 확인할 필요가 있습니다.",
-        "brandRole": "COMPETITOR",
-        "intelligenceTopic": "MARKET",
-        "insightType": "NEEDS_CONFIRMATION"
-      }
-    ],
+    "market": [],
     "competitor": [
       {
         "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
