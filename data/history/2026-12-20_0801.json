@@ -1,0 +1,33 @@
+{
+  "savedAtISO": "2026-12-20T08:01:54.476123+09:00",
+  "articles": [
+    {
+      "id": "c9a5d26c91e06348",
+      "sourceGroup": "honda",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "데일리카",
+      "domain": "www.dailycar.co.kr",
+      "category": "MARKET",
+      "signalThemes": [
+        "MARKET"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-18T07:29:52+09:00"
+    },
+    {
+      "id": "b420855053e927fd",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 2.0,
+      "publishedAt": "2026-12-18T10:54:51+09:00"
+    }
+  ]
+}
