@@ -1,15 +1,25 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-18T01:11:22.110710+00:00",
+    "lastUpdatedISO": "2026-12-19T00:59:51.768506+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
     {
+      "id": "yt_KVRmHSgQNGM",
+      "videoId": "KVRmHSgQNGM",
+      "title": "원조 코너링 머신 피를 이은 R7 역대급 스펙 I 야마하 YZF-R7",
+      "url": "https://www.youtube.com/shorts/KVRmHSgQNGM",
+      "thumbnail": "https://i4.ytimg.com/vi/KVRmHSgQNGM/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-18T08:56:25+00:00"
+    },
+    {
       "id": "yt_3mp8m8t5Naw",
       "videoId": "3mp8m8t5Naw",
-      "title": "혼다 CBR500 SUPER FOUR \"Your First FOUR\" l CBR500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣSports",
+      "title": "혼다 CBR500R FOUR \"Your First FOUR\" l CBR500R FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣSports",
       "url": "https://www.youtube.com/watch?v=3mp8m8t5Naw",
       "thumbnail": "https://i4.ytimg.com/vi/3mp8m8t5Naw/hqdefault.jpg",
       "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
@@ -105,16 +115,6 @@
       "channelTitle": "할리데이비슨 코리아 (Harley-Davidson of Korea)",
       "brandGroup": "harley",
       "publishedAt": "2026-12-08T06:38:46+00:00"
-    },
-    {
-      "id": "yt_8qICxmGtfNM",
-      "videoId": "8qICxmGtfNM",
-      "title": "디자인 GOAT I 야마하 YZF-R3",
-      "url": "https://www.youtube.com/shorts/8qICxmGtfNM",
-      "thumbnail": "https://i1.ytimg.com/vi/8qICxmGtfNM/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-12-07T06:11:47+00:00"
     },
     {
       "id": "yt_E2cGoPKn_7A",
