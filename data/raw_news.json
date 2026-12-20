@@ -1,31 +1,4 @@
 {
-  "lastCollectedAt": "2026-12-20T13:01:22.391800+09:00",
-  "news": [
-    {
-      "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
-      "url": "https://www.kmnews.net/NEWS/?idx=177084226&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "publishedAt": "2026-12-18T10:54:51+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 8,
-      "brandGroups": [
-        "honda"
-      ],
-      "acquisitionMethod": "google_news",
-      "description": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로&nbsp;&nbsp;한국이륜차신문",
-      "id": "b420855053e927fd",
-      "collectedAt": "2026-12-19T09:50:03.395456+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    }
-  ]
+  "lastCollectedAt": "2026-12-20T18:01:19.554884+09:00",
+  "news": []
 }
