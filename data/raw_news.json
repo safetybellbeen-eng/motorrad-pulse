@@ -1,4 +1,29 @@
 {
-  "lastCollectedAt": "2026-12-21T09:36:19.559824+09:00",
-  "news": []
+  "lastCollectedAt": "2026-12-21T13:01:15.040869+09:00",
+  "news": [
+    {
+      "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+      "url": "https://www.kmnews.net/REVIEW/?idx=177138920&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "publishedAt": "2026-12-21T11:01:08+09:00",
+      "sourceTier": "motorcycle_media",
+      "sourceQualityScore": 90,
+      "businessRelevanceScore": 27,
+      "brandGroups": [],
+      "acquisitionMethod": "google_news",
+      "description": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시&nbsp;&nbsp;한국이륜차신문",
+      "id": "e0459289f2b0060c",
+      "collectedAt": "2026-12-21T13:01:15.040869+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    }
+  ]
 }
