@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-20",
-    "dayLabel": "SUNDAY",
+    "date": "2026-12-21",
+    "dayLabel": "MONDAY",
     "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
-      "headline": "시장/판매 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "headline": "신규 모델 관련 뉴스 증가",
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-20T13:01:40.949936+09:00",
+    "lastUpdatedISO": "2026-12-21T13:01:32.916832+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -51,16 +51,15 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 2,
-        "primaryTheme": "MARKET",
+        "newsCount": 1,
+        "primaryTheme": null,
         "secondaryTheme": null,
-        "signal": "CONTINUING",
-        "activity": "MEDIUM",
-        "topArticleTitle": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
-        "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177084226&bmode=view",
+        "signal": "NORMAL",
+        "activity": "LOW",
+        "topArticleTitle": null,
+        "topArticleUrl": null,
         "signalDetails": {
-          "NEW_MODEL": "NORMAL",
-          "MARKET": "CONTINUING"
+          "MARKET": "NORMAL"
         }
       },
       "yamaha": {
@@ -77,35 +76,33 @@
   },
   "marketIntelligence": {
     "market": [],
-    "competitor": [
+    "competitor": [],
+    "productTech": [
       {
-        "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
-        "description": "마나우스 공장에 33억 헤알 추가 투자, 신규 일자리 2,000개 창출...1976년 생산 시작 이후 누적 3,300만 대, 브라질 시장 점유율 약 70%... 혼다가 브라질 이륜차 생산 50주년을 맞아 마나우스 공장 증설 계획을 발표했다.",
+        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
         "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       }
     ],
-    "productTech": [],
     "customerTrend": []
   },
   "news": [
     {
-      "id": "b420855053e927fd",
-      "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
-      "url": "https://www.kmnews.net/NEWS/?idx=177084226&bmode=view",
+      "id": "e0459289f2b0060c",
+      "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+      "url": "https://www.kmnews.net/REVIEW/?idx=177138920&bmode=view",
       "source": "한국이륜차신문",
       "sourceType": "media",
       "sourceGroup": "kmnews",
-      "brandGroups": [
-        "honda"
-      ],
-      "publishedAt": "2026-12-18T10:54:51+09:00",
-      "category": "COMPETITOR",
-      "summary": "마나우스 공장에 33억 헤알 추가 투자, 신규 일자리 2,000개 창출...1976년 생산 시작 이후 누적 3,300만 대, 브라질 시장 점유율 약 70%... 혼다가 브라질 이륜차 생산 50주년을 맞아 마나우스 공장 증설 계획을 발표했다.",
-      "importance": 1.5,
-      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+      "brandGroups": [],
+      "publishedAt": "2026-12-21T11:01:08+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
+      "importance": 2.5,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
       "rank": 1
@@ -114,19 +111,19 @@
   "marketIntelligenceV2": {
     "ownWatch": [],
     "market": [],
-    "competitor": [
+    "competitor": [],
+    "productTech": [
       {
-        "title": "HONDA, 브라질 이륜차 생산 50주년, 2029년 연 230만 대 체제로",
-        "description": "마나우스 공장에 33억 헤알 추가 투자, 신규 일자리 2,000개 창출...1976년 생산 시작 이후 누적 3,300만 대, 브라질 시장 점유율 약 70%... 혼다가 브라질 이륜차 생산 50주년을 맞아 마나우스 공장 증설 계획을 발표했다.",
+        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
         "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
-        "brandRole": "COMPETITOR",
-        "intelligenceTopic": "COMPETITOR",
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
+        "intelligenceTopic": "PRODUCT_TECH",
         "insightType": "SINGLE_SIGNAL"
       }
     ],
-    "productTech": [],
     "customerTrend": []
   }
 }
