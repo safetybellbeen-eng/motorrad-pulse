@@ -1,0 +1,19 @@
+{
+  "savedAtISO": "2026-12-22T08:01:46.479540+09:00",
+  "articles": [
+    {
+      "id": "e0459289f2b0060c",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL",
+        "SCOOTER"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-21T11:01:08+09:00"
+    }
+  ]
+}
