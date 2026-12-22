@@ -1,11 +1,31 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-21T00:53:32.315169+00:00",
+    "lastUpdatedISO": "2026-12-22T02:59:26.236372+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_7EDCBZpxSC0",
+      "videoId": "7EDCBZpxSC0",
+      "title": "런던 배달 7년차 라이더가 엔진오일은 꼭 야마루브를 넣는 이유 I 야마하 모터사이클 / 야마루브 YAMAHA MOTORCYCLE / YAMALUBE",
+      "url": "https://www.youtube.com/shorts/7EDCBZpxSC0",
+      "thumbnail": "https://i4.ytimg.com/vi/7EDCBZpxSC0/hqdefault.jpg",
+      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
+      "brandGroup": "yamaha",
+      "publishedAt": "2026-12-21T08:20:47+00:00"
+    },
+    {
+      "id": "yt_yzUapRJQ3Vg",
+      "videoId": "yzUapRJQ3Vg",
+      "title": "2027 할리데이비슨 신모델 전체 라인업 | 할리데이비슨 | Harley-Davidson | Harleydavidson",
+      "url": "https://www.youtube.com/shorts/yzUapRJQ3Vg",
+      "thumbnail": "https://i2.ytimg.com/vi/yzUapRJQ3Vg/hqdefault.jpg",
+      "channelTitle": "할리데이비슨 코리아 (Harley-Davidson of Korea)",
+      "brandGroup": "harley",
+      "publishedAt": "2026-12-21T06:25:07+00:00"
+    },
     {
       "id": "yt_KVRmHSgQNGM",
       "videoId": "KVRmHSgQNGM",
@@ -97,16 +117,6 @@
       "publishedAt": "2026-12-09T01:00:28+00:00"
     },
     {
-      "id": "yt_VDZH6ePVXW0",
-      "videoId": "VDZH6ePVXW0",
-      "title": "오토바이도 자동 변속 시대? 클러치 없는 y-amt 설명 #야마하",
-      "url": "https://www.youtube.com/shorts/VDZH6ePVXW0",
-      "thumbnail": "https://i3.ytimg.com/vi/VDZH6ePVXW0/hqdefault.jpg",
-      "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
-      "brandGroup": "yamaha",
-      "publishedAt": "2026-12-08T20:45:13+00:00"
-    },
-    {
       "id": "yt_3czNd2qZaWc",
       "videoId": "3czNd2qZaWc",
       "title": "Asia Harley Days™ 2026 | 할리데이비슨 | Harley-Davidson | Harleydavidson",
@@ -145,16 +155,6 @@
       "channelTitle": "할리데이비슨 코리아 (Harley-Davidson of Korea)",
       "brandGroup": "harley",
       "publishedAt": "2026-11-27T07:47:05+00:00"
-    },
-    {
-      "id": "yt_bVAUDkp36PU",
-      "videoId": "bVAUDkp36PU",
-      "title": "2027 할리데이비슨 로드글라이드 3 | 2027 트라이크 | 2027 Road Glide 3 | 할리데이비슨 | Harley-Davidson | Harleydavidson",
-      "url": "https://www.youtube.com/watch?v=bVAUDkp36PU",
-      "thumbnail": "https://i3.ytimg.com/vi/bVAUDkp36PU/hqdefault.jpg",
-      "channelTitle": "할리데이비슨 코리아 (Harley-Davidson of Korea)",
-      "brandGroup": "harley",
-      "publishedAt": "2026-11-27T07:39:08+00:00"
     },
     {
       "id": "yt_agOBHWSpPXs",
