@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-22",
-    "dayLabel": "TUESDAY",
-    "lastUpdated": "06:02 PM",
+    "date": "2026-12-23",
+    "dayLabel": "WEDNESDAY",
+    "lastUpdated": "08:02 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-22T18:02:12.685912+09:00",
+    "lastUpdatedISO": "2026-12-23T08:02:00.676042+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -77,6 +77,13 @@
     "competitor": [],
     "productTech": [
       {
+        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
+      },
+      {
         "title": "QJ모터코리아, 출시 반년 만에 시장 판도 뒤집었다!",
         "description": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
         "relatedNewsCount": 1,
@@ -89,18 +96,29 @@
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
-        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       }
     ],
     "customerTrend": []
   },
   "news": [
+    {
+      "id": "e0459289f2b0060c",
+      "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+      "url": "https://www.kmnews.net/REVIEW/?idx=177138920&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "publishedAt": "2026-12-23T05:20:31+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
+      "importance": 2.5,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 1
+    },
     {
       "id": "82a22eba5b4777fc",
       "title": "[뉴아이템] MSR, SYM 허스키 125·200 전용 윈드스크린 출시",
@@ -136,24 +154,6 @@
       "isTopNews": true,
       "topNewsGroup": "others",
       "rank": 3
-    },
-    {
-      "id": "e0459289f2b0060c",
-      "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
-      "url": "https://www.kmnews.net/REVIEW/?idx=177138920&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-21T11:01:08+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
-      "importance": 2.0,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 1
     }
   ],
   "marketIntelligenceV2": {
@@ -161,6 +161,16 @@
     "market": [],
     "competitor": [],
     "productTech": [
+      {
+        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "INDUSTRY",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      },
       {
         "title": "QJ모터코리아, 출시 반년 만에 시장 판도 뒤집었다!",
         "description": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
@@ -174,16 +184,6 @@
       {
         "title": "[뉴아이템] MSR, SYM 허스키 125·200 전용 윈드스크린 출시",
         "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
-        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
