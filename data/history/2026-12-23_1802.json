@@ -1,0 +1,46 @@
+{
+  "savedAtISO": "2026-12-23T18:02:39.898985+09:00",
+  "articles": [
+    {
+      "id": "e0459289f2b0060c",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL",
+        "SCOOTER"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-23T08:21:25+09:00"
+    },
+    {
+      "id": "82a22eba5b4777fc",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-22T10:50:27+09:00"
+    },
+    {
+      "id": "a20399b1c90115ad",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL",
+        "MARKET"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-22T10:47:52+09:00"
+    }
+  ]
+}
