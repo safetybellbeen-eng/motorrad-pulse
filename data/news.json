@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-23",
     "dayLabel": "WEDNESDAY",
-    "lastUpdated": "08:02 AM",
+    "lastUpdated": "10:35 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-23T08:02:00.676042+09:00",
+    "lastUpdatedISO": "2026-12-23T10:35:48.616570+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -109,7 +109,7 @@
       "sourceType": "media",
       "sourceGroup": "kmnews",
       "brandGroups": [],
-      "publishedAt": "2026-12-23T05:20:31+09:00",
+      "publishedAt": "2026-12-23T08:21:25+09:00",
       "category": "PRODUCT_TECH",
       "summary": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
       "importance": 2.5,
