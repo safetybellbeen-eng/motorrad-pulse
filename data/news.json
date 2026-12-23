@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-23",
     "dayLabel": "WEDNESDAY",
-    "lastUpdated": "10:35 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-23T10:35:48.616570+09:00",
+    "lastUpdatedISO": "2026-12-23T13:01:47.677632+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -87,7 +87,7 @@
         "title": "QJ모터코리아, 출시 반년 만에 시장 판도 뒤집었다!",
         "description": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
         "relatedNewsCount": 1,
-        "impact": "Medium",
+        "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       },
       {
@@ -130,7 +130,7 @@
       "publishedAt": "2026-12-22T10:50:27+09:00",
       "category": "PRODUCT_TECH",
       "summary": null,
-      "importance": 2.0,
+      "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
@@ -148,7 +148,7 @@
       "publishedAt": "2026-12-22T10:47:52+09:00",
       "category": "PRODUCT_TECH",
       "summary": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
-      "importance": 2.5,
+      "importance": 2.0,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
@@ -175,7 +175,7 @@
         "title": "QJ모터코리아, 출시 반년 만에 시장 판도 뒤집었다!",
         "description": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
         "relatedNewsCount": 1,
-        "impact": "Medium",
+        "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
         "brandRole": "INDUSTRY",
         "intelligenceTopic": "PRODUCT_TECH",
