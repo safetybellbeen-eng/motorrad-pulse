@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-24",
     "dayLabel": "THURSDAY",
-    "lastUpdated": "10:43 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
-      "headline": "신규 모델 및 시장/판매 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건, 시장/판매 1건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "headline": "신규 모델 관련 뉴스 증가",
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-24T10:43:38.518751+09:00",
+    "lastUpdatedISO": "2026-12-24T13:01:52.223308+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -77,22 +77,15 @@
     "competitor": [],
     "productTech": [
       {
-        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
-        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
+        "title": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시",
+        "description": "신원모터싸이클이 어드벤처 모터사이클 KLE500·SE(가와사키, 2026년식 이후) 전용 아크라포빅(Akrapovic) 슬립온 타입 티타늄 머플러(S-K5SO2-HFTT)를 선보였다.이번 제품은 강성과 내구성을 높이기 위해 특수 각인 마감 기술을 적용한 신형 티타늄 머플러다.",
         "relatedNewsCount": 1,
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       },
       {
-        "title": "QJ모터코리아, 출시 반년 만에 시장 판도 뒤집었다!",
-        "description": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "[뉴아이템] MSR, SYM 허스키 125·200 전용 윈드스크린 출시",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
@@ -101,6 +94,24 @@
     "customerTrend": []
   },
   "news": [
+    {
+      "id": "cddf15f36324aa6d",
+      "title": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시",
+      "url": "https://www.kmnews.net/NEWS/?idx=177317379&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "publishedAt": "2026-12-24T10:44:43+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "신원모터싸이클이 어드벤처 모터사이클 KLE500·SE(가와사키, 2026년식 이후) 전용 아크라포빅(Akrapovic) 슬립온 타입 티타늄 머플러(S-K5SO2-HFTT)를 선보였다.이번 제품은 강성과 내구성을 높이기 위해 특수 각인 마감 기술을 적용한 신형 티타늄 머플러다.",
+      "importance": 2.5,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 2
+    },
     {
       "id": "e0459289f2b0060c",
       "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
@@ -112,48 +123,12 @@
       "publishedAt": "2026-12-23T23:46:32+09:00",
       "category": "PRODUCT_TECH",
       "summary": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
-      "importance": 2.5,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 1
-    },
-    {
-      "id": "82a22eba5b4777fc",
-      "title": "[뉴아이템] MSR, SYM 허스키 125·200 전용 윈드스크린 출시",
-      "url": "https://www.kmnews.net/NEWS/?idx=177160313&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-22T10:50:27+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": null,
-      "importance": 1.5,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 2
-    },
-    {
-      "id": "a20399b1c90115ad",
-      "title": "QJ모터코리아, 출시 반년 만에 시장 판도 뒤집었다!",
-      "url": "https://www.kmnews.net/NEWS/?idx=177160219&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [],
-      "publishedAt": "2026-12-22T10:47:52+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
       "importance": 2.0,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 3
+      "rank": 1
     }
   ],
   "marketIntelligenceV2": {
@@ -162,8 +137,8 @@
     "competitor": [],
     "productTech": [
       {
-        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
-        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
+        "title": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시",
+        "description": "신원모터싸이클이 어드벤처 모터사이클 KLE500·SE(가와사키, 2026년식 이후) 전용 아크라포빅(Akrapovic) 슬립온 타입 티타늄 머플러(S-K5SO2-HFTT)를 선보였다.이번 제품은 강성과 내구성을 높이기 위해 특수 각인 마감 기술을 적용한 신형 티타늄 머플러다.",
         "relatedNewsCount": 1,
         "impact": "Medium",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
@@ -172,18 +147,8 @@
         "insightType": "SINGLE_SIGNAL"
       },
       {
-        "title": "QJ모터코리아, 출시 반년 만에 시장 판도 뒤집었다!",
-        "description": "2026년 대한민국을 사로잡은 QJMOTOR 돌풍 2026년 대한민국 이륜차 시장에 새로운 바람이 불었다. 기존 브랜드들이 주도하던 시장에 과감하게 도전장을 내민 QJ모터가 짧은 기간 동안 눈에 띄는 성과를 거두며 업계의 주목을 받고 있다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "[뉴아이템] MSR, SYM 허스키 125·200 전용 윈드스크린 출시",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
+        "title": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시",
+        "description": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
