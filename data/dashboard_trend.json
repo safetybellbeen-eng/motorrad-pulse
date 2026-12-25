@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-25T08:01:57.367317+09:00",
+  "generatedAtISO": "2026-12-25T10:35:47.243684+09:00",
   "windowDays": 14,
   "daily": [
     {
@@ -99,10 +99,13 @@
     },
     {
       "date": "2026-12-24",
-      "newsCount": 1,
-      "byBrand": {},
+      "newsCount": 2,
+      "byBrand": {
+        "ducati": 1
+      },
       "byCategory": {
-        "PRODUCT_TECH": 1
+        "PRODUCT_TECH": 1,
+        "COMPETITOR": 1
       }
     },
     {

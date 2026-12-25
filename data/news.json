@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-25",
     "dayLabel": "FRIDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "10:35 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-25T08:01:57.362487+09:00",
+    "lastUpdatedISO": "2026-12-25T10:35:47.236005+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -21,13 +21,13 @@
         "signalDetails": {}
       },
       "ducati": {
-        "newsCount": 0,
+        "newsCount": 1,
         "primaryTheme": null,
         "secondaryTheme": null,
-        "signal": "NO_SIGNIFICANT_UPDATE",
+        "signal": "NORMAL",
         "activity": "LOW",
-        "topArticleTitle": null,
-        "topArticleUrl": null,
+        "topArticleTitle": "'런 유니버스 페스티벌 2026’에서 두카티를 알리다",
+        "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177317330&bmode=view",
         "signalDetails": {}
       },
       "triumph": {
@@ -74,7 +74,15 @@
   },
   "marketIntelligence": {
     "market": [],
-    "competitor": [],
+    "competitor": [
+      {
+        "title": "'런 유니버스 페스티벌 2026’에서 두카티를 알리다",
+        "description": "두카티 코리아가 11월 28일 강원특별자치도 인제군 인제스피디움에서 열린 ‘런 유니버스 페스티벌 2026(Run Universe Festival 2026)’에 참가해 브랜드의 역사와 기술력을 담은 모터사이클을 선보였다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다."
+      }
+    ],
     "productTech": [
       {
         "title": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시",
@@ -95,6 +103,26 @@
   },
   "news": [
     {
+      "id": "e436872d1e831b90",
+      "title": "'런 유니버스 페스티벌 2026’에서 두카티를 알리다",
+      "url": "https://www.kmnews.net/NEWS/?idx=177317330&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "ducati",
+      "brandGroups": [
+        "ducati"
+      ],
+      "publishedAt": "2026-12-24T10:42:26+09:00",
+      "category": "COMPETITOR",
+      "summary": "두카티 코리아가 11월 28일 강원특별자치도 인제군 인제스피디움에서 열린 ‘런 유니버스 페스티벌 2026(Run Universe Festival 2026)’에 참가해 브랜드의 역사와 기술력을 담은 모터사이클을 선보였다.",
+      "importance": 2.0,
+      "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 2
+    },
+    {
       "id": "cddf15f36324aa6d",
       "title": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시",
       "url": "https://www.kmnews.net/NEWS/?idx=177317379&bmode=view",
@@ -110,7 +138,7 @@
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "e0459289f2b0060c",
@@ -134,7 +162,18 @@
   "marketIntelligenceV2": {
     "ownWatch": [],
     "market": [],
-    "competitor": [],
+    "competitor": [
+      {
+        "title": "'런 유니버스 페스티벌 2026’에서 두카티를 알리다",
+        "description": "두카티 코리아가 11월 28일 강원특별자치도 인제군 인제스피디움에서 열린 ‘런 유니버스 페스티벌 2026(Run Universe Festival 2026)’에 참가해 브랜드의 역사와 기술력을 담은 모터사이클을 선보였다.",
+        "relatedNewsCount": 1,
+        "impact": "Low",
+        "bmwNote": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
+        "brandRole": "COMPETITOR",
+        "intelligenceTopic": "COMPETITOR",
+        "insightType": "SINGLE_SIGNAL"
+      }
+    ],
     "productTech": [
       {
         "title": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시",
