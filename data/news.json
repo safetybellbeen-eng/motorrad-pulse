@@ -1,14 +1,14 @@
 {
   "meta": {
-    "date": "2026-12-25",
-    "dayLabel": "FRIDAY",
-    "lastUpdated": "06:02 PM",
+    "date": "2026-12-26",
+    "dayLabel": "SATURDAY",
+    "lastUpdated": "08:01 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-25T18:02:25.187868+09:00",
+    "lastUpdatedISO": "2026-12-26T08:01:59.657819+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -115,7 +115,7 @@
       "publishedAt": "2026-12-24T10:42:26+09:00",
       "category": "COMPETITOR",
       "summary": "두카티 코리아가 11월 28일 강원특별자치도 인제군 인제스피디움에서 열린 ‘런 유니버스 페스티벌 2026(Run Universe Festival 2026)’에 참가해 브랜드의 역사와 기술력을 담은 모터사이클을 선보였다.",
-      "importance": 2.0,
+      "importance": 1.5,
       "whyItMatters": "주요 경쟁 브랜드의 제품 또는 시장 움직임과 관련된 뉴스입니다. 경쟁사 Positioning과 제품 전략 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
@@ -151,7 +151,7 @@
       "publishedAt": "2026-12-23T23:46:32+09:00",
       "category": "PRODUCT_TECH",
       "summary": "센트럴모빌리티그룹(CMG)이 보그(VOGE)의 어드벤처 스쿠터 ‘SR450X’ 국내 출시했다.SR450X는 스쿠터의 편리한 조작성과 어드벤처 모터사이클의 주행 특성을 결합한 모델이다. 398cc 수랭식 병렬 2기통 엔진과 KYB 서스펜션을 기반으로 온로드 주행 성능을 확보하고, 다양한 노면에 대응하는 차체 구성과 전자장비를 갖췄다.",
-      "importance": 2.0,
+      "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
