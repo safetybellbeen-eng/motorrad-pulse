@@ -1,6 +1,32 @@
 {
-  "lastCollectedAt": "2026-12-25T08:01:34.181816+09:00",
+  "lastCollectedAt": "2026-12-25T10:35:26.914712+09:00",
   "news": [
+    {
+      "title": "'런 유니버스 페스티벌 2026’에서 두카티를 알리다",
+      "url": "https://www.kmnews.net/NEWS/?idx=177317330&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "ducati",
+      "publishedAt": "2026-12-24T10:42:26+09:00",
+      "sourceTier": "motorcycle_media",
+      "sourceQualityScore": 90,
+      "businessRelevanceScore": 8,
+      "brandGroups": [
+        "ducati"
+      ],
+      "acquisitionMethod": "google_news",
+      "description": "'런 유니버스 페스티벌 2026’에서 두카티를 알리다&nbsp;&nbsp;한국이륜차신문",
+      "id": "e436872d1e831b90",
+      "collectedAt": "2026-12-25T10:35:26.914712+09:00",
+      "category": null,
+      "summary": null,
+      "importance": null,
+      "whyItMatters": null,
+      "bmwInsight": null,
+      "isTopNews": false,
+      "aiProcessed": false,
+      "relatedCoverageCount": 1
+    },
     {
       "title": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시",
       "url": "https://www.kmnews.net/NEWS/?idx=177317379&bmode=view",
@@ -15,7 +41,7 @@
       "acquisitionMethod": "google_news",
       "description": "[뉴아이템] 아크라포빅, KLE500 전용 ‘신형 티타늄 머플러’ 출시&nbsp;&nbsp;한국이륜차신문",
       "id": "cddf15f36324aa6d",
-      "collectedAt": "2026-12-24T18:01:28.895582+09:00",
+      "collectedAt": "2026-12-25T10:35:26.914712+09:00",
       "category": null,
       "summary": null,
       "importance": null,
@@ -39,7 +65,7 @@
       "acquisitionMethod": "google_news",
       "description": "[뉴모델] CMG, 보그 크로스오버 스쿠터 ‘SR450X’ 국내 출시&nbsp;&nbsp;한국이륜차신문",
       "id": "e0459289f2b0060c",
-      "collectedAt": "2026-12-24T18:01:28.895582+09:00",
+      "collectedAt": "2026-12-25T10:35:26.914712+09:00",
       "category": null,
       "summary": null,
       "importance": null,
