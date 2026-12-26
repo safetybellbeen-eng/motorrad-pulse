@@ -1,11 +1,31 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-25T02:07:54.498583+00:00",
+    "lastUpdatedISO": "2026-12-26T02:00:12.308955+00:00",
     "channelCount": 6,
-    "successCount": 0,
-    "failCount": 6
+    "successCount": 6,
+    "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_Cn6bReUec0g",
+      "videoId": "Cn6bReUec0g",
+      "title": "[바이크 팁] 급제동에도 순서가 있다는 사실! | Honda Class #shorts",
+      "url": "https://www.youtube.com/shorts/Cn6bReUec0g",
+      "thumbnail": "https://i4.ytimg.com/vi/Cn6bReUec0g/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-25T01:00:01+00:00"
+    },
+    {
+      "id": "yt_ONfdWDOeMK4",
+      "videoId": "ONfdWDOeMK4",
+      "title": "[HSRS] 끼어듦 신호 예측 | Honda 2026 #혼다모터사이클 #라이딩매뉴얼 #안라무복",
+      "url": "https://www.youtube.com/watch?v=ONfdWDOeMK4",
+      "thumbnail": "https://i4.ytimg.com/vi/ONfdWDOeMK4/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2026-12-24T07:55:20+00:00"
+    },
     {
       "id": "yt_7EDCBZpxSC0",
       "videoId": "7EDCBZpxSC0",
@@ -67,16 +87,6 @@
       "publishedAt": "2026-12-15T03:00:25+00:00"
     },
     {
-      "id": "yt_DX3DiBu0CcM",
-      "videoId": "DX3DiBu0CcM",
-      "title": "혼다 CB500 SUPER FOUR \"FOUR for Everyday\" l CB500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣNaked",
-      "url": "https://www.youtube.com/watch?v=DX3DiBu0CcM",
-      "thumbnail": "https://i1.ytimg.com/vi/DX3DiBu0CcM/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-12-15T03:00:09+00:00"
-    },
-    {
       "id": "yt_xfUQp3Psu2g",
       "videoId": "xfUQp3Psu2g",
       "title": "이번에는 랠리 머신? 끝없는 XSR125의 변신 I 야마하 XSR 125",
@@ -105,16 +115,6 @@
       "channelTitle": "야마하 모터사이클 (YAMAHA MOTOR KOREA)",
       "brandGroup": "yamaha",
       "publishedAt": "2026-12-09T07:58:17+00:00"
-    },
-    {
-      "id": "yt_8IzgbmoSQSU",
-      "videoId": "8IzgbmoSQSU",
-      "title": "합류시 나를 보이게 하는 기술ㅣ#혼다에듀케이션센터 #혼다모터사이클코리아 #라이딩팁",
-      "url": "https://www.youtube.com/shorts/8IzgbmoSQSU",
-      "thumbnail": "https://i1.ytimg.com/vi/8IzgbmoSQSU/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-12-09T01:00:28+00:00"
     },
     {
       "id": "yt_3czNd2qZaWc",
