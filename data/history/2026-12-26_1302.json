@@ -1,0 +1,44 @@
+{
+  "savedAtISO": "2026-12-26T13:02:02.886868+09:00",
+  "articles": [
+    {
+      "id": "e436872d1e831b90",
+      "sourceGroup": "ducati",
+      "brandGroups": [
+        "ducati"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "COMPETITOR",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-24T10:42:26+09:00"
+    },
+    {
+      "id": "cddf15f36324aa6d",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-26T00:08:57+09:00"
+    },
+    {
+      "id": "82a22eba5b4777fc",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-25T10:02:11+09:00"
+    }
+  ]
+}

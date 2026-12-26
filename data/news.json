@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-26",
     "dayLabel": "SATURDAY",
-    "lastUpdated": "10:31 AM",
+    "lastUpdated": "01:02 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-26T10:31:02.049836+09:00",
+    "lastUpdatedISO": "2026-12-26T13:02:02.886299+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -120,7 +120,7 @@
       "bmwInsight": "경쟁 브랜드의 움직임을 지속적으로 관찰할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "cddf15f36324aa6d",
@@ -156,7 +156,7 @@
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 3
+      "rank": 2
     }
   ],
   "marketIntelligenceV2": {
