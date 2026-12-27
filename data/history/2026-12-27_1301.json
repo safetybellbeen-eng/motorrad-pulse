@@ -1,0 +1,31 @@
+{
+  "savedAtISO": "2026-12-27T13:01:53.955694+09:00",
+  "articles": [
+    {
+      "id": "cddf15f36324aa6d",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-26T00:08:57+09:00"
+    },
+    {
+      "id": "82a22eba5b4777fc",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-25T10:02:11+09:00"
+    }
+  ]
+}
