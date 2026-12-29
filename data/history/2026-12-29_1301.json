@@ -1,0 +1,59 @@
+{
+  "savedAtISO": "2026-12-29T13:01:43.749730+09:00",
+  "articles": [
+    {
+      "id": "8bc35d64cf5ba35d",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "MARKET",
+      "signalThemes": [],
+      "importance": 1.5,
+      "publishedAt": "2026-12-29T12:03:03+09:00"
+    },
+    {
+      "id": "aeb54c8ba59f0bd4",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "triumph"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 3.5,
+      "publishedAt": "2026-12-29T11:09:28+09:00"
+    },
+    {
+      "id": "7d8b54864ead5fad",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-29T11:02:56+09:00"
+    },
+    {
+      "id": "38ff529407b3ddbf",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "yamaha"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.0,
+      "publishedAt": "2026-12-28T10:39:47+09:00"
+    }
+  ]
+}
