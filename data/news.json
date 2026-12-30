@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-30",
     "dayLabel": "WEDNESDAY",
-    "lastUpdated": "11:05 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 2건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-30T11:05:18.026670+09:00",
+    "lastUpdatedISO": "2026-12-30T13:01:53.632475+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -34,12 +34,12 @@
         "newsCount": 1,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
-        "signal": "NEW",
+        "signal": "CONTINUING",
         "activity": "MEDIUM",
         "topArticleTitle": "TRIUMPH, 2027 Moto2용 신형 798cc 엔진 상세 공개",
         "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177450552&bmode=view",
         "signalDetails": {
-          "NEW_MODEL": "NEW"
+          "NEW_MODEL": "CONTINUING"
         }
       },
       "harley": {
@@ -53,25 +53,27 @@
         "signalDetails": {}
       },
       "honda": {
-        "newsCount": 0,
-        "primaryTheme": null,
-        "secondaryTheme": null,
-        "signal": "NO_SIGNIFICANT_UPDATE",
-        "activity": "LOW",
-        "topArticleTitle": null,
-        "topArticleUrl": null,
-        "signalDetails": {}
-      },
-      "yamaha": {
         "newsCount": 1,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
         "signal": "NEW",
         "activity": "MEDIUM",
+        "topArticleTitle": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
+        "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177476832&bmode=view",
+        "signalDetails": {
+          "NEW_MODEL": "NEW"
+        }
+      },
+      "yamaha": {
+        "newsCount": 1,
+        "primaryTheme": "NEW_MODEL",
+        "secondaryTheme": null,
+        "signal": "CONTINUING",
+        "activity": "MEDIUM",
         "topArticleTitle": null,
         "topArticleUrl": null,
         "signalDetails": {
-          "NEW_MODEL": "NEW"
+          "NEW_MODEL": "CONTINUING"
         }
       }
     }
@@ -96,8 +98,15 @@
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       },
       {
+        "title": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
+        "description": "혼다가 대형 스포츠 투어러 ‘CB1000GT’를 12월 3일 일본에서 출시했다.CB1000GT는 스포츠 네이키드의 민첩한 핸들링과 슈퍼스포츠의 엔진 성능을 바탕으로, 동승자와 짐을 싣고 장거리를 달릴 때의 안정성과 편의성을 높인 모델이다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
+      },
+      {
         "title": "[뉴아이템] HJC, 콰르타라로의 2026시즌 레플리카 헬멧 출시",
-        "description": "HJC가 MotoGP 라이더 파비오 콰르타라로(Fabio Quartararo)의 2026시즌 그래픽을 적용한 ‘RPHA 1 V2 CARBON QUARTARARO REPLICA’를 국내 공식 출시한다.이번 신제품은 콰르타라로가 2026시즌 경기에서 실제 착용하는 헬멧의 그래픽을 재현한 레플리카 모델이다.",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
@@ -119,12 +128,32 @@
       "publishedAt": "2026-12-29T11:09:28+09:00",
       "category": "PRODUCT_TECH",
       "summary": "최고출력 5.5% 향상·흡기 유량 10% 증가, 엔진 중량 2kg 감량...핑거 팔로어·티타늄 흡기 밸브 적용, 아라곤에서 첫 차체 테스트 완료... 트라이엄프가 2027년부터 Moto2 월드 챔피언십에 공급할 신형 798cc 직렬 3기통 엔진의 상세 기술 정보를 공개했다.",
-      "importance": 3.5,
+      "importance": 3.0,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "id": "1ba0e2d010da9505",
+      "title": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
+      "url": "https://www.kmnews.net/NEWS/?idx=177476832&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "honda"
+      ],
+      "publishedAt": "2026-12-30T11:19:12+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "혼다가 대형 스포츠 투어러 ‘CB1000GT’를 12월 3일 일본에서 출시했다.CB1000GT는 스포츠 네이키드의 민첩한 핸들링과 슈퍼스포츠의 엔진 성능을 바탕으로, 동승자와 짐을 싣고 장거리를 달릴 때의 안정성과 편의성을 높인 모델이다.",
+      "importance": 3.0,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 1
     },
     {
       "id": "8bc35d64cf5ba35d",
@@ -142,7 +171,7 @@
       "bmwInsight": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "7d8b54864ead5fad",
@@ -154,13 +183,13 @@
       "brandGroups": [],
       "publishedAt": "2026-12-29T11:02:56+09:00",
       "category": "PRODUCT_TECH",
-      "summary": "HJC가 MotoGP 라이더 파비오 콰르타라로(Fabio Quartararo)의 2026시즌 그래픽을 적용한 ‘RPHA 1 V2 CARBON QUARTARARO REPLICA’를 국내 공식 출시한다.이번 신제품은 콰르타라로가 2026시즌 경기에서 실제 착용하는 헬멧의 그래픽을 재현한 레플리카 모델이다.",
+      "summary": null,
       "importance": 1.5,
       "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 1
+      "rank": 2
     }
   ],
   "marketIntelligenceV2": {
@@ -190,8 +219,18 @@
         "insightType": "SINGLE_SIGNAL"
       },
       {
+        "title": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
+        "description": "혼다가 대형 스포츠 투어러 ‘CB1000GT’를 12월 3일 일본에서 출시했다.CB1000GT는 스포츠 네이키드의 민첩한 핸들링과 슈퍼스포츠의 엔진 성능을 바탕으로, 동승자와 짐을 싣고 장거리를 달릴 때의 안정성과 편의성을 높인 모델이다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "COMPETITOR",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      },
+      {
         "title": "[뉴아이템] HJC, 콰르타라로의 2026시즌 레플리카 헬멧 출시",
-        "description": "HJC가 MotoGP 라이더 파비오 콰르타라로(Fabio Quartararo)의 2026시즌 그래픽을 적용한 ‘RPHA 1 V2 CARBON QUARTARARO REPLICA’를 국내 공식 출시한다.이번 신제품은 콰르타라로가 2026시즌 경기에서 실제 착용하는 헬멧의 그래픽을 재현한 레플리카 모델이다.",
+        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
