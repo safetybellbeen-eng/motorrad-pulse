@@ -1,5 +1,5 @@
 {
-  "lastCollectedAt": "2026-12-30T08:01:27.137209+09:00",
+  "lastCollectedAt": "2026-12-30T11:04:55.238592+09:00",
   "news": [
     {
       "title": "TRIUMPH, 2027 Moto2용 신형 798cc 엔진 상세 공개",
@@ -17,32 +17,6 @@
       "acquisitionMethod": "google_news",
       "description": "TRIUMPH, 2027 Moto2용 신형 798cc 엔진 상세 공개&nbsp;&nbsp;한국이륜차신문",
       "id": "aeb54c8ba59f0bd4",
-      "collectedAt": "2026-12-29T12:54:56.531833+09:00",
-      "category": null,
-      "summary": null,
-      "importance": null,
-      "whyItMatters": null,
-      "bmwInsight": null,
-      "isTopNews": false,
-      "aiProcessed": false,
-      "relatedCoverageCount": 1
-    },
-    {
-      "title": "YAMAHA, ETC2.0 기본 장착한 2027년형 'XSR900·XSR900 GP' 일본 출시",
-      "url": "https://www.kmnews.net/NEWS/?idx=177427794&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "publishedAt": "2026-12-28T10:39:47+09:00",
-      "sourceTier": "motorcycle_media",
-      "sourceQualityScore": 90,
-      "businessRelevanceScore": 12,
-      "brandGroups": [
-        "yamaha"
-      ],
-      "acquisitionMethod": "google_news",
-      "description": "YAMAHA, ETC2.0 기본 장착한 2027년형 'XSR900·XSR900 GP' 일본 출시&nbsp;&nbsp;한국이륜차신문",
-      "id": "38ff529407b3ddbf",
       "collectedAt": "2026-12-29T12:54:56.531833+09:00",
       "category": null,
       "summary": null,
@@ -91,7 +65,7 @@
       "acquisitionMethod": "google_news",
       "description": "[뉴아이템] HJC, 콰르타라로의 2026시즌 레플리카 헬멧 출시&nbsp;&nbsp;한국이륜차신문",
       "id": "7d8b54864ead5fad",
-      "collectedAt": "2026-12-30T08:01:27.137209+09:00",
+      "collectedAt": "2026-12-30T11:04:55.238592+09:00",
       "category": null,
       "summary": null,
       "importance": null,
