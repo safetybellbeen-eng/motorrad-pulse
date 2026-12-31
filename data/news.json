@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-31",
     "dayLabel": "THURSDAY",
-    "lastUpdated": "08:01 AM",
+    "lastUpdated": "10:52 AM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
-      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 4건 등 관련 보도가 상대적으로 많이 확인됩니다."
+      "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 5건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-31T08:01:52.774171+09:00",
+    "lastUpdatedISO": "2026-12-31T10:52:10.146314+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -43,14 +43,17 @@
         }
       },
       "harley": {
-        "newsCount": 0,
-        "primaryTheme": null,
-        "secondaryTheme": null,
-        "signal": "NO_SIGNIFICANT_UPDATE",
-        "activity": "LOW",
-        "topArticleTitle": null,
-        "topArticleUrl": null,
-        "signalDetails": {}
+        "newsCount": 1,
+        "primaryTheme": "NEW_MODEL",
+        "secondaryTheme": "CRUISER",
+        "signal": "NEW",
+        "activity": "HIGH",
+        "topArticleTitle": "Harley-Davidson, 440cc 경량 크루저 'Sprint 440' 공개",
+        "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177476600&bmode=view",
+        "signalDetails": {
+          "CRUISER": "NEW",
+          "NEW_MODEL": "NEW"
+        }
       },
       "honda": {
         "newsCount": 1,
@@ -96,6 +99,13 @@
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       },
       {
+        "title": "Harley-Davidson, 440cc 경량 크루저 'Sprint 440' 공개",
+        "description": "할리데이비슨이 인도 히어로 모토코프와 공동 개발한 중형 크루저 ‘스프린트 440(Sprint 440)’을 공개했다.440cc 공·유랭 SOHC 2밸브 단기통 엔진은 최고출력 27hp/6,000rpm, 최대토크 38Nm/4,000rpm을 발휘한다. 보어와 스트로크는 79.6×88.4mm다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
+      },
+      {
         "title": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
         "description": "혼다가 대형 스포츠 투어러 ‘CB1000GT’를 12월 3일 일본에서 출시했다.CB1000GT는 스포츠 네이키드의 민첩한 핸들링과 슈퍼스포츠의 엔진 성능을 바탕으로, 동승자와 짐을 싣고 장거리를 달릴 때의 안정성과 편의성을 높인 모델이다.",
         "relatedNewsCount": 1,
@@ -108,18 +118,51 @@
         "relatedNewsCount": 1,
         "impact": "Low",
         "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
-      },
-      {
-        "title": "[뉴아이템] HJC, 콰르타라로의 2026시즌 레플리카 헬멧 출시",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다."
       }
     ],
     "customerTrend": []
   },
   "news": [
+    {
+      "id": "aeb54c8ba59f0bd4",
+      "title": "TRIUMPH, 2027 Moto2용 신형 798cc 엔진 상세 공개",
+      "url": "https://www.kmnews.net/NEWS/?idx=177450552&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "triumph"
+      ],
+      "publishedAt": "2026-12-29T11:09:28+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "최고출력 5.5% 향상·흡기 유량 10% 증가, 엔진 중량 2kg 감량...핑거 팔로어·티타늄 흡기 밸브 적용, 아라곤에서 첫 차체 테스트 완료... 트라이엄프가 2027년부터 Moto2 월드 챔피언십에 공급할 신형 798cc 직렬 3기통 엔진의 상세 기술 정보를 공개했다.",
+      "importance": 3.0,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 5
+    },
+    {
+      "id": "3b2c12eb3f72b638",
+      "title": "Harley-Davidson, 440cc 경량 크루저 'Sprint 440' 공개",
+      "url": "https://www.kmnews.net/NEWS/?idx=177476600&bmode=view",
+      "source": "한국이륜차신문",
+      "sourceType": "media",
+      "sourceGroup": "harley",
+      "brandGroups": [
+        "harley"
+      ],
+      "publishedAt": "2026-12-30T11:10:51+09:00",
+      "category": "PRODUCT_TECH",
+      "summary": "할리데이비슨이 인도 히어로 모토코프와 공동 개발한 중형 크루저 ‘스프린트 440(Sprint 440)’을 공개했다.440cc 공·유랭 SOHC 2밸브 단기통 엔진은 최고출력 27hp/6,000rpm, 최대토크 38Nm/4,000rpm을 발휘한다. 보어와 스트로크는 79.6×88.4mm다.",
+      "importance": 2.5,
+      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
+      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+      "isTopNews": true,
+      "topNewsGroup": "others",
+      "rank": 2
+    },
     {
       "id": "1ba0e2d010da9505",
       "title": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
@@ -156,7 +199,7 @@
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "8bc35d64cf5ba35d",
@@ -172,29 +215,8 @@
       "importance": 1.5,
       "whyItMatters": "Motorcycle 시장의 판매 및 수요 흐름과 관련된 기사입니다. 주요 시장과 Premium Segment의 변화 여부를 확인할 필요가 있습니다.",
       "bmwInsight": "Premium Adventure Segment의 라인업 확대와 중형급 제품 경쟁 강도를 지속적으로 확인할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 5
-    },
-    {
-      "id": "aeb54c8ba59f0bd4",
-      "title": "TRIUMPH, 2027 Moto2용 신형 798cc 엔진 상세 공개",
-      "url": "https://www.kmnews.net/NEWS/?idx=177450552&bmode=view",
-      "source": "한국이륜차신문",
-      "sourceType": "media",
-      "sourceGroup": "kmnews",
-      "brandGroups": [
-        "triumph"
-      ],
-      "publishedAt": "2026-12-29T11:09:28+09:00",
-      "category": "PRODUCT_TECH",
-      "summary": "최고출력 5.5% 향상·흡기 유량 10% 증가, 엔진 중량 2kg 감량...핑거 팔로어·티타늄 흡기 밸브 적용, 아라곤에서 첫 차체 테스트 완료... 트라이엄프가 2027년부터 Moto2 월드 챔피언십에 공급할 신형 798cc 직렬 3기통 엔진의 상세 기술 정보를 공개했다.",
-      "importance": 3.0,
-      "whyItMatters": "주요 브랜드의 신규 모델 출시와 관련된 기사입니다. Segment 내 제품 경쟁과 Positioning 변화를 확인할 필요가 있습니다.",
-      "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-      "isTopNews": true,
-      "topNewsGroup": "others",
-      "rank": 4
+      "isTopNews": false,
+      "topNewsGroup": null
     },
     {
       "id": "7d8b54864ead5fad",
@@ -212,7 +234,7 @@
       "bmwInsight": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
       "isTopNews": true,
       "topNewsGroup": "others",
-      "rank": 3
+      "rank": 4
     }
   ],
   "marketIntelligenceV2": {
@@ -242,6 +264,16 @@
         "insightType": "SINGLE_SIGNAL"
       },
       {
+        "title": "Harley-Davidson, 440cc 경량 크루저 'Sprint 440' 공개",
+        "description": "할리데이비슨이 인도 히어로 모토코프와 공동 개발한 중형 크루저 ‘스프린트 440(Sprint 440)’을 공개했다.440cc 공·유랭 SOHC 2밸브 단기통 엔진은 최고출력 27hp/6,000rpm, 최대토크 38Nm/4,000rpm을 발휘한다. 보어와 스트로크는 79.6×88.4mm다.",
+        "relatedNewsCount": 1,
+        "impact": "Medium",
+        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
+        "brandRole": "COMPETITOR",
+        "intelligenceTopic": "PRODUCT_TECH",
+        "insightType": "SINGLE_SIGNAL"
+      },
+      {
         "title": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
         "description": "혼다가 대형 스포츠 투어러 ‘CB1000GT’를 12월 3일 일본에서 출시했다.CB1000GT는 스포츠 네이키드의 민첩한 핸들링과 슈퍼스포츠의 엔진 성능을 바탕으로, 동승자와 짐을 싣고 장거리를 달릴 때의 안정성과 편의성을 높인 모델이다.",
         "relatedNewsCount": 1,
@@ -253,16 +285,6 @@
       },
       {
         "title": "SUZUKI, 스트리트 파이터 6 ‘주리’와 협업한 하야부사 공개",
-        "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
-        "relatedNewsCount": 1,
-        "impact": "Low",
-        "bmwNote": "경쟁 브랜드의 신제품 출시 시점과 제품 Positioning, 세그먼트 내 차별화 요소를 지속적으로 비교할 필요가 있습니다.",
-        "brandRole": "INDUSTRY",
-        "intelligenceTopic": "PRODUCT_TECH",
-        "insightType": "SINGLE_SIGNAL"
-      },
-      {
-        "title": "[뉴아이템] HJC, 콰르타라로의 2026시즌 레플리카 헬멧 출시",
         "description": "원문 기사 제목을 기준으로 확인이 필요한 뉴스입니다.",
         "relatedNewsCount": 1,
         "impact": "Low",
