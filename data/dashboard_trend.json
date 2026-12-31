@@ -1,18 +1,7 @@
 {
-  "generatedAtISO": "2026-12-31T18:01:50.642456+09:00",
+  "generatedAtISO": "2027-01-01T08:01:53.534997+09:00",
   "windowDays": 14,
   "daily": [
-    {
-      "date": "2026-12-18",
-      "newsCount": 2,
-      "byBrand": {
-        "honda": 2
-      },
-      "byCategory": {
-        "COMPETITOR": 1,
-        "MARKET": 1
-      }
-    },
     {
       "date": "2026-12-19",
       "newsCount": 0,
@@ -27,9 +16,11 @@
     },
     {
       "date": "2026-12-21",
-      "newsCount": 0,
+      "newsCount": 1,
       "byBrand": {},
-      "byCategory": {}
+      "byCategory": {
+        "PRODUCT_TECH": 1
+      }
     },
     {
       "date": "2026-12-22",
@@ -41,19 +32,18 @@
     },
     {
       "date": "2026-12-23",
-      "newsCount": 1,
+      "newsCount": 0,
       "byBrand": {},
-      "byCategory": {
-        "PRODUCT_TECH": 1
-      }
+      "byCategory": {}
     },
     {
       "date": "2026-12-24",
-      "newsCount": 1,
+      "newsCount": 2,
       "byBrand": {
         "ducati": 1
       },
       "byCategory": {
+        "PRODUCT_TECH": 1,
         "COMPETITOR": 1
       }
     },
@@ -67,11 +57,9 @@
     },
     {
       "date": "2026-12-26",
-      "newsCount": 1,
+      "newsCount": 0,
       "byBrand": {},
-      "byCategory": {
-        "PRODUCT_TECH": 1
-      }
+      "byCategory": {}
     },
     {
       "date": "2026-12-27",
@@ -102,20 +90,33 @@
     },
     {
       "date": "2026-12-30",
-      "newsCount": 3,
+      "newsCount": 2,
       "byBrand": {
-        "harley": 1,
-        "honda": 1
+        "harley": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 3
+        "PRODUCT_TECH": 2
       }
     },
     {
       "date": "2026-12-31",
-      "newsCount": 0,
-      "byBrand": {},
-      "byCategory": {}
+      "newsCount": 1,
+      "byBrand": {
+        "honda": 1
+      },
+      "byCategory": {
+        "PRODUCT_TECH": 1
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "newsCount": 1,
+      "byBrand": {
+        "triumph": 1
+      },
+      "byCategory": {
+        "PRODUCT_TECH": 1
+      }
     }
   ]
 }
