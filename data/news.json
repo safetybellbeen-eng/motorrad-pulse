@@ -2,13 +2,13 @@
   "meta": {
     "date": "2026-12-31",
     "dayLabel": "THURSDAY",
-    "lastUpdated": "01:01 PM",
+    "lastUpdated": "06:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2026-12-31T13:01:52.958890+09:00",
+    "lastUpdatedISO": "2026-12-31T18:01:50.638856+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -51,20 +51,20 @@
         "topArticleTitle": "Harley-Davidson, 440cc 경량 크루저 'Sprint 440' 공개",
         "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177476600&bmode=view",
         "signalDetails": {
-          "CRUISER": "NEW",
-          "NEW_MODEL": "NEW"
+          "NEW_MODEL": "NEW",
+          "CRUISER": "NEW"
         }
       },
       "honda": {
         "newsCount": 1,
         "primaryTheme": "NEW_MODEL",
         "secondaryTheme": null,
-        "signal": "NEW",
+        "signal": "CONTINUING",
         "activity": "MEDIUM",
         "topArticleTitle": "HONDA, 다재다능한 그랜드 투어러 'CB1000GT' 일본 출시",
         "topArticleUrl": "https://www.kmnews.net/NEWS/?idx=177476832&bmode=view",
         "signalDetails": {
-          "NEW_MODEL": "NEW"
+          "NEW_MODEL": "CONTINUING"
         }
       },
       "yamaha": {

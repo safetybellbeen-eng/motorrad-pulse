@@ -1,0 +1,49 @@
+{
+  "savedAtISO": "2026-12-31T18:01:50.639490+09:00",
+  "articles": [
+    {
+      "id": "3b2c12eb3f72b638",
+      "sourceGroup": "harley",
+      "brandGroups": [
+        "harley"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL",
+        "CRUISER"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-30T11:10:51+09:00"
+    },
+    {
+      "id": "1ba0e2d010da9505",
+      "sourceGroup": "kmnews",
+      "brandGroups": [
+        "honda"
+      ],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 2.5,
+      "publishedAt": "2026-12-30T11:19:12+09:00"
+    },
+    {
+      "id": "ec41d602e05a0e98",
+      "sourceGroup": "kmnews",
+      "brandGroups": [],
+      "source": "한국이륜차신문",
+      "domain": "www.kmnews.net",
+      "category": "PRODUCT_TECH",
+      "signalThemes": [
+        "NEW_MODEL"
+      ],
+      "importance": 1.5,
+      "publishedAt": "2026-12-30T11:03:48+09:00"
+    }
+  ]
+}
