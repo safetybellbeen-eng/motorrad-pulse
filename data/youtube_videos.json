@@ -1,11 +1,21 @@
 {
   "meta": {
-    "lastUpdatedISO": "2026-12-31T02:07:25.501756+00:00",
+    "lastUpdatedISO": "2027-01-01T02:24:12.346748+00:00",
     "channelCount": 6,
     "successCount": 6,
     "failCount": 0
   },
   "videos": [
+    {
+      "id": "yt_t_So8n6DiOU",
+      "videoId": "t_So8n6DiOU",
+      "title": "교통 흐름으로 끼어들기 예측ㅣ#혼다에듀케이션센터 #혼다모터사이클코리아 #라이딩팁",
+      "url": "https://www.youtube.com/shorts/t_So8n6DiOU",
+      "thumbnail": "https://i1.ytimg.com/vi/t_So8n6DiOU/hqdefault.jpg",
+      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
+      "brandGroup": "honda",
+      "publishedAt": "2027-01-01T01:00:25+00:00"
+    },
     {
       "id": "yt__fJwED4kf1Q",
       "videoId": "_fJwED4kf1Q",
@@ -105,16 +115,6 @@
       "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
       "brandGroup": "honda",
       "publishedAt": "2026-12-16T05:30:02+00:00"
-    },
-    {
-      "id": "yt_YEcdpnJKbb8",
-      "videoId": "YEcdpnJKbb8",
-      "title": "혼다 CB500 \"FOUR for Everyday\" l CB500 SUPER FOUR E-Clutch l Honda 2027 l 혼다 모터사이클ㅣNaked",
-      "url": "https://www.youtube.com/shorts/YEcdpnJKbb8",
-      "thumbnail": "https://i2.ytimg.com/vi/YEcdpnJKbb8/hqdefault.jpg",
-      "channelTitle": "Honda Motorcycle Korea (혼다 모터사이클)",
-      "brandGroup": "honda",
-      "publishedAt": "2026-12-15T03:00:25+00:00"
     },
     {
       "id": "yt_xfUQp3Psu2g",
