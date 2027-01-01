@@ -1,13 +1,7 @@
 {
-  "generatedAtISO": "2027-01-01T18:01:57.125674+09:00",
+  "generatedAtISO": "2027-01-02T08:01:48.821268+09:00",
   "windowDays": 14,
   "daily": [
-    {
-      "date": "2026-12-19",
-      "newsCount": 0,
-      "byBrand": {},
-      "byCategory": {}
-    },
     {
       "date": "2026-12-20",
       "newsCount": 0,
@@ -98,24 +92,27 @@
     },
     {
       "date": "2026-12-31",
-      "newsCount": 1,
-      "byBrand": {
-        "honda": 1
-      },
-      "byCategory": {
-        "PRODUCT_TECH": 1
-      }
+      "newsCount": 0,
+      "byBrand": {},
+      "byCategory": {}
     },
     {
       "date": "2027-01-01",
-      "newsCount": 2,
+      "newsCount": 3,
       "byBrand": {
         "harley": 1,
-        "triumph": 1
+        "triumph": 1,
+        "honda": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 2
+        "PRODUCT_TECH": 3
       }
+    },
+    {
+      "date": "2027-01-02",
+      "newsCount": 0,
+      "byBrand": {},
+      "byCategory": {}
     }
   ]
 }
