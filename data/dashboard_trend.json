@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2027-01-01T08:01:53.534997+09:00",
+  "generatedAtISO": "2027-01-01T11:00:40.771971+09:00",
   "windowDays": 14,
   "daily": [
     {
@@ -90,12 +90,10 @@
     },
     {
       "date": "2026-12-30",
-      "newsCount": 2,
-      "byBrand": {
-        "harley": 1
-      },
+      "newsCount": 1,
+      "byBrand": {},
       "byCategory": {
-        "PRODUCT_TECH": 2
+        "PRODUCT_TECH": 1
       }
     },
     {
@@ -110,12 +108,13 @@
     },
     {
       "date": "2027-01-01",
-      "newsCount": 1,
+      "newsCount": 2,
       "byBrand": {
+        "harley": 1,
         "triumph": 1
       },
       "byCategory": {
-        "PRODUCT_TECH": 1
+        "PRODUCT_TECH": 2
       }
     }
   ]
