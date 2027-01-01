@@ -2,13 +2,13 @@
   "meta": {
     "date": "2027-01-01",
     "dayLabel": "FRIDAY",
-    "lastUpdated": "11:00 AM",
+    "lastUpdated": "01:01 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 4건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2027-01-01T11:00:40.768455+09:00",
+    "lastUpdatedISO": "2027-01-01T13:01:49.330283+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -125,7 +125,7 @@
       "brandGroups": [
         "harley"
       ],
-      "publishedAt": "2027-01-01T09:59:50+09:00",
+      "publishedAt": "2027-01-01T12:50:17+09:00",
       "category": "PRODUCT_TECH",
       "summary": "할리데이비슨이 인도 히어로 모토코프와 공동 개발한 중형 크루저 ‘스프린트 440(Sprint 440)’을 공개했다.440cc 공·유랭 SOHC 2밸브 단기통 엔진은 최고출력 27hp/6,000rpm, 최대토크 38Nm/4,000rpm을 발휘한다. 보어와 스트로크는 79.6×88.4mm다.",
       "importance": 2.5,
