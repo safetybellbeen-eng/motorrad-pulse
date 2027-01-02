@@ -2,13 +2,13 @@
   "meta": {
     "date": "2027-01-02",
     "dayLabel": "SATURDAY",
-    "lastUpdated": "11:08 AM",
+    "lastUpdated": "01:02 PM",
     "isSampleData": false,
     "todaySignal": {
       "headline": "신규 모델 관련 뉴스 증가",
       "description": "오늘 수집된 주요 Motorcycle 뉴스에서는 신규 모델 3건 등 관련 보도가 상대적으로 많이 확인됩니다."
     },
-    "lastUpdatedISO": "2027-01-02T11:08:44.217127+09:00",
+    "lastUpdatedISO": "2027-01-02T13:02:06.703471+09:00",
     "brandSummary": {
       "bmw": {
         "newsCount": 0,
@@ -51,8 +51,8 @@
         "topArticleTitle": "Harley-Davidson, 440cc 경량 크루저 'Sprint 440' 공개",
         "topArticleUrl": "https://www.kmnews.net/NEWS/?bmode=view&idx=177476600",
         "signalDetails": {
-          "CRUISER": "CONTINUING",
-          "NEW_MODEL": "CONTINUING"
+          "NEW_MODEL": "CONTINUING",
+          "CRUISER": "CONTINUING"
         }
       },
       "honda": {
